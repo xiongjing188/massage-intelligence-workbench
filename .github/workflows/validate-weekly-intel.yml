@@ -1,0 +1,55 @@
+name: Validate weekly intelligence data
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "weekly-intel.json"
+      - ".github/workflows/validate-weekly-intel.yml"
+  pull_request:
+    paths:
+      - "weekly-intel.json"
+      - ".github/workflows/validate-weekly-intel.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON structure and required fields
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("weekly-intel.json").read_text(encoding="utf-8"))
+          required_top = {"schema_version", "week_of", "updated_at", "note", "items"}
+          missing = required_top - data.keys()
+          if missing:
+              raise SystemExit(f"Missing top-level fields: {sorted(missing)}")
+          if not isinstance(data["items"], list):
+              raise SystemExit("items must be a list")
+          required_item = {
+              "category", "title", "source", "published_at", "source_url",
+              "summary", "key_data", "evidence_type", "evidence_grade",
+              "verification_status", "rd_relevance", "limitations",
+              "updated_at", "dedupe_key"
+          }
+          allowed_grades = {"A", "B", "C", "D"}
+          seen = set()
+          for n, item in enumerate(data["items"], 1):
+              missing = required_item - item.keys()
+              if missing:
+                  raise SystemExit(f"Item {n} missing fields: {sorted(missing)}")
+              if item["evidence_grade"] not in allowed_grades:
+                  raise SystemExit(f"Item {n}: invalid evidence_grade")
+              if not item["source_url"].startswith(("https://", "http://")):
+                  raise SystemExit(f"Item {n}: source_url must be an absolute HTTP(S) URL")
+              key = item["dedupe_key"]
+              if not key or key in seen:
+                  raise SystemExit(f"Item {n}: empty or duplicate dedupe_key")
+              seen.add(key)
+          print(f"Validated {len(data['items'])} weekly intelligence records.")
+          PY
