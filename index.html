@@ -37,6 +37,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <section id="intel" class="page"><h2>情报资料｜本周重点与历史累计</h2>
 <p class="muted">每周新增/变化置顶，历史资料保留。来源链接用于追溯；证据等级和限制与内容同时展示。</p>
 <input class="searchbar" id="search" placeholder="搜索市场、技术主题、企业、新品、论文、VOC或研发机会…">
+<div class="panel" id="weekly-feed"><h3>本周新增情报｜自动更新区</h3><p class="muted" id="weekly-status">正在读取本周情报数据…</p><div id="weekly-items"></div></div>
 <div class="panel searchable"><h3>01｜全球按摩仪市场研究</h3><div class="section-note">重点看市场量级、增长预测、地区/品类结构与统计口径差异；不把商业估算冒充官方统计。</div>
 <div class="metric-grid">
  <div class="metric"><small>GVR公开页｜2024基准</small><strong>US$11.6bn</strong><span>2024年估算值</span></div>
@@ -189,6 +190,23 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 </section><footer>最近刷新：2026-12-08｜本页为离线HTML快照；主库更新后需重新生成/发布展示文件。</footer>
 </div></main></div>
 <script>
+async function loadWeeklyIntel(){
+ const status=document.getElementById('weekly-status'), root=document.getElementById('weekly-items');
+ if(!status||!root)return;
+ try{
+  const res=await fetch('./weekly-intel.json?ts='+Date.now(),{cache:'no-store'});
+  if(!res.ok)throw new Error('HTTP '+res.status);
+  const data=await res.json();
+  status.textContent=(data.week_of?'统计周期：'+data.week_of+'｜':'')+(data.updated_at?'更新：'+data.updated_at+'｜':'')+(data.items?.length||0)+' 条新增记录';
+  if(!data.items||!data.items.length){root.innerHTML='<p class="muted">当前尚无经过核验并发布的周更记录。没有可靠新增时保持空白，不以推测填充。</p>';return;}
+  root.innerHTML=data.items.map(item=>{
+   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+   const link=item.source_url&&/^https?:\/\//i.test(item.source_url)?'<a href="'+esc(item.source_url)+'" target="_blank" rel="noopener">原始来源 ↗</a>':'<span class="muted">原始链接待补</span>';
+   return '<div class="item"><b>'+esc(item.category)+'｜'+esc(item.title)+'</b><p>'+esc(item.summary)+'</p><p class="muted">'+esc(item.source)+'｜发布日期：'+esc(item.published_at)+'｜证据：'+esc(item.evidence_grade)+'｜核验：'+esc(item.verification_status)+'</p><p>'+link+'</p></div>';
+  }).join('');
+ }catch(e){status.textContent='周更数据暂不可读取：'+e.message;}
+}
+loadWeeklyIntel();
 const buttons=[...document.querySelectorAll('.nav button')];
 buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===b.dataset.page));}));
 document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.searchable').forEach(p=>p.style.display=p.innerText.toLowerCase().includes(q)?'':'none');});
