@@ -1,7 +1,58 @@
 {
   "schema_version": "1.0",
-  "week_of": "",
-  "updated_at": "",
-  "note": "仅发布经过来源核验的新增情报；无可靠新增时保持空数组。",
-  "items": []
+  "week_of": "2026-12-07",
+  "updated_at": "2026-12-08",
+  "note": "本周新增为本轮完成来源核验并纳入网站的跨行业情报，不代表这些论文或专利均于本周首次发表；只记录可追溯原始来源。",
+  "items": [
+    {
+      "category": "前沿科研与论文｜康复机器人",
+      "title": "Physical therapy massage robot system with human motion tracking and finger-pressing force control",
+      "summary": "出版方全文核验：治疗师动作捕捉与指尖压力测量、双RealSense D435f+OpenPose定位、六轴力反馈；人体按压保持段使用PID+双环重复控制补偿呼吸扰动。仅两名治疗师研究，非家用产品验证。",
+      "source": "Advanced Robotics / Aoyama Gakuin University、Toyohashi University of Technology",
+      "published_at": "2025-02-27",
+      "evidence_grade": "A｜出版方全文",
+      "verification_status": "已核验论文方法、工具、实验指标与限制",
+      "source_url": "https://doi.org/10.1080/01691864.2025.2469695"
+    },
+    {
+      "category": "前沿科研与论文｜软体材料与触觉",
+      "title": "A Wearable Soft Actuator for Directional Tactile Stimulation: Design and Testing",
+      "summary": "CNR-ICMATE与Politecnico di Milano团队将NiTiCu SMA平面弹簧嵌入PDMS，产生皮肤切向方向性刺激；10名健康志愿者测试。3A、0.45s ON/10s OFF时裸肤位移约3.5mm，5s冷却会出现温升累积和行程下降。",
+      "source": "Advanced Intelligent Systems / CNR-ICMATE、Politecnico di Milano",
+      "published_at": "2025-03-22",
+      "evidence_grade": "A｜出版方全文",
+      "verification_status": "已核验材料、工具、志愿者测试、温升与循环限制",
+      "source_url": "https://doi.org/10.1002/aisy.202400899"
+    },
+    {
+      "category": "前沿科研与论文｜康复控制",
+      "title": "Advances in Control Techniques for Rehabilitation Exoskeleton Robots: A Systematic Review",
+      "summary": "综述康复外骨骼的计算力矩、自适应、鲁棒/滑模、PID、导纳、MPC、LQR与AI控制。可作为按摩产品人机接触控制的跨行业方法索引，不是按摩器性能验证。",
+      "source": "Actuators / Miami University",
+      "published_at": "2025-02-21",
+      "evidence_grade": "A｜开放获取综述全文",
+      "verification_status": "已核验出版信息与摘要/正文方法分类",
+      "source_url": "https://doi.org/10.3390/act14030108"
+    },
+    {
+      "category": "全球专利情报｜可穿戴触觉与智能纺织",
+      "title": "Wearable device concept powered by a combination of soft pneumatic actuators and variable stiffness knitting",
+      "summary": "MIT与Stanford相关发明团队的Haptiknit专利：将软气动执行器嵌入局部软硬分区针织套筒，利用高刚度区域建立反力路径、低刚度区域允许执行器朝皮肤侧变形。前臂套筒实施例，不可直接等同颈部按摩方案。",
+      "source": "USPTO公开申请 US20250209895A1 / MIT、Stanford",
+      "published_at": "2025-06-26",
+      "evidence_grade": "B｜专利公开文本",
+      "verification_status": "已核验公开文本、申请人、优先权/公开日期及结构披露；法律状态需官方案卷确认",
+      "source_url": "https://patents.google.com/patent/US20250209895A1/en"
+    },
+    {
+      "category": "全球专利情报｜柔性智能材料与触觉",
+      "title": "Device for providing haptic stimuli to a body part of a user and method for manufacturing the device",
+      "summary": "Eindhoven University of Technology的PCT公开申请，披露LCE柔性层、PEDOT类导电层及底涂层组成的电热形变触觉结构。属于专利技术路线披露，尚不能证明消费级按摩应用的性能或量产成熟度。",
+      "source": "WIPO PCT公开申请 WO2026062604A1 / Eindhoven University of Technology",
+      "published_at": "2026-03-26",
+      "evidence_grade": "B｜PCT专利公开文本",
+      "verification_status": "已核验公开文本、申请人、优先权/申请/公开日期及材料结构；法律状态需官方案卷确认",
+      "source_url": "https://patents.google.com/patent/WO2026062604A1/en"
+    }
+  ]
 }
