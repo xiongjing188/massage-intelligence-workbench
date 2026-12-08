@@ -73,8 +73,27 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
     <p>机械导纳控制：利用接触力误差动态修正末端笛卡尔位置，维持接触力</p><p><b>控制路径：</b>出版方摘要确认系统采用Elfin 5协作机器人和力/力矩传感器；详细性能数值本轮未从摘要确认</p>
     <p><b>研发启示：</b>协作机器人系统成本、尺寸与消费设备不匹配；不可直接移植硬件</p><small><b>限制：</b>https://revistas.udc.gal/index.php/JA_CEA/article/view/12150</small></article><article class="item"><div class="item-head"><b>单专家按摩手法运动-力学特征编码与自适应导纳复现</b><span class="pill">不能只用轨迹相似度评价按摩复现；需同时评价平均力、峰值力、保持段偏差和频率</span></div>
     <p>运动学-动力学特征编码；自适应导纳法向接触修正；DTW对齐评估</p><p><b>控制路径：</b>DTW对齐Pearson r=0.858–0.925；Press平均力偏差+8.25N/+33.55%；Push -23.38N/-43.66%；峰值力误差在±2.11%内</p>
-    <p><b>研发启示：</b>样本量单一、无多治疗师复现、人体受试者和独立控制器性能验证不足</p><small><b>限制：</b>https://journals.sagepub.com/doi/10.1177/00368504261490723</small></article></div>
-<div class="panel searchable"><h3>03｜全球按摩仪专利情报</h3><div class="section-note">关注专利实际保护的技术方案与权利要求边界；本页不替代官方法律状态检索或FTO意见。</div><article class="item"><div class="item-head"><b>｜Percussive massage device with force meter</b><span class="pill">2025-02-27</span></div>
+    <p><b>研发启示：</b>样本量单一、无多治疗师复现、人体受试者和独立控制器性能验证不足</p><small><b>限制：</b>https://journals.sagepub.com/doi/10.1177/00368504261490723</small></article><article class="item"><div class="item-head"><b>康复机器人方法迁移｜真人手法采集、人体定位与周期力控</b><span class="pill">跨行业原文深读｜Advanced Robotics 2025</span></div>
+<p><b>团队与来源：</b>Aoyama Gakuin University、Toyohashi University of Technology；Naoya Harada、Michiteru Kitazaki、Ryosuke Tasaki；Advanced Robotics 39(5), 223–242；2025-02-27。</p>
+<p><b>真实方法与工具：</b>治疗师手部/手臂运动捕捉标记与同步视频；拇指指尖单轴压力传感器；两台 Intel RealSense D435f RGB-D 相机；OpenPose 骨架估计；JAKA Zu 12 六轴机械臂；Canon FH-300-20 六轴力传感器；PLA 3D打印拇指形球面末端工具。</p>
+<p><b>系统实现：</b>两名持证治疗师分别为10名受试者进行约8分钟按摩采样；将按摩手法拆为按压、揉捏、掌压、摩擦等类别，记录手部轨迹、按压力、节律和位置。系统以两台深度相机估计人体骨架与目标区域，OpenPose约15fps；末端力传感器按125Hz反馈给机器人控制器。</p>
+<p><b>关键实验结果：</b>论文报告目标位置Z向RMSE约8.3mm，按摩位置跟踪误差在10mm内；治疗师拇指最大按压力约70N；回撤速度约为下压速度的2.4倍。对人体呼吸导致的周期扰动，作者将PID与重复控制结合，在人体腰背保持段第6次按压时，双环重复控制RMSE为0.69N，PID为1.95N。</p>
+<p><b>迁移判断：</b>消费按摩设备可借鉴“手法参数化 + 人体位置识别 + 作用力反馈 + 周期扰动补偿”的分层思路。手法参数不应只记录电机频率，还应包括作用力、下压/回撤速度、周期、保持时间和空间路径。</p>
+<small><b>边界：</b>这是大型六轴协作机器人研究系统，不是消费级按摩仪方案；仅两名治疗师，不能代表全部手法；约70N是该研究测得的治疗师数据，不是家用按摩安全阈值；论文验证的是系统动作/力控可行性，不等同临床疗效验证。<a href="https://doi.org/10.1080/01691864.2025.2469695" target="_blank" rel="noopener">论文原文 ↗</a></small></article>
+<article class="item"><div class="item-head"><b>康复与运动训练可穿戴触觉｜SMA柔性执行器输出方向性皮肤剪切</b><span class="pill">跨行业研究样机｜Advanced Intelligent Systems 2025</span></div>
+<p><b>团队与来源：</b>意大利国家研究委员会 CNR-ICMATE 与 Politecnico di Milano；Fabio Lazzari 等；2025-03-22。</p>
+<p><b>结构与材料：</b>NiTiCu形状记忆合金平面弹簧嵌入PDMS柔性硅胶基体；通过3D打印模具成型。样机约60×20×8mm、6.6g，利用皮肤与PDMS弹性共同提供复位偏置。</p>
+<p><b>工具与实验：</b>DSC测相变温度；Instron ElectroPuls E3000测合金拉伸特性；LVDT测位移；FLIR A655SC热像仪监测表面温度；NI-9205/NI-9212采集电压与热电偶数据。10名健康志愿者参与皮肤测试，覆盖胸大肌、斜方肌上部、三角肌区域，并测试薄衣覆盖情形。</p>
+<p><b>实测边界：</b>3A驱动、0.45s通电/至少10s冷却，皮肤裸露时位移约3.5mm、薄衣下超过2mm；单次驱动能量约5.14J。若冷却间隔缩短至5s，重复30次后温度持续累积、行程下降；10s是该装置测试条件下实现重复响应的最短冷却间隔。</p>
+<p><b>迁移判断：</b>它提供的不是传统偏心振动，而是沿皮肤切向的方向性牵拉/触觉提示，可作为“滑动、方向提示、轻触反馈”等新动作的灵感来源；但不能据此认定它能承担揉捏或深层按压。</p>
+<small><b>边界：</b>热驱动SMA需要高电流并受冷却周期限制，皮肤温升、长期疲劳、汗液/封装和大面积多点布置仍需验证；小样本可用性结果不能证明按摩功效或量产适用性。<a href="https://doi.org/10.1002/aisy.202400899" target="_blank" rel="noopener">论文原文 ↗</a></small></article>
+<article class="item"><div class="item-head"><b>康复外骨骼控制综述｜从位置控制扩展到人机交互力控</b><span class="pill">系统综述｜Actuators 2025</span></div>
+<p><b>研究来源：</b>Miami University研究团队；Gazi Mashud、SK Hasan、Nafizul Alam；2025-02-21。</p>
+<p><b>方法覆盖：</b>综述康复外骨骼的计算力矩控制、自适应控制、鲁棒/滑模控制、PID、导纳控制、模型预测控制（MPC）、线性二次调节（LQR）及神经网络/深度学习/强化学习控制。</p>
+<p><b>对按摩仪的意义：</b>当按摩设备与人体发生接触，控制目标不只是电机转速或位移跟踪，还涉及人体运动、组织刚度和外部扰动下的柔顺交互。导纳控制可作为“测到外力后调整运动”的方法入口；但算法复杂度必须与家用产品的执行机构、算力、成本和安全机制匹配。</p>
+<small><b>边界：</b>这是康复外骨骼控制综述，不是按摩仪性能验证；控制方法的可迁移性必须通过具体执行器和人体界面实验确认。<a href="https://doi.org/10.3390/act14030108" target="_blank" rel="noopener">论文原文 ↗</a></small></article>
+</div>
+<div class="panel searchable"><h3>03｜全球按摩仪专利情报</h3><div class="section-note">按摩仪本行业专利继续保留；同步扩展到可穿戴触觉、软体机器人、康复机器人、智能纺织和柔性驱动。跨行业检索不应只使用A61H，还应组合G06F3/016（触觉交互）、A61B5/11（人体运动测量）等分类。专利聚合页仅用于线索核对，法律状态须查官方案卷。</div><article class="item"><div class="item-head"><b>｜Percussive massage device with force meter</b><span class="pill">2025-02-27</span></div>
     <p><b>申请人：</b>　<b>优先权日：</b>2019-05-07</p>
     <p><b>技术关注点：</b>筋膜枪/往复敲击设备的施力估算与显示</p>
     <p><b>权利要求/法律状态：</b>当前资料需回官方案卷核对；不得仅凭聚合页面判断有效性或自由实施。</p>
@@ -98,7 +117,17 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
     <p><b>申请人：</b>　<b>优先权日：</b>2023-11-14</p>
     <p><b>技术关注点：</b>接触状态感知与执行器动作联动</p>
     <p><b>权利要求/法律状态：</b>当前资料需回官方案卷核对；不得仅凭聚合页面判断有效性或自由实施。</p>
-    <small>记录：PAT-US20250152458A1　</small></article></div>
+    <small>记录：PAT-US20250152458A1　</small></article><article class="item"><div class="item-head"><b>跨行业专利｜Wearable device concept powered by a combination of soft pneumatic actuators and variable stiffness knitting（Haptiknit）</b><span class="pill">US20250209895A1｜2025-06-26</span></div>
+<p><b>申请人/发明团队：</b>Massachusetts Institute of Technology、The Board of Trustees of the Leland Stanford Junior University；发明人包括Cosima Du Pasquier、Allison M. Okamura、Skylar Tibbits、Lavender Tessmer、Ian Andreas Scholl。</p>
+<p><b>技术方案：</b>将软气动触觉执行器嵌入局部刚度可设计的针织套筒。通过针织结构、弹性纱线与热熔热塑纤维形成软硬分区；专利披露8个独立控制的coin型气动执行器、分层织物、气路通道和分区绑带。专利文本描述执行器可输出超过40N、带宽14.5Hz；这是专利披露的设计/实施例数据，不应直接当作颈部按摩的实测指标。</p>
+<p><b>值得迁移的结构原理：</b>执行器背侧设置较高刚度区域、贴肤侧设置较低刚度变形区域，形成反力支撑与力传递方向；局部绑带分别固定执行器区域。该设计可作为解决软气囊“向外鼓起、反力导致设备被顶开”的候选结构思路。</p>
+<small><b>边界：</b>专利实施对象为前臂触觉套筒，不是颈肩按摩器；需要重新验证颈部曲面、压迫安全、尺寸适配、织物疲劳、气囊串扰和长时间佩戴。Google Patents列示Pending，法律状态为数据库估算，正式判断须查USPTO案卷。<a href="https://patents.google.com/patent/US20250209895A1/en" target="_blank" rel="noopener">专利全文与附图 ↗</a></small></article>
+<article class="item"><div class="item-head"><b>跨行业专利｜Device for providing haptic stimuli to a body part of a user（柔性LCE电热触觉执行层）</b><span class="pill">WO2026062604A1｜2026-03-26</span></div>
+<p><b>申请人：</b>Eindhoven University of Technology；优先权日2024-09-20，PCT申请日2025-09-22，公开日2026-03-26。</p>
+<p><b>技术方案：</b>柔性液晶弹性体（LCE）层与导电聚合物层（例如PEDOT体系）叠层，中间设置改善界面结合的底涂层；通电后导电层产生热量，驱动LCE形变，形成贴合人体的触觉输出。专利还描述可用于可穿戴设备、车辆和手术机器人压力信息传递。</p>
+<p><b>迁移判断：</b>这是“柔性材料本体兼作执行结构”的候选路线，可能用于低凸起、贴肤、局部形变或方向性触觉模块；与传统电机/气囊不同，执行功能来自材料层的热致形变。</p>
+<small><b>边界：</b>专利披露不等于成熟产品或人体按摩验证；需核查响应/冷却速度、驱动温度、循环寿命、封装、皮肤接触安全和可制造性。Google Patents列示Pending，法律状态并非法律结论。<a href="https://patents.google.com/patent/WO2026062604A1/en" target="_blank" rel="noopener">PCT专利公开文本 ↗</a></small></article>
+</div>
 <div class="panel searchable"><h3>04｜全球按摩仪竞品研究</h3><div class="section-note">按全球真实发布事件滚动，不固定重复展示几家企业。官方发布与媒体报道分级呈现。</div><article class="event"><div class="event-date">2026-10-20</div><div class="event-body"><div class="item-head"><b>Therabody｜ThermNeck &amp; Upper Back、ThermFace Massage 发布</b><span class="pill">A｜品牌发布事实</span></div><p>ThermNeck &amp; Upper Back将揉捏、远红外、热疗、近红外LED及双内置Theragun组合为可穿戴颈背设备；官方标价US$379.99。ThermFace Massage结合冲击按摩与热疗，官方标价US$199.99。</p><p><b>研发观察：</b>值得关注的产品策略是多模态功能集成与颈背/面部细分场景化，而不是单纯提高按摩强度。</p><small>品牌官方新闻稿　<a href="https://www.therabody.com/blogs/news/therabody-launches-thermneck-upper-back-and-thermface-massage-bringing-targeted-relief-to-the-neck-back-jaw-and-face" target="_blank" rel="noopener">事件来源 ↗</a></small></div></article><article class="event"><div class="event-date">2026-09-16</div><div class="event-body"><div class="item-head"><b>CUCKOO / Restino｜Restino全身按摩椅发布</b><span class="pill">B｜二手报道</span></div><p>韩国媒体报道其新品具备人体体型识别、SL轨道及从颈部延伸至腰腿的按摩覆盖；本条为媒体报道，需继续寻找品牌原始发布页。</p><p><b>研发观察：</b>可跟踪人体识别、轨道覆盖与家具化/空间适配路线。</p><small>Aju Press报道　<a href="https://www.ajupress.com/view/20260916091670470" target="_blank" rel="noopener">事件来源 ↗</a></small></div></article><article class="event"><div class="event-date">2026-09-03</div><div class="event-body"><div class="item-head"><b>Stryv｜Oasis按摩椅进入品牌新品类</b><span class="pill">A｜品牌发布事实</span></div><p>Stryv官方新闻稿称Oasis为其首款按摩椅，发布价US$3,499，并将原Sterra家居护理业务纳入统一品牌。</p><p><b>研发观察：</b>观察新进入者如何将既有家居品牌渠道扩展到按摩椅品类。</p><small>品牌官方新闻稿　<a href="https://stryv.com/blogs/newsroom/stryv-hits-home-wellness-milestone-with-launch-of-stryv-oasis-massage-chair" target="_blank" rel="noopener">事件来源 ↗</a></small></div></article><article class="event"><div class="event-date">2026-08-28</div><div class="event-body"><div class="item-head"><b>Ceragem Wellmoa｜W4、W2两款按摩椅发布</b><span class="pill">B｜二手报道</span></div><p>韩国媒体报道：W4配置3D按摩球、36个气囊、肩部位置传感器；W2配置30个气囊和加热顶垫。企业称通过投资Wellmoa拓展不同价格带。</p><p><b>研发观察：</b>关注中端价格带产品以气囊数量、体型适配和功能组合形成分层。</p><small>Seoul Economic Daily报道　<a href="https://en.sedaily.com/finance/2026/08/28/ceragem-invests-in-wellmoa-expands-massage-chair-lineup" target="_blank" rel="noopener">事件来源 ↗</a></small></div></article></div>
 <div class="panel searchable"><h3>05｜前沿科研与论文</h3><div class="section-note">重点论文提炼研究对象、方法、实验结果、限制和研发启发；明确全文或摘要核验深度。</div><article class="item"><div class="item-head"><b>Wearable Pneumatic Soft Physiotherapy Device for Shoulder and Neck Acupoint Massage</b><span class="pill">A：论文原文</span></div>
     <p><b>研究要点：</b></p>
@@ -124,7 +153,19 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
     <small>Yasutaka Nishioka et al.; Journal of Robotics and Mechatronics 38(4), 1100-1108｜2026-08-20｜DOI：10.20965/jrm.2026.p1100　<a href="https://doi.org/10.20965/jrm.2026.p1100" target="_blank" rel="noopener">论文原文/出版页 ↗</a></small></article><article class="item"><div class="item-head"><b>Design and application of a new high-performance flexible six-axis force/torque sensor for massage therapy</b><span class="pill">未单独标注（待复核）</span></div>
     <p><b>研究要点：</b></p>
     <p><b>关键结果/限制：</b></p>
-    <small>Lu Liu et al.; Measurement 243, 116312｜2025-02-15｜DOI：10.1016/j.measurement.2024.116312　<a href="https://doi.org/10.1016/j.measurement.2024.116312" target="_blank" rel="noopener">论文原文/出版页 ↗</a></small></article></div>
+    <small>Lu Liu et al.; Measurement 243, 116312｜2025-02-15｜DOI：10.1016/j.measurement.2024.116312　<a href="https://doi.org/10.1016/j.measurement.2024.116312" target="_blank" rel="noopener">论文原文/出版页 ↗</a></small></article><article class="item"><div class="item-head"><b>Physical therapy massage robot system with human motion tracking and finger-pressing force control</b><span class="pill">A：出版方全文可核验</span></div>
+<p><b>研究要点：</b>两名持证治疗师手法采集；运动捕捉/同步视频/拇指压力传感；双RealSense D435f + OpenPose人体定位；JAKA Zu 12机械臂 + Canon六轴力传感器；PID与重复控制补偿呼吸扰动。</p>
+<p><b>关键结果/限制：</b>按摩位置跟踪误差在10mm内，Z向位置RMSE约8.3mm；人体按压保持段第6次按压时，PID+双环重复控制RMSE 0.69N，对照PID 1.95N。研究对象仅两名治疗师；机械臂系统不可直接等同家用按摩产品。</p>
+<small>Advanced Robotics｜2025-02-27｜DOI：10.1080/01691864.2025.2469695　<a href="https://doi.org/10.1080/01691864.2025.2469695" target="_blank" rel="noopener">论文原文 ↗</a></small></article>
+<article class="item"><div class="item-head"><b>A Wearable Soft Actuator for Directional Tactile Stimulation: Design and Testing</b><span class="pill">A：出版方全文可核验</span></div>
+<p><b>研究要点：</b>意大利CNR-ICMATE与Politecnico di Milano团队将NiTiCu形状记忆合金平面弹簧嵌入PDMS柔性基体，输出皮肤切向方向性刺激；使用DSC、Instron ElectroPuls E3000、LVDT、FLIR热像仪、NI数据采集模块完成材料、位移、温度和重复性测试。</p>
+<p><b>关键结果/限制：</b>10名健康志愿者；样机约60×20×8mm、6.6g；3A、0.45s ON/10s OFF时，裸肤位移约3.5mm、薄衣下超过2mm，单次约5.14J。5s冷却间隔会导致温升累积和行程下降。属于触觉反馈研究，不是按摩治疗效果研究。</p>
+<small>Advanced Intelligent Systems｜2025-03-22｜DOI：10.1002/aisy.202400899　<a href="https://doi.org/10.1002/aisy.202400899" target="_blank" rel="noopener">论文原文 ↗</a></small></article>
+<article class="item"><div class="item-head"><b>Advances in Control Techniques for Rehabilitation Exoskeleton Robots: A Systematic Review</b><span class="pill">A：开放获取综述全文</span></div>
+<p><b>研究要点：</b>Miami University团队比较康复外骨骼中的计算力矩、自适应、鲁棒/滑模、PID、导纳、MPC、LQR与AI控制路线。</p>
+<p><b>关键结果/限制：</b>综述指出导纳控制用于平衡外力与运动响应，适合人机交互；模型预测和智能控制更复杂，必须考虑模型准确性、算力和安全。对象为康复外骨骼，不能直接视作按摩器算法性能验证。</p>
+<small>Actuators｜2025-02-21｜DOI：10.3390/act14030108　<a href="https://doi.org/10.3390/act14030108" target="_blank" rel="noopener">论文原文 ↗</a></small></article>
+</div>
 <div class="panel searchable"><h3>06｜用户VOC与体验研究</h3><div class="section-note">呈现原始反馈与可确认边界；单条反馈不推断为总体趋势或医学结论。</div><article class="item"><div class="item-head"><b>京东京造肩颈按摩器P7 Ultra；肩颈使用</b><span class="pill">C-可追溯公开用户反馈；评论真实性及购买身份未逐条独立验证</span></div>
     <p class="quote">用户评论描述按摩头像小爪子、力度适中，使用后颈部感觉轻松；同页另有评论称热敷舒适、无线使用方便。此处为页面展示的用户评论摘录，不代表总体评价。</p>
     <p><b>能确认：</b>页面确实展示上述用户反馈文本；页面同时展示品类聚合印象词</p><p><b>不能推断：</b>不能推断总体满意度、医学效果、实际发生率或评论是否均为真实购买者</p>
@@ -200,6 +241,30 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <div class="item"><div class="item-head"><b>感知、交互与智能控制</b><span class="pill">从“智能化”出发</span></div><p><b>优先观察领域：</b>触觉交互、消费电子、边缘AI、传感融合、智能材料、机器人学习。</p><p><b>重点研究：</b>多传感器融合、状态估计、意图识别、个性化模型、在线校准、低功耗计算与人机反馈。</p><p><b>要回答的问题：</b>哪些状态值得感知？传感信号能否代表用户真实状态？模型错误时如何安全退回？</p></div></div>
 <div class="panel"><h3>领先团队与企业的研究方式：要追踪什么</h3><p>对每个跨行业技术方向，不只收集成果介绍，而要尽可能还原：</p><div class="two-col"><div class="subcard"><b>方法与工具</b><p>使用了什么设备、传感器、软件、算法、实验平台、数据采集工具和控制架构？</p></div><div class="subcard"><b>实验与证据</b><p>测试对象是谁？样本量多少？实验条件是什么？对照组如何设置？测量了哪些客观指标？</p></div><div class="subcard"><b>性能与边界</b><p>哪些结果已被实验支持？适用条件是什么？失效模式、误差和局限在哪里？</p></div><div class="subcard"><b>按摩产品迁移</b><p>消费级设备需要怎样改造？结构、成本、尺寸、功耗、噪声、安全与量产是否可接受？</p></div></div></div>
 <div class="panel"><h3>已纳入的跨行业研究线索</h3><div class="item"><b>机器人按摩与力控</b><p>关注机械臂末端力/力矩传感、导纳控制、轨迹与接触力分层控制。现有资料线索：<a href="https://revistas.udc.gal/index.php/JA_CEA/article/view/12150" target="_blank" rel="noopener">机器人按摩自适应导纳力控制研究 ↗</a></p></div><div class="item"><b>软体机器人与可穿戴气动执行器</b><p>关注柔性执行器、执行端力反馈、气动迟滞补偿和长期耐久。现有资料线索：<a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500365" target="_blank" rel="noopener">可穿戴气动仿生按摩执行器研究 ↗</a></p></div><div class="item"><b>机器人示教与动作复现</b><p>关注专家动作采集、运动学/动力学特征、DTW时序对齐与复现评价。现有资料线索：<a href="https://journals.sagepub.com/doi/10.1177/00368504261490723" target="_blank" rel="noopener">按摩手法运动与力学特征复现研究 ↗</a></p></div></div>
+<div class="panel"><h3>本轮深度案例｜把康复机器人与可穿戴触觉技术转成按摩产品研究线索</h3>
+<div class="item"><div class="item-head"><b>案例A｜真人手法的数字化采集与复现</b><span class="pill">康复机器人 → 按摩产品</span></div>
+<p><b>目标动作：</b>让设备学习并复现真人按压，而不是只播放固定频率的振动程序。</p>
+<p><b>领先团队的方法：</b>先同步采集治疗师手部/手臂运动和拇指压力，再用RGB-D相机与OpenPose定位人体骨架和按摩区域；执行时由六轴力传感器反馈实际作用力，并以重复控制补偿呼吸等周期扰动。</p>
+<p><b>工具链：</b>运动捕捉手套/标记、同步视频、指尖压力传感器、RealSense D435f、OpenPose、JAKA Zu 12、Canon FH-300-20、PLA 3D打印末端工具。</p>
+<p><b>迁移到家用设备：</b>不必照搬机械臂。可以先建立低成本手法采集台：动作视频/IMU或光学标记 + 接触力测量 + 时间同步；把手法编码成位置路径、法向力曲线、下压/回撤速度、周期、保持时间。若现有按摩机构不具备主动法向位移执行能力，只能先做动作/强度识别或分区振动调节，不能宣称已实现力闭环。</p>
+<p><b>建议验证：</b>至少多名操作者、多次重复、多种体型/姿态；用标准化软组织替代物先测轨迹误差、力曲线RMSE、峰值力误差、保持段波动、节律误差；再开展受控人体可用性测试。对照固定程序与学习程序，盲评舒适度、手法辨识度和重复性。</p>
+<p><b>证据边界：</b>两名治疗师的机器人实验为研究依据，不代表专家群体共识，也没有证明消费产品的治疗效果。</p>
+<p><a href="https://doi.org/10.1080/01691864.2025.2469695" target="_blank" rel="noopener">查看论文原文 ↗</a></p></div>
+<div class="item"><div class="item-head"><b>案例B｜软气动执行器与针织刚度分区共同建立反力路径</b><span class="pill">可穿戴触觉/智能纺织 → 肩颈/腰腹穿戴式按摩</span></div>
+<p><b>关键发现：</b>软执行器不一定单靠气囊本身解决力传递。Haptiknit专利把执行器嵌入具有局部软硬差异的针织套筒：贴肤侧允许局部变形，外侧/周边较高刚度区域限制无效鼓包，并用分区绑带保持接触。</p>
+<p><b>为什么值得研究：</b>这为“气囊膨胀时同时向外顶开设备”的结构难题提供了一个不同于加大绑带张力的思路——通过织物/结构的方向性刚度设计，改变执行器的反力路径和有效输出方向。</p>
+<p><b>迁移边界：</b>专利示例是前臂袖套，不能直接推定适用于颈部；颈部可用空间、曲率、脆弱解剖区域和佩戴松紧更敏感。必须做颈部仿形模型上的位移/力分布、滑移、局部压强和呼吸活动影响测试。</p>
+<p><a href="https://patents.google.com/patent/US20250209895A1/en" target="_blank" rel="noopener">查看MIT/Stanford专利全文 ↗</a></p></div>
+<div class="item"><div class="item-head"><b>案例C｜用方向性剪切触觉拓展“按摩动作词汇”</b><span class="pill">运动训练触觉 → 轻触/滑动/方向提示</span></div>
+<p><b>关键发现：</b>意大利团队将SMA平面弹簧嵌入PDMS，产生沿皮肤切向的短行程刺激；它与偏心振动不同，目标是让使用者感知方向性皮肤牵拉。</p>
+<p><b>潜在价值：</b>为“轻推、皮肤牵拉、方向提示、节律引导”等触觉动作提供新的执行原理线索；可以作为局部辅助触觉，不应先验认定能替代深层按压或揉捏。</p>
+<p><b>主要障碍：</b>热驱动、电流较大、冷却慢、重复频率低；必须先解决皮肤温度和长周期稳定性。若目标是连续按摩，当前样机参数明显不足以直接迁移。</p>
+<p><a href="https://doi.org/10.1002/aisy.202400899" target="_blank" rel="noopener">查看论文原文 ↗</a></p></div>
+<div class="item"><div class="item-head"><b>本轮结论：优先级判断</b><span class="pill">工程分析，不是已验证产品方案</span></div>
+<p><b>优先深入：</b>可变刚度织物 + 软气动执行器的反力路径设计。它与穿戴式按摩器的结构矛盾直接相关，且专利已给出结构分区和执行器布置细节。</p>
+<p><b>其次深入：</b>真人手法采集与动作参数化。它可形成按摩体验差异化的基础数据，但消费设备要简化传感与执行架构。</p>
+<p><b>暂列探索：</b>SMA方向性剪切触觉。它有新动作潜力，但冷却、温升和功耗约束明显，暂不作为主按摩执行方案。</p>
+</div></div>
 <div class="panel"><h3>研究边界</h3><p>跨行业技术只是候选解法，不等于可以直接移植。必须回到消费级按摩产品的用户任务和约束，核实原始论文/专利/产品资料，区分事实、分析、假设和待验证事项。没有证据时保留空白，不为凑齐行业类别而虚构案例。</p></div>
 </section><section id="architecture" class="page"><h2>研究方法｜从需求到技术迁移</h2><p class="muted">先升级研究能力，再扩充数据库。原有七类情报主表继续保留；本页定义需求、功能、跨行业发现、技术迁移和工程验证的研究流程。</p>
 <div class="panel"><h3>研究最终要达成什么</h3><p>建设面向消费级按摩产品创新的全球技术与市场情报网站：持续发现真实需求与可迁移技术，解释领先团队如何解决类似问题，提供可追溯证据和工程判断，帮助研发人员找到值得验证的产品创新方向。</p><div class="tags"><span>真实需求</span><span>功能抽象</span><span>跨行业发现</span><span>技术迁移</span><span>工程验证</span></div></div>
