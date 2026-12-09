@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "week_of": "2026-12-07",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "note": "本周新增为本轮完成来源核验并纳入网站的跨行业情报，不代表这些论文或专利均于本周首次发表；只记录可追溯原始来源。",
   "items": [
     {
@@ -53,6 +53,56 @@
       "evidence_grade": "B｜PCT专利公开文本",
       "verification_status": "已核验公开文本、申请人、优先权/申请/公开日期及材料结构；法律状态需官方案卷确认",
       "source_url": "https://patents.google.com/patent/WO2026062604A1/en"
+    },
+    {
+      "category": "前沿科研与论文｜可穿戴软体机器人",
+      "title": "Introducing PNEUMA: A Hybrid Soft Pneumatic Fabric Bidirectional Actuation Module for Wearable Robotics",
+      "summary": "Hellenic Mediterranean University团队提出对抗双腔织物气动模块；Wiley全文报告0.3MPa时双向峰值扭矩最高50Nm、约100mL充气体积、120g、150°运动范围。台架含万能试验机、定制关节和三种原型重复测试，并集成膝外骨骼。指标来自膝关节辅助，不可当作按摩头输出力。",
+      "source": "Advanced Robotics Research / Hellenic Mediterranean University",
+      "published_at": "2026-07-05",
+      "evidence_grade": "A｜Wiley开放获取全文",
+      "verification_status": "已核验结构、性能数据和实验方法；按摩应用迁移仍待验证",
+      "source_url": "https://doi.org/10.1002/adrr.70130"
+    },
+    {
+      "category": "前沿科研与论文｜智能纺织与软气动",
+      "title": "Programmable Fabric-Based Soft Pneumatic Actuators for Wearables: A Review",
+      "summary": "香港理工大学与澳门理工大学团队综述织物软气动执行器，覆盖针织/机织/缝制、通道/壳体/传感材料、建模及可穿戴应用。指出设计变量与执行行为关系、控制可预测性和系统集成仍有挑战。适合作为织物结构设计路线索引，不是单个样机性能验证。",
+      "source": "Small Structures / The Hong Kong Polytechnic University、Macao Polytechnic University",
+      "published_at": "2026-06-04",
+      "evidence_grade": "A｜Wiley开放获取综述全文",
+      "verification_status": "已核验出版方页面、作者机构、研究范围与限制",
+      "source_url": "https://doi.org/10.1002/sstr.202500907"
+    },
+    {
+      "category": "前沿科研与论文｜可编程变刚度软体机器人",
+      "title": "Programmable and Variable-Stiffness Robotic Skins for Pneumatic Actuation",
+      "summary": "哈工大、南洋理工等团队以结构化织物皮肤控制气动软执行器变形与弯曲刚度；三点弯曲实验报告0–100kPa时刚度108–5654N/m，5mm位移反力0.50–28.13N，并演示多自由度软夹爪。属于执行器/夹爪实验，不能把反力或抓取能力解释为人体按摩力。",
+      "source": "Advanced Intelligent Systems / Harbin Institute of Technology、Nanyang Technological University等",
+      "published_at": "2023-10-05",
+      "evidence_grade": "A｜Wiley开放获取全文",
+      "verification_status": "已核验出版方全文、作者机构、三点弯曲测试和量化结果",
+      "source_url": "https://doi.org/10.1002/aisy.202300285"
+    },
+    {
+      "category": "前沿科研与论文｜可穿戴触觉",
+      "title": "Design and Evaluation of a 3-DoF Haptic Device for Directional Shear Cues on the Forearm",
+      "summary": "IEEE Transactions on Haptics研究使用软触觉执行端、齿轮电机、六轴力/力矩、距离和压力传感器输出前臂皮肤切向剪切；受试者实验剪切力最高0.64N、法向力0.56N、行程14.3mm，四方向辨识85.1%、八方向43.5%。可启发轻推/滑动动作，但不是按摩疗效证据。",
+      "source": "IEEE Transactions on Haptics / Stanford University等作者团队",
+      "published_at": "2024-09-19",
+      "evidence_grade": "A｜PubMed论文记录与摘要",
+      "verification_status": "已核验PubMed书目信息、方法与摘要结果；未据摘要补写全文未披露细节",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38349838/"
+    },
+    {
+      "category": "前沿科研与论文｜机器人力控",
+      "title": "Variable Impedance Control for Force Tracking in Multi-Mode Robotic Back Massage",
+      "summary": "研究提出多维力传感器驱动的自适应可变阻尼导纳控制，处理背部呼吸、曲面和软组织刚度变化；摘要报告MATLAB R2024b/CoppeliaSim联合仿真RMSE<0.42N、MAE≤0.32N、r²>0.97。当前核验到的是仿真摘要，不是实体样机或人体试验。",
+      "source": "PubMed/PMC收录论文",
+      "published_at": "2026-06-29",
+      "evidence_grade": "B｜PubMed摘要/索引",
+      "verification_status": "已核验摘要与仿真平台描述；全文页面访问受限，完整方法和表格待进一步核对",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42451357/"
     }
   ]
 }
