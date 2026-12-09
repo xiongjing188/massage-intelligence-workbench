@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-09",
+  "policy": "候选线索收件箱。自动采集不等于核验通过；不得直接并入正式资料库。只有完成原始来源核验后，才可转入 intelligence-records.json。",
+  "total_candidates": 0,
+  "new_candidates_this_run": 0,
+  "items": []
+}
