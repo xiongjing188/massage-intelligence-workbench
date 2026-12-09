@@ -388,7 +388,7 @@ async function loadWeeklyIntelIntoDomains(){
         if(card.dataset.published)return dateKey(card.dataset.published);
         const pillText=card.querySelector('.pill')?.textContent||'';
         const smallText=card.querySelector('small')?.textContent||'';
-        const datePattern=/(20\\d{2})(?:[-/.年](\\d{1,2}))?(?:[-/.月](\\d{1,2}))?/;
+        const datePattern=/(20\d{2})(?:[-/.年](\d{1,2}))?(?:[-/.月](\d{1,2}))?/;
         const match=pillText.match(datePattern)||smallText.match(datePattern);
         return match?dateKey(match[0]):-1;
       };
