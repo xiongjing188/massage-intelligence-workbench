@@ -339,12 +339,13 @@ async function loadWeeklyIntelIntoDomains(){
     {prefix:'前沿科研与论文',heading:'05｜前沿科研与论文'}
   ];
   const dateKey=value=>{
-    const m=String(value??'').match(/(20\\d{2})(?:[-/.年](\\d{1,2}))?(?:[-/.月](\\d{1,2}))?/);
+    const m=String(value??'').match(/(20\d{2})(?:[-/.年](\d{1,2}))?(?:[-/.月](\d{1,2}))?/);
     return m?Number(m[1])*10000+Number(m[2]||0)*100+Number(m[3]||0):-1;
   };
   const makeCard=item=>{
-    const link=item.source_url&&/^https?:\\/\\//i.test(item.source_url)
-      ?'<a href="'+esc(item.source_url)+'" target="_blank" rel="noopener">原始来源/出版页 ↗</a>'
+    const url=String(item.source_url||'');
+    const link=url.startsWith('https://')||url.startsWith('http://')
+      ?'<a href="'+esc(url)+'" target="_blank" rel="noopener">原始来源/出版页 ↗</a>'
       :'<span class="muted">原始链接待补</span>';
     const pill=[item.evidence_grade?'证据 '+item.evidence_grade:'',item.evidence_type||''].filter(Boolean).join('｜')||'待核验线索';
     const p=(label,value)=>value?'<p><b>'+label+'：</b>'+esc(value)+'</p>':'';
