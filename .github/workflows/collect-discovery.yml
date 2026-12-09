@@ -1,6 +1,11 @@
 name: Discover global massage intelligence
 
 on:
+  push:
+    paths:
+      - '.github/workflows/collect-discovery.yml'
+      - 'scripts/collect_discovery.py'
+      - 'sources/source-registry.json'
   schedule:
     - cron: "17 1 * * *"
   workflow_dispatch:
