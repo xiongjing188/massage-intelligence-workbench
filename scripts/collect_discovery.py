@@ -28,6 +28,22 @@ def record(title, source, source_url, domain, published=None, abstract="", doi=N
       "verification_note":"自动采集候选线索；尚未完成原始来源核验。不得直接作为已证实事实展示。",
       "ingestion_policy":"仅在人工/可信来源核验通过后，才可转入 intelligence-records.json"}
 
+def is_relevant_candidate(x):
+    """Conservative relevance gate: discovery is broad, but inbox should stay on-topic."""
+    text=(clean(x.get("title",""))+" "+clean(x.get("abstract_or_snippet",""))).lower()
+    domain=x.get("domain_bucket","")
+    if domain=="科研论文":
+        return bool(re.search(r"massage|massager|percussive|soft robot|pneumatic|actuator|haptic|tactile|ergonomic|biomechan|muscle|tissue|wearable|pressure sensor|force sensor|rehabilitation robot|smart textile|按摩|触觉|气动|软体机器人|康复机器人|生物力学|肌肉|人体工学|压力传感|力传感|マッサージ|触覚|空気圧|筋肉|人間工学|마사지|촉각|압력 센서",text,re.I))
+    rules={
+      "市场研究": r"massage|massager|massage chair|massage equipment|按摩|マッサージ|마사지",
+      "竞品研究": r"massage|massager|massage chair|therabody|theragun|hyperice|skg|panasonic|beurer|bodyfriend|按摩|マッサージ|마사지",
+      "专利情报": r"patent|patented|patent application|专利|特許|특허",
+      "用户VOC": r"massage|massager|massage gun|neck massager|massage chair|按摩|マッサージ|마사지",
+      "技术研究": r"massage|massager|soft robot|pneumatic|actuator|haptic|tactile|wearable|force sensor|pressure sensor|biomechan|ergonomic|按摩|气动|软体机器人|触觉|柔性传感|生物力学|マッサージ|空気圧|触覚|마사지",
+    }
+    rule=rules.get(domain)
+    return True if not rule else bool(re.search(rule,text,re.I))
+
 def get_json(url,params=None):
     try:
         r=SESSION.get(url,params=params,timeout=35); r.raise_for_status(); return r.json()
@@ -135,6 +151,9 @@ def main():
                 found+=rss(url,"Google News RSS",t["domain"],"news_discovery",a.max_per_query)
                 time.sleep(.15)
     # Reddit public search RSS returned 404/429 during live validation; disabled until an authorized API is available.
+    before_filter=len(found)
+    found=[x for x in found if x and is_relevant_candidate(x)]
+    print(f"Relevance gate retained {len(found)} of {before_filter} discovered records; discarded {before_filter-len(found)} off-topic records.")
     old={"policy":"候选线索收件箱。自动采集不等于核验通过；不得直接并入正式资料库。","items":[]}
     if INBOX.exists():
         try: old=json.loads(INBOX.read_text(encoding="utf-8"))
