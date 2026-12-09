@@ -93,9 +93,9 @@ def arxiv(terms,days,limit):
     return out
 
 def news_locale(term):
-    if re.search(r"[\\u3040-\\u30ff]",term): return ("ja-JP","JP:ja")
-    if re.search(r"[\\uac00-\\ud7af]",term): return ("ko-KR","KR:ko")
-    if re.search(r"[\\u4e00-\\u9fff]",term): return ("zh-CN","CN:zh-Hans")
+    if any(0x3040 <= ord(ch) <= 0x30ff for ch in term): return ("ja-JP","JP:ja")
+    if any(0xac00 <= ord(ch) <= 0xd7af for ch in term): return ("ko-KR","KR:ko")
+    if any(0x4e00 <= ord(ch) <= 0x9fff for ch in term): return ("zh-CN","CN:zh-Hans")
     return ("en-US","US:en")
 
 def rss(url,source,domain,kind,limit):
