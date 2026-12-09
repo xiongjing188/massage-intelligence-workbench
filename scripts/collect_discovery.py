@@ -134,12 +134,7 @@ def main():
                 url="https://news.google.com/rss/search?q="+urllib.parse.quote(term)+f"&hl={hl}&gl={gl}&ceid={region}"
                 found+=rss(url,"Google News RSS",t["domain"],"news_discovery",a.max_per_query)
                 time.sleep(.15)
-    # Public Reddit search is a VOC lead source, not representative evidence.
-    voc=next(t for t in topics if t["id"]=="voc")
-    for term in voc["terms"]:
-        url="https://www.reddit.com/search.rss?"+urllib.parse.urlencode({"q":term,"sort":"new","t":"month"})
-        found+=rss(url,"Reddit public search RSS","用户VOC","ugc_discovery",min(a.max_per_query,5))
-        time.sleep(1)
+    # Reddit public search RSS returned 404/429 during live validation; disabled until an authorized API is available.
     old={"policy":"候选线索收件箱。自动采集不等于核验通过；不得直接并入正式资料库。","items":[]}
     if INBOX.exists():
         try: old=json.loads(INBOX.read_text(encoding="utf-8"))
