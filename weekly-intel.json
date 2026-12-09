@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "week_of": "2026-12-07",
   "updated_at": "2026-12-09",
-  "note": "本轮新增跨行业研究来自出版方全文或PubMed记录；所列论文发布日期并非本周新发表日期。所有数值按来源披露范围记录，跨行业迁移判断与原论文实验结论分开。",
+  "note": "本轮新增5条跨行业技术/论文记录，含原始来源、方法、关键数据、迁移价值与证据边界。",
   "items": [
     {
       "category": "前沿科研与论文｜康复机器人",
@@ -227,6 +227,54 @@
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
       "dedupe_key": "pubmed_ncbi_nlm_nih_gov_41600184"
+    },
+    {
+      "category": "全球技术研究｜软体机器人与自感知触觉",
+      "title": "A tactile sensing system capable of recognizing objects based on bioinspired self-sensing soft pneumatic actuator",
+      "summary": "北京理工大学与中国航天科工相关团队提出自感知软气动执行器触觉系统，利用可调高度和柔顺性，在触摸/捏取过程中识别纹理与刚度；KNN对15种纹理板识别率99.4%，对4种刚度块识别率100%。这证明执行器结构可兼作触觉信息载体，但不是人体接触力测量。",
+      "source": "Bioinspiration & Biomimetics / Beijing Institute of Technology; China Academy of Aerospace Science and Innovation",
+      "published_at": "2024-07-24",
+      "evidence_grade": "A",
+      "verification_status": "已核验PubMed题名、作者机构、DOI、摘要方法与识别结果",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38986470/",
+      "evidence_type": "同行评审期刊论文/PubMed记录",
+      "key_data": "15种纹理板识别率99.4%；4种刚度块识别率100%；KNN分类。",
+      "rd_relevance": "可研究软气动按摩头是否能利用自身压力/形变信号识别接触状态，减少独立传感器堆叠。",
+      "limitations": "原研究对象为标准纹理板与刚度块；不能外推为人体接触力精度。衣物、汗液、曲率、软组织和执行器状态需重新验证。",
+      "updated_at": "2026-12-09",
+      "dedupe_key": "pubmed_ncbi_nlm_nih_gov_38986470"
+    },
+    {
+      "category": "全球技术研究｜机器人力控与导纳控制",
+      "title": "Force Control Based on Mechanical Admittance for Robotic Massages",
+      "summary": "巴利亚多利德大学与马德里卡洛斯三世大学在Elfin 5协作机器人上集成六维力/力矩传感器和ROS 2机械导纳控制，将接触力误差转换为末端笛卡尔位置修正。参考力4N时平均误差0.49N；更换受试对象后0.79N；改变速度后1.85N。",
+      "source": "Jornadas de Automática / University of Valladolid; Universidad Carlos III de Madrid",
+      "published_at": "2025",
+      "evidence_grade": "A",
+      "verification_status": "已核验期刊页面/摘要与大学科研门户的实验指标；出版方页面本次抓取不稳定，采用DOI及机构记录交叉核对",
+      "source_url": "https://doi.org/10.17979/ja-cea.2025.46.12150",
+      "evidence_type": "会议/期刊论文与大学科研门户记录",
+      "key_data": "Elfin 5协作机器人；六维力/力矩传感器；ROS 2；参考力4N；Emean 0.49N、换受试者0.79N、换速度1.85N。",
+      "rd_relevance": "证明闭环力控必须考虑人体差异和动作速度；可作为按摩机器人控制架构参考。",
+      "limitations": "大型协作机器人架构不能直接缩小为消费级产品；若按摩设备没有主动法向位移执行机构，仅修改固件无法实现完整导纳力闭环。",
+      "updated_at": "2026-12-09",
+      "dedupe_key": "doi_org_10_17979_ja_cea_2025_46_12150"
+    },
+    {
+      "category": "全球技术研究｜机器人视觉与触觉融合",
+      "title": "Development of a massage robot based on vision-tactile fusion and adaptive force control",
+      "summary": "2024 RICAI会议论文，IEEE Xplore记录显示方案融合视觉骨骼识别与六维力传感器反馈，根据不同身体区域组织刚度变化自适应调整作用力。当前核验到IEEE摘要，未获得可核验全文，故不记录未披露的样本量和量化指标。",
+      "source": "IEEE / 2024 International Conference on Robotics, Intelligent Control and Artificial Intelligence",
+      "published_at": "2025-03-13",
+      "evidence_grade": "B",
+      "verification_status": "已核验IEEE Xplore题名、会议、DOI及摘要；全文实验细节待核",
+      "source_url": "https://ieeexplore.ieee.org/document/10911183/",
+      "evidence_type": "IEEE会议论文摘要/索引记录",
+      "key_data": "摘要披露视觉骨骼识别与六维力传感器融合；未核验量化性能数据。",
+      "rd_relevance": "为人体位置定位与接触力判断分工提供技术路线参考，避免单一传感器承担定位和力度估计。",
+      "limitations": "尚未取得全文，算法细节、样本量、实验条件和量化性能待核；不作为已验证性能结论。",
+      "updated_at": "2026-12-09",
+      "dedupe_key": "ieeexplore_ieee_org_document_10911183"
     }
   ]
 }
