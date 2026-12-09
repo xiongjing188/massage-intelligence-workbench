@@ -16,7 +16,10 @@
 - intelligence-records.json：正式累计资料库，只允许通过原始来源核验的记录进入。
 - 自动采集器不生成未经核验的研发结论，不把聚合新闻页当成原始来源，不把预印本当作同行评审论文。
 
-## 官方专利与研究注册入口\n已登记USPTO Patent Public Search/Patent Center、WIPO PATENTSCOPE、EPO Espacenet、CNIPA、J-PlatPat、KIPRIS、ClinicalTrials.gov及WHO ICTRP。它们是官方检索/案卷核验入口，不代表本轮已获得这些平台的API接入或自动抓取权限。USPTO官方说明将Patent Public Search用于公开专利文本检索、Patent Center用于申请状态与案卷查看；国际检索入口包括WIPO PATENTSCOPE与EPO Espacenet。\n\n## 各来源的核验边界
+## 官方专利与研究注册入口
+已登记USPTO Patent Public Search/Patent Center、WIPO PATENTSCOPE、EPO Espacenet、CNIPA、J-PlatPat、KIPRIS、ClinicalTrials.gov及WHO ICTRP。它们是官方检索/案卷核验入口，不代表本轮已获得这些平台的API接入或自动抓取权限。USPTO官方说明将Patent Public Search用于公开专利文本检索、Patent Center用于申请状态与案卷查看；国际检索入口包括WIPO PATENTSCOPE与EPO Espacenet。
+
+## 各来源的核验边界
 - Crossref / OpenAlex：书目发现和DOI线索；须回到出版方页面核验。
 - Europe PMC：生物医学索引/摘要或全文线索；需记录实际可访问层级。
 - arXiv：预印本线索；须标注预印本/后续正式出版状态。
@@ -28,7 +31,8 @@
 - 市场规模/付费数据库：Statista、Euromonitor、GfK/NIQ等受访问权限限制，不能声称自动抓取其付费报告。
 - 品牌官网新品：目前通过新闻检索发现候选；需要逐品牌维护官方新闻页/产品页清单并核验。
 - 电商评论：平台反爬与服务条款限制，不能假称已实现全平台自动抓取。
-- 图片：候选条目不自动抓取或展示未经核验的图片；后续须保留原始图片页面及版权/来源说明。- 研发机会：不把它作为自动搜索分类直接生成结论；必须由已核验的技术、专利、竞品或VOC证据推导，并标注工程假设与验证计划。
+- 图片：候选条目不自动抓取或展示未经核验的图片；后续须保留原始图片页面及版权/来源说明。
+- 研发机会：不把它作为自动搜索分类直接生成结论；必须由已核验的技术、专利、竞品或VOC证据推导，并标注工程假设与验证计划。
 
 ## 运维与验收
 1. 在 GitHub Actions 中查看 Discover global massage intelligence 是否按计划运行。
