@@ -55,9 +55,12 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
  <div class="subcard"><b>消费者历史数据</b><p>韩国按摩设备拥有率资料目前追溯到2018年调查，只能作为历史线索，不能代表2026年当前拥有率或需求。</p><small>用途：历史背景，不作为当前市场判断。</small></div>
 </div>
 </div>
-<div class="panel searchable"><h3>02｜全球按摩仪技术研究</h3><div class="section-note">按技术主题展示关键结构、控制方式、适用部位、成熟度和工程限制，不重复堆砌论文标题。</div><article class="item"><div class="item-head"><b>可穿戴气动仿生按摩</b><span class="pill">研究样机+人体实验；非量产验证</span></div>
-    <p>4个软按摩执行器、4个薄膜应力传感器、2个微型气源；仿生手指执行器</p><p><b>控制路径：</b>逆动力学前馈补偿+PID反馈；传感器电压标定为作用力</p>
-    <p><b>研发启示：</b>传感器靠近执行端可直接测作用强度；前馈模型补偿气动迟滞，反馈闭环修正</p><small><b>限制：</b>3.45N不能作为通用安全阈值；评估气源体积/噪声、气路泄漏、执行器疲劳、传感器漂移和人体差异。</small></article><article class="item"><div class="item-head"><b>柔性六维力/力矩传感器</b><span class="pill">论文原型；未证明消费按摩仪长期量产可靠性</span></div>
+<div class="panel searchable"><h3>02｜全球按摩仪技术研究</h3><div class="section-note">按技术主题展示关键结构、控制方式、适用部位、成熟度和工程限制，不重复堆砌论文标题。</div><article class="item"><div class="item-head"><b>可穿戴气动仿生按摩｜肩颈穴位软体理疗样机</b><span class="pill">同行评审论文；研究样机+人体实验；非量产验证</span></div>
+    <p><b>已由论文原文确认的结构：</b>4个软体按摩执行器（2个仿生拇指、2个仿生食指）、4个嵌入式薄膜应力传感器、2个微型气源、12V内部电源及控制/气动驱动单元。每个仿生手指内嵌1个薄膜应力传感器。</p>
+    <p><b>控制与测量：</b>薄膜应力传感器输出电压，经标定曲线换算为作用力；执行器逆动力学模型采用Hammerstein–Wiener方法，前馈逆补偿结合PID反馈，针对软材料迟滞与蠕变非线性进行补偿。</p>
+    <p><b>论文报告结果：</b>肩颈穴位作用力范围为0–3.45 N。该数值是该研究样机及其实验条件下的结果，不是通用人体安全阈值，也不能直接作为其他按摩产品的设计上限。</p>
+    <p><b>研发启示（工程分析）：</b>可借鉴“执行端嵌入力传感+模型前馈+反馈修正”的控制架构；迁移前需重新验证佩戴固定、人体差异、气源噪声/体积、气路泄漏、材料疲劳及传感器漂移。</p>
+    <small><b>原始来源：</b>Huang et al., Advanced Intelligent Systems, first published 2025-07-15. <a href="https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aisy.202500365" target="_blank" rel="noopener">Wiley论文全文（含结构、系统架构、传感器标定和控制方法）↗</a>　<a href="https://doi.org/10.1002/aisy.202500365" target="_blank" rel="noopener">DOI ↗</a><br><b>核验位置：</b>论文摘要、§2.1–2.3、§3.1；配置与传感器换算见§2.2，执行器数量及控制模型见§3。</small></article><article class="item"><div class="item-head"><b>柔性六维力/力矩传感器</b><span class="pill">论文原型；未证明消费按摩仪长期量产可靠性</span></div>
     <p>8分支柔性六维力传感器</p><p><b>控制路径：</b>DNN标定/解耦</p>
     <p><b>研发启示：</b>可用于区分法向力与切向/偏载力，适合复杂接触界面研究</p><small><b>限制：</b>需核对全文量程、串扰、迟滞、重复性、温漂、封装尺寸和成本；不可只用最大误差评价实际性能。</small></article><article class="item"><div class="item-head"><b>气囊结构柔性压力传感器用于学习按摩手法</b><span class="pill">论文记录已确认；技术细节待全文提取</span></div>
     <p>充气结构柔性传感器；开放获取论文</p><p><b>控制路径：</b>从题名/摘要可确认用于按摩手法学习；详细传感原理和参数尚未阅读全文核实</p>
@@ -93,11 +96,13 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <p><b>对按摩仪的意义：</b>当按摩设备与人体发生接触，控制目标不只是电机转速或位移跟踪，还涉及人体运动、组织刚度和外部扰动下的柔顺交互。导纳控制可作为“测到外力后调整运动”的方法入口；但算法复杂度必须与家用产品的执行机构、算力、成本和安全机制匹配。</p>
 <small><b>边界：</b>这是康复外骨骼控制综述，不是按摩仪性能验证；控制方法的可迁移性必须通过具体执行器和人体界面实验确认。<a href="https://doi.org/10.3390/act14030108" target="_blank" rel="noopener">论文原文 ↗</a></small></article>
 </div>
-<div class="panel searchable"><h3>03｜全球按摩仪专利情报</h3><div class="section-note">按摩仪本行业专利继续保留；同步扩展到可穿戴触觉、软体机器人、康复机器人、智能纺织和柔性驱动。跨行业检索不应只使用A61H，还应组合G06F3/016（触觉交互）、A61B5/11（人体运动测量）等分类。专利聚合页仅用于线索核对，法律状态须查官方案卷。</div><article class="item"><div class="item-head"><b>｜Percussive massage device with force meter</b><span class="pill">2025-02-27</span></div>
-    <p><b>申请人：</b>　<b>优先权日：</b>2019-05-07</p>
-    <p><b>技术关注点：</b>筋膜枪/往复敲击设备的施力估算与显示</p>
-    <p><b>权利要求/法律状态：</b>当前资料需回官方案卷核对；不得仅凭聚合页面判断有效性或自由实施。</p>
-    <small>记录：KB03-PAT-001　</small></article><article class="item"><div class="item-head"><b>｜Massage device and operating method thereof</b><span class="pill">2025-05-15</span></div>
+<div class="panel searchable"><h3>03｜全球按摩仪专利情报</h3><div class="section-note">按摩仪本行业专利继续保留；同步扩展到可穿戴触觉、软体机器人、康复机器人、智能纺织和柔性驱动。跨行业检索不应只使用A61H，还应组合G06F3/016（触觉交互）、A61B5/11（人体运动测量）等分类。专利聚合页仅用于线索核对，法律状态须查官方案卷。</div><article class="item"><div class="item-head"><b>US20250064673A1｜Percussive massage device with force meter</b><span class="pill">美国公开申请｜公开日 2025-02-27</span></div>
+    <p><b>申请人/原始受让人：</b>Therabody Inc.（专利聚合页列示；官方案卷需作最终法律核验）</p>
+    <p><b>发明人：</b>Benjamin Nazarian、Jason Wersland、Jaime Sanchez Solana、Eduardo Merino、Richard Tang。</p>
+    <p><b>优先权日：</b>2019-05-07　<b>本申请日：</b>2024-07-01　<b>公开日：</b>2025-02-27。</p>
+    <p><b>技术内容（按公开文本摘要）：</b>控制器读取电机电压，通过电压—施力查找表估算并显示筋膜枪施加的力；文本还描述可使用外部测力计测量多个电压点的实际作用力，并据此更新查找表。</p>
+    <p><b>法律状态：</b>Google Patents页面当前索引标注Pending，但其页面明确声明法律状态为自动推断、非法律结论。USPTO Patent Center案卷入口已附，具体审查/权利状态以官方案卷为准；本条不作有效性或自由实施判断。</p>
+    <small>记录：KB03-PAT-001　<a href="https://patents.google.com/patent/US20250064673A1/en" target="_blank" rel="noopener">公开文本与书目信息 ↗</a>　<a href="https://patentcenter.uspto.gov/applications/18761208" target="_blank" rel="noopener">USPTO Patent Center官方案卷 ↗</a>　<a href="https://patents.google.com/patent/US12023294B2/en" target="_blank" rel="noopener">同族已授权专利US12023294B2 ↗</a></small></article><article class="item"><div class="item-head"><b>｜Massage device and operating method thereof</b><span class="pill">2025-05-15</span></div>
     <p><b>申请人：</b>　<b>优先权日：</b>2023-11-14</p>
     <p><b>技术关注点：</b>按摩接触状态检测与刺激器响应</p>
     <p><b>权利要求/法律状态：</b>当前资料需回官方案卷核对；不得仅凭聚合页面判断有效性或自由实施。</p>
