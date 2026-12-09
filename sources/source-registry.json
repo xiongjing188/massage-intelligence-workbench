@@ -203,10 +203,10 @@
     {
       "id": "cnipa",
       "name": "中国国家知识产权局专利检索及分析系统",
-      "url": "https://pss-system.cponline.cnipa.gov.cn/",
-      "scope": "中国专利检索与审查信息",
+      "url": "https://english.cnipa.gov.cn/",
+      "scope": "中国国家知识产权局官方入口；从官方入口进入专利检索及分析服务",
       "mode": "人工/官方检索",
-      "boundary": "以官方公开文本和审查信息为准。"
+      "boundary": "旧版检索系统直链可能变更，先从CNIPA官网进入当前可用的官方检索服务。"
     },
     {
       "id": "jplatpat",
@@ -247,6 +247,14 @@
       "scope": "国际临床试验注册平台聚合检索",
       "mode": "官方检索",
       "boundary": "注册数据需回到各注册机构原始记录核验。"
+    },
+    {
+      "id": "uspto_patent_public_search",
+      "name": "USPTO Patent Public Search",
+      "url": "https://www.uspto.gov/patents/search",
+      "scope": "美国已公开专利及专利申请公开文本检索",
+      "mode": "官方检索",
+      "boundary": "用于检索公开文本；申请审查状态与案卷文件需进一步进入Patent Center核对。"
     }
   ],
   "source_governance": {
