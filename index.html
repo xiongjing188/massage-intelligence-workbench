@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>全球按摩仪行业技术与市场情报网｜V3.4</title>
+<title>全球按摩仪行业技术与市场情报网｜V3.5｜资料库审计修订</title>
 <style>
 :root{--navy:#143766;--blue:#2374d8;--bg:#f3f6fb;--ink:#182536;--muted:#64748b;--line:#e2e8f0;--card:#fff;--green:#16835d;--amber:#b56a13}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"Microsoft YaHei",Arial,sans-serif;color:var(--ink);line-height:1.58}
@@ -22,7 +22,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 .product-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 22px}.product-card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 18px #17365b0d;transition:transform .18s,box-shadow .18s}.product-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #17365b18}.product-card .photo{height:205px;background:linear-gradient(135deg,#f7f9fc,#eaf0f7);display:flex;align-items:center;justify-content:center;overflow:hidden}.product-card img{width:100%;height:100%;object-fit:contain;padding:12px;display:block}.product-card .product-info{padding:13px 14px 15px}.product-card b{display:block;font-size:14px;color:var(--navy);margin-bottom:5px}.product-card p{font-size:12px;color:var(--muted);margin:0 0 9px}.product-card a{font-size:12px;font-weight:700}.product-kicker{font-size:11px;letter-spacing:.06em;color:var(--blue);font-weight:800;margin-bottom:5px}.product-card .photo img.cover{object-fit:cover;padding:0}@media(max-width:1100px){.product-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.product-gallery{grid-template-columns:1fr}.product-card .photo{height:220px}}</style></head>
 <body><div class="shell"><aside><div class="brand">🌐 全球按摩仪<br>行业情报网</div><nav class="nav">
 <button class="active" data-page="dashboard">⌂　首页</button><button data-page="intel">▤　情报资料</button><button data-page="cross-industry">⇄　跨行业技术成果</button></nav></aside>
-<main><header><div><h1>全球按摩仪行业技术与市场情报网</h1><p>全球市场、产品、科研、专利与跨行业技术成果</p></div><div class="header-meta">全球情报研究平台｜V3.3<br>数据基线：多语种原始来源审计版｜刷新：2026-12-09</div></header>
+<main><header><div><h1>全球按摩仪行业技术与市场情报网</h1><p>全球市场、产品、科研、专利与跨行业技术成果</p></div><div class="header-meta">全球情报研究平台｜V3.5｜资料库审计修订<br>数据基线：多语种原始来源审计版｜刷新：2026-12-09</div></header>
 <div class="content">
 <section id="dashboard" class="page active">
 <h2>全球行业情报首页</h2>
@@ -37,7 +37,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 </div></section><section id="intel" class="page"><h2>情报资料｜本周重点与历史累计</h2>
 <p class="muted">每周新增/变化置顶，历史资料保留。来源链接用于追溯；证据等级和限制与内容同时展示。</p>
 <input class="searchbar" id="search" placeholder="搜索市场、技术主题、企业、新品、论文、VOC或研发机会…">
-<div class="panel" id="weekly-feed"><h3>本周新增情报｜自动更新区</h3><p class="muted" id="weekly-status">正在读取本周情报数据…</p><div id="weekly-items"></div></div>
+<div class="panel" id="weekly-feed"><h3>资料库最近入库｜来源可追溯</h3><p class="muted" id="weekly-status">正在读取累计情报资料库…</p><div id="weekly-items"></div></div>
 <div class="panel searchable"><h3>01｜全球按摩仪市场研究</h3><div class="section-note">重点看市场量级、增长预测、地区/品类结构与统计口径差异；不把商业估算冒充官方统计。</div>
 <div class="metric-grid">
  <div class="metric"><small>GVR公开页｜2025基准</small><strong>US$12.4bn</strong><span>2025年估算值</span></div>
@@ -327,24 +327,24 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <p><b>证据边界：</b>当前核验的是日本机器人学会目录和论文题录，目录本身不提供各篇完整实验结果；需逐篇打开PDF后再提取方法和数据。</p>
 <small><a href="https://www.jstage.jst.go.jp/browse/jrsj/42/9/_contents/-char/ja/" target="_blank" rel="noopener">J-STAGE日本机器人学会原始目录 ↗</a></small></div>
 </div>
-</section></section><footer>最近刷新：2026-12-09｜全球按摩仪行业技术与市场情报网 V3.3。</footer>
+</section></section><footer>最近刷新：2026-12-09｜全球按摩仪行业技术与市场情报网 V3.5｜资料库审计修订。</footer>
 </div></main></div>
 <script>
 async function loadWeeklyIntel(){
  const status=document.getElementById('weekly-status'), root=document.getElementById('weekly-items');
  if(!status||!root)return;
  try{
-  const res=await fetch('./weekly-intel.json?ts='+Date.now(),{cache:'no-store'});
+  const res=await fetch('./intelligence-records.json?ts='+Date.now(),{cache:'no-store'});
   if(!res.ok)throw new Error('HTTP '+res.status);
   const data=await res.json();
-  status.textContent=(data.week_of?'统计周期：'+data.week_of+'｜':'')+(data.updated_at?'更新：'+data.updated_at+'｜':'')+(data.items?.length||0)+' 条新增记录';
+  status.textContent=(data.updated_at?'资料库校验更新：'+data.updated_at+'｜':'')+(data.items?.length||0)+' 条累计记录';
   if(!data.items||!data.items.length){root.innerHTML='<p class="muted">当前尚无经过核验并发布的周更记录。没有可靠新增时保持空白，不以推测填充。</p>';return;}
   root.innerHTML=data.items.map(item=>{
    const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
    const link=item.source_url&&/^https?:\/\//i.test(item.source_url)?'<a href="'+esc(item.source_url)+'" target="_blank" rel="noopener">原始来源 ↗</a>':'<span class="muted">原始链接待补</span>';
    return '<div class="item"><b>'+esc(item.category)+'｜'+esc(item.title)+'</b><p>'+esc(item.summary)+'</p><p class="muted">'+esc(item.source)+'｜发布日期：'+esc(item.published_at)+'｜证据：'+esc(item.evidence_grade)+'｜核验：'+esc(item.verification_status)+'</p><p>'+link+'</p></div>';
   }).join('');
- }catch(e){status.textContent='周更数据暂不可读取：'+e.message;}
+ }catch(e){status.textContent='资料库数据暂不可读取：'+e.message;}
 }
 loadWeeklyIntel();
 const buttons=[...document.querySelectorAll('.nav button')];
