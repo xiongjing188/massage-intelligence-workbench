@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "week_of": "2026-12-07",
   "updated_at": "2026-12-09",
-  "note": "本周新增为本轮完成来源核验并纳入网站的跨行业情报，不代表这些论文或专利均于本周首次发表；只记录可追溯原始来源。",
+  "note": "本轮新增跨行业研究来自出版方全文或PubMed记录；所列论文发布日期并非本周新发表日期。所有数值按来源披露范围记录，跨行业迁移判断与原论文实验结论分开。",
   "items": [
     {
       "category": "前沿科研与论文｜康复机器人",
@@ -103,6 +103,46 @@
       "evidence_grade": "B｜PubMed摘要/索引",
       "verification_status": "已核验摘要与仿真平台描述；全文页面访问受限，完整方法和表格待进一步核对",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42451357/"
+    },
+    {
+      "category": "前沿科研与论文｜腹部生物力学",
+      "title": "A Study on the Establishment of a Variable Stiffness Physical Model of Abdominal Soft Tissue and an Interactive Massage Force Prediction Algorithm",
+      "summary": "上海理工大学团队；12名健康志愿者；自研力学平台、直线执行器和力/位移传感器，逐级采集腹部力—位移数据。比较指数/幂函数变刚度模型与Transformer；0–15mm范围预测准确率92.60%，全数据范围58.60%。样本小、全范围预测能力下降，不能作为按摩安全阈值。",
+      "source": "Machines / University of Shanghai for Science and Technology",
+      "published_at": "2025-05-22",
+      "evidence_grade": "A｜MDPI开放获取全文",
+      "verification_status": "已核验方法、样本、设备、模型结果和局限",
+      "source_url": "https://doi.org/10.3390/machines13060441"
+    },
+    {
+      "category": "前沿科研与论文｜汽车人体工程学与传感",
+      "title": "Creep-Induced Temporal Drift Modeling and Compensation of Automotive Seat Pressure Signals for Short-Term Occupant Weight Classification",
+      "summary": "同济大学团队；48点坐垫压力矩阵，30名参与者90条20秒记录；单指数模型拟合漂移、参考状态映射补偿，随机森林验证。补偿后准确率/Macro-F1/Balanced Accuracy分别提升13.1%/22.7%/17.9%。对按摩器压力片的持续接触漂移补偿有启发，但传感器与载荷条件不同需重新标定。",
+      "source": "Vehicles / Tongji University",
+      "published_at": "2026-07-01",
+      "evidence_grade": "A｜MDPI开放获取全文",
+      "verification_status": "已核验作者机构、传感器阵列、样本量、算法和量化结果",
+      "source_url": "https://doi.org/10.3390/vehicles8070149"
+    },
+    {
+      "category": "前沿科研与论文｜人因工程与舒适性评价",
+      "title": "Association of Design-Related Seat Interface Pressure Indicators with Subjective Seating Comfort and Discomfort: A Systematic Review and Meta-Analysis",
+      "summary": "广东工业大学团队检索4个数据库，纳入17项研究、11项定量综合。负荷大小与舒适度无显著相关；接触几何主要分析小幅正相关，但扩大研究范围后关联不显著。按摩产品应联合记录接触面积、峰值/分布、时间和主观评价，不建立通用压力舒适阈值。",
+      "source": "Applied Sciences / Guangdong University of Technology",
+      "published_at": "2026-11-06",
+      "evidence_grade": "A｜MDPI开放获取系统综述",
+      "verification_status": "已核验纳入研究数、统计方法、主要结果与证据限制",
+      "source_url": "https://doi.org/10.3390/app162111018"
+    },
+    {
+      "category": "前沿科研与论文｜康复外骨骼与肌电控制",
+      "title": "Evaluation of Different Controllers for Sensing-Based Movement Intention Estimation and Safe Tracking in a Simulated LSTM Network-Based Elbow Exoskeleton Robot",
+      "summary": "University of Canberra团队；高密度表面肌电与128单元LSTM估计肘关节意图，比较PID、阻抗和滑模控制。研究以模拟外骨骼为主，作者指出仍需硬件验证。可作为肌肉状态识别技术线索，不代表适合家用按摩器。",
+      "source": "Sensors / University of Canberra",
+      "published_at": "2026-01-07",
+      "evidence_grade": "A｜PubMed与MDPI记录",
+      "verification_status": "已核验书目信息、机构、HD-sEMG/LSTM架构及模拟验证边界",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41600184/"
     }
   ]
 }
