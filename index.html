@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>全球按摩仪行业技术与市场情报网｜V3.3</title>
+<title>全球按摩仪行业技术与市场情报网｜V3.4</title>
 <style>
 :root{--navy:#143766;--blue:#2374d8;--bg:#f3f6fb;--ink:#182536;--muted:#64748b;--line:#e2e8f0;--card:#fff;--green:#16835d;--amber:#b56a13}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"Microsoft YaHei",Arial,sans-serif;color:var(--ink);line-height:1.58}
@@ -22,7 +22,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 .product-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 22px}.product-card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 18px #17365b0d;transition:transform .18s,box-shadow .18s}.product-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #17365b18}.product-card .photo{height:205px;background:linear-gradient(135deg,#f7f9fc,#eaf0f7);display:flex;align-items:center;justify-content:center;overflow:hidden}.product-card img{width:100%;height:100%;object-fit:contain;padding:12px;display:block}.product-card .product-info{padding:13px 14px 15px}.product-card b{display:block;font-size:14px;color:var(--navy);margin-bottom:5px}.product-card p{font-size:12px;color:var(--muted);margin:0 0 9px}.product-card a{font-size:12px;font-weight:700}.product-kicker{font-size:11px;letter-spacing:.06em;color:var(--blue);font-weight:800;margin-bottom:5px}.product-card .photo img.cover{object-fit:cover;padding:0}@media(max-width:1100px){.product-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.product-gallery{grid-template-columns:1fr}.product-card .photo{height:220px}}</style></head>
 <body><div class="shell"><aside><div class="brand">🌐 全球按摩仪<br>行业情报网</div><nav class="nav">
 <button class="active" data-page="dashboard">⌂　首页</button><button data-page="intel">▤　情报资料</button><button data-page="cross-industry">⇄　跨行业技术成果</button></nav></aside>
-<main><header><div><h1>全球按摩仪行业技术与市场情报网</h1><p>全球市场、产品、科研、专利与跨行业技术成果</p></div><div class="header-meta">全球情报研究平台｜V3.3<br>数据基线：公开来源审计版｜刷新：2026-12-09</div></header>
+<main><header><div><h1>全球按摩仪行业技术与市场情报网</h1><p>全球市场、产品、科研、专利与跨行业技术成果</p></div><div class="header-meta">全球情报研究平台｜V3.3<br>数据基线：多语种原始来源审计版｜刷新：2026-12-09</div></header>
 <div class="content">
 <section id="dashboard" class="page active">
 <h2>全球行业情报首页</h2>
@@ -297,6 +297,36 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <div class="item"><div class="item-head"><b>案例O｜机械导纳控制：测得接触力后调整末端位置</b><span class="pill">协作机器人 → 按摩力闭环</span></div><p><b>系统：</b>Elfin 5协作机器人、六维力/力矩传感器、ROS 2；导纳控制将力误差转换为末端位置修正。</p><p><b>结果：</b>4N参考力下，平均误差随受试对象和速度变化由0.49N增至0.79N和1.85N。</p><p><b>迁移价值：</b>力闭环不能只看传感器精度，还要考虑人体差异和动作速度；控制器应在不同体型、曲率和节律下验证。</p><p><b>不可照搬：</b>协作机器人结构与家用按摩器执行机构不同；若设备没有主动法向位移机构，不能仅靠软件实现导纳力控。</p><small><a href="https://doi.org/10.17979/ja-cea.2025.46.12150" target="_blank" rel="noopener">论文原文 ↗</a></small></div>
 <div class="item"><div class="item-head"><b>案例P｜真人治疗师动作库与呼吸扰动补偿</b><span class="pill">康复机器人 → 手法复现</span></div><p><b>采集：</b>动作捕捉手套、身体标记和压力传感器；两位持证治疗师分别为10名受试者实施按摩。</p><p><b>控制：</b>PID+按压周期重复控制；人体实验增加呼吸周期重复控制。</p><p><b>结果：</b>第六次按压最大误差1.46N、RMSE0.69N。</p><p><b>迁移价值：</b>将按摩手法转化为位置、方向、力幅值、速度、节律、保持时间和呼吸扰动等可测参数。</p><p><b>限制：</b>两位治疗师样本有限，人体活动与姿态变化尚未充分解决。</p><small><a href="https://doi.org/10.1080/01691864.2025.2469695" target="_blank" rel="noopener">出版方全文 ↗</a></small></div>
 <div class="item"><div class="item-head"><b>案例Q｜视觉定位与六维力觉融合</b><span class="pill">机器人感知 → 按摩位置与接触判断</span></div><p><b>来源方案：</b>视觉骨骼识别用于人体区域定位，六维力传感器提供实时接触力反馈，并根据身体区域刚度变化调整力输出。</p><p><b>迁移价值：</b>把“找到位置”和“确认接触/控制力度”作为两套不同观测任务设计，避免单一传感器承担所有判断。</p><p><b>证据边界：</b>IEEE目前可核验摘要，尚未核实全文的量化指标、数据集与具体融合算法；本案例仅作技术路线记录。</p><small><a href="https://ieeexplore.ieee.org/document/10911183/" target="_blank" rel="noopener">IEEE原始页面 ↗</a></small></div></div>
+
+<div class="panel"><h3>新增跨语言原始研究｜中文与日本资料补充</h3>
+<div class="item"><div class="item-head"><b>案例R｜多模态交互理疗机器人：视觉定位、气动手法与力/位混合控制</b><span class="pill">中国｜清华深圳国际研究生院、沈阳工业大学</span></div>
+<p><b>研究内容：</b>提出融合视觉、触觉、力、位置与语言的多模态交互框架，集成可模拟多种医师手法的气动末端执行器；建立背部动态穴位数据集与RTOP-AcuDet识别追踪模型，并采用力/位混合控制和任务规划复现理疗手法。</p>
+<p><b>论文报告结果：</b>背部穴位识别平均误差5.52mm，平均召回率约91.43%，检测效率31.5帧/秒。</p>
+<p><b>按摩产品迁移：</b>可拆分为人体/区域定位、接触状态感知、动作执行三条链路研究；视觉定位结果不能代替接触力测量，气动末端执行器也需要独立验证输出力和贴肤安全。</p>
+<p><b>证据边界：</b>出版方页面提供HTML全文及摘要数据；具体实验对象、传感器型号、长期可靠性及消费级成本仍需进一步逐项提取，不把机器人系统性能等同于家用产品性能。</p>
+<small><a href="https://robot.sia.cn/article/doi/10.13973/j.cnki.robot.250064" target="_blank" rel="noopener">《机器人》出版方原文 ↗</a>　<a href="https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120260501888159" target="_blank" rel="noopener">国家科技期刊平台记录 ↗</a></small></div>
+<div class="item"><div class="item-head"><b>案例S｜仿中医按摩执行器：多手法机构与末端按摩力优化</b><span class="pill">中国｜东莞理工大学、华南理工大学、燕山大学</span></div>
+<p><b>研究内容：</b>围绕背部按摩执行器，分析按摩状态驱动、作用组件对末端按摩头作用力的影响；集成多种按摩手法模块，并对指揉法、指振法凸轮机构的驱动力、最大工作力矩和推杆力进行分析优化。</p>
+<p><b>工程启示：</b>研究多手法机构时，应把末端按摩力作为结构设计和传动参数优化的核心输出，而不是只比较电机转速或空载动作。可借鉴其“手法动作特征—机构模块—末端力”分析路径。</p>
+<p><b>证据边界：</b>当前出版方摘要确认研究对象、机构路线及安全保护设计；具体力值、实验工况和优化前后对比需阅读全文表格核验，本页不补写未确认数值。</p>
+<small><a href="https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2025.15.247" target="_blank" rel="noopener">《机械工程学报》出版方页面 ↗</a></small></div>
+<div class="item"><div class="item-head"><b>案例T｜气动压觉 + 电刺激滑觉/粗糙度：多模态指尖触觉装置</b><span class="pill">中国｜西安交通大学</span></div>
+<p><b>研究内容：</b>面向手康复训练，设计四气室气动压觉模块，并以电极阵列提供滑觉和粗糙度反馈；柔性材料打印集成。装置尺寸约40×30mm、质量14.8g。</p>
+<p><b>论文报告结果：</b>单气室最大力反馈12N；电刺激粗糙度识别准确率100%，滑觉/粗糙度识别率超过80%（按论文摘要表述）。</p>
+<p><b>按摩产品迁移：</b>可研究把压力、滑移与表面触感作为不同感知/反馈通道，而不是用单一压力值代表全部接触状态。电刺激部分涉及人体电气安全，不能直接移植到按摩产品，需独立评估适用部位、波形、限流和法规。</p>
+<p><b>证据边界：</b>这是指尖康复触觉装置，不是按摩器，也不证明电刺激适用于颈部或腹部按摩。</p>
+<small><a href="https://zkxb.xjtu.edu.cn/zh/article/doi/10.7652/xjtuxb202401017/" target="_blank" rel="noopener">《西安交通大学学报》出版方原文 ↗</a></small></div>
+<div class="item"><div class="item-head"><b>案例U｜肌电意图识别驱动半定制柔性康复手套</b><span class="pill">中国｜合肥工业大学</span></div>
+<p><b>研究内容：</b>柔性气动执行器配合表面肌电采集；以Myoware传感器采集肌电，经滤波和特征提取后由SVM识别运动意图，再控制气动康复手套。执行器采用Yeoh理论建模，并通过有限元分析气腔参数对弯曲角度的影响。</p>
+<p><b>按摩产品迁移：</b>可作为“人体状态/意图感知—控制策略”的跨行业参考，但肌电信号反映肌肉电活动，不等同于肌肉疲劳、疼痛或按摩需求。增加电极前应先证明其对用户体验的增益。</p>
+<p><b>证据边界：</b>期刊页面提供摘要和全文下载入口；未在摘要中披露的识别准确率、样本量和气动性能不在此推断。</p>
+<small><a href="https://xbzzs.hfut.edu.cn/xbzk/default/manuscript.html?id=482" target="_blank" rel="noopener">合肥工业大学学报出版方页面 ↗</a></small></div>
+<div class="item"><div class="item-head"><b>案例V｜机器人触觉传感与主观触感量化专题</b><span class="pill">日本｜日本机器人学会</span></div>
+<p><b>研究线索：</b>《日本机器人学会志》2024年第42卷第9期设有“仿人触觉传感器”“主观触感数值化及其应用”“带触觉的远程机器人控制”“皮肤温度刺激显示”等专题文章。</p>
+<p><b>按摩产品迁移：</b>提示触觉研发不能只测传感器精度，还应建立客观刺激参数与主观触感评价之间的映射；温度、压力、纹理和剪切感知可以分开设计评价任务。</p>
+<p><b>证据边界：</b>当前核验的是日本机器人学会目录和论文题录，目录本身不提供各篇完整实验结果；需逐篇打开PDF后再提取方法和数据。</p>
+<small><a href="https://www.jstage.jst.go.jp/browse/jrsj/42/9/_contents/-char/ja/" target="_blank" rel="noopener">J-STAGE日本机器人学会原始目录 ↗</a></small></div>
+</div>
 </section></section><footer>最近刷新：2026-12-09｜全球按摩仪行业技术与市场情报网 V3.3。</footer>
 </div></main></div>
 <script>
