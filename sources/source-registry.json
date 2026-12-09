@@ -1,0 +1,178 @@
+{
+  "registry_version": "1.0",
+  "updated_at": "2026-12-09",
+  "policy": "本注册表用于发现候选资料，不代表已核验。候选条目进入 discovery-inbox.json；只有完成原始来源核验后才可进入 intelligence-records.json。",
+  "connectors": [
+    {
+      "id": "crossref",
+      "name": "Crossref REST API",
+      "kind": "bibliographic_api",
+      "domains": [
+        "科研论文",
+        "技术研究"
+      ],
+      "url": "https://api.crossref.org/works",
+      "coverage": "跨学科学术出版物书目元数据与DOI",
+      "verification_boundary": "仅为书目发现；需回到出版方页面核对摘要、全文、日期和实验数据。"
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex API",
+      "kind": "scholarly_api",
+      "domains": [
+        "科研论文",
+        "技术研究"
+      ],
+      "url": "https://api.openalex.org/works",
+      "coverage": "全球开放学术元数据、机构、主题、引用关系",
+      "verification_boundary": "聚合索引；不能替代出版方全文。"
+    },
+    {
+      "id": "europe_pmc",
+      "name": "Europe PMC REST API",
+      "kind": "biomedical_api",
+      "domains": [
+        "科研论文",
+        "技术研究",
+        "用户VOC"
+      ],
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "coverage": "生物医学、康复、人体工学、运动科学及开放全文索引",
+      "verification_boundary": "按摘要/全文可用状态区分；医学结论须回到原文。"
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv Atom API",
+      "kind": "preprint_api",
+      "domains": [
+        "科研论文",
+        "技术研究"
+      ],
+      "url": "https://export.arxiv.org/api/query",
+      "coverage": "机器人、软体机器人、传感、控制、机器学习等预印本",
+      "verification_boundary": "预印本不等于同行评审；需标注版本与出版状态。"
+    },
+    {
+      "id": "google_news_rss",
+      "name": "Google News RSS 检索订阅",
+      "kind": "discovery_rss",
+      "domains": [
+        "全球市场研究",
+        "全球竞品研究",
+        "全球专利情报",
+        "全球用户VOC",
+        "技术研究"
+      ],
+      "url": "https://news.google.com/rss/search",
+      "coverage": "多语言公开新闻、品牌发布线索、专利新闻线索及公开用户体验讨论线索",
+      "verification_boundary": "聚合检索结果只用于发现；必须追溯并核对原始出版方、品牌、专利局或用户内容页面。"
+    },
+    {
+      "id": "reddit_search_rss",
+      "name": "Reddit公开搜索RSS",
+      "kind": "ugc_discovery_rss",
+      "domains": [
+        "全球用户VOC"
+      ],
+      "url": "https://www.reddit.com/search.rss",
+      "coverage": "公开社区中的按摩器使用体验、故障、舒适度和购买后反馈线索",
+      "verification_boundary": "仅为用户生成内容线索；不得推断总体发生率、购买真实性或医学效果；须保留原帖链接和上下文。"
+    }
+  ],
+  "search_topics": [
+    {
+      "id": "massage_mechanisms",
+      "domain": "技术研究",
+      "terms": [
+        "massage actuator mechanism",
+        "robotic massage force control",
+        "percussive massage device mechanism",
+        "按摩 执行器 机构 力控制",
+        "マッサージ ロボット 力制御"
+      ]
+    },
+    {
+      "id": "soft_robotics",
+      "domain": "技术研究",
+      "terms": [
+        "soft robotics pneumatic actuator wearable",
+        "soft pneumatic actuator tactile haptics",
+        "柔性气动执行器 软体机器人",
+        "ソフトロボティクス 空気圧アクチュエータ"
+      ]
+    },
+    {
+      "id": "sensors_control",
+      "domain": "技术研究",
+      "terms": [
+        "wearable force sensor tactile sensor electronic skin",
+        "contact sensing impedance force control wearable robot",
+        "柔性力传感器 触觉传感 人机交互",
+        "웨어러블 압력 센서 촉각 센서"
+      ]
+    },
+    {
+      "id": "ergonomics_rehab",
+      "domain": "科研论文",
+      "terms": [
+        "biomechanics ergonomics rehabilitation massage therapy",
+        "human tissue stiffness pressure comfort wearable",
+        "人体工学 生物力学 康复 按摩",
+        "人間工学 生体力学 リハビリ"
+      ]
+    },
+    {
+      "id": "patents",
+      "domain": "专利情报",
+      "terms": [
+        "massage device patent",
+        "soft pneumatic wearable actuator patent",
+        "haptic wearable body stimulation patent",
+        "按摩仪 专利 气动 按摩 传感器",
+        "マッサージ器 特許"
+      ]
+    },
+    {
+      "id": "competitors",
+      "domain": "竞品研究",
+      "terms": [
+        "massage device product launch wearable massager",
+        "massage chair new product launch",
+        "Therabody massage launch",
+        "SKG 按摩仪 新品",
+        "마사지기 신제품 출시"
+      ]
+    },
+    {
+      "id": "market",
+      "domain": "市场研究",
+      "terms": [
+        "global massage equipment market consumer trends",
+        "massage device consumer demand market report",
+        "按摩仪 市场 消费者 需求 趋势",
+        "マッサージ機 市場 消費者"
+      ]
+    },
+    {
+      "id": "voc",
+      "domain": "用户VOC",
+      "terms": [
+        "massage gun stopped working review pain complaint",
+        "neck massager uncomfortable complaint review",
+        "腰部按摩带 体验 评价 问题",
+        "首肩 マッサージ器 不満 レビュー",
+        "마사지기 불편 후기 고장"
+      ]
+    },
+    {
+      "id": "cross_industry",
+      "domain": "技术研究",
+      "terms": [
+        "rehabilitation robotics wearable robotics haptics smart textiles",
+        "automotive seat pressure sensing comfort",
+        "soft actuator bioinspired tactile feedback",
+        "康复机器人 智能纺织 触觉反馈"
+      ]
+    }
+  ]
+}
