@@ -75,8 +75,9 @@
         "全球用户VOC"
       ],
       "url": "https://www.reddit.com/search.rss",
-      "coverage": "公开社区中的按摩器使用体验、故障、舒适度和购买后反馈线索",
-      "verification_boundary": "仅为用户生成内容线索；不得推断总体发生率、购买真实性或医学效果；须保留原帖链接和上下文。"
+      "coverage": "公开社区VOC候选源；当前RSS接口返回404/429，需授权API或人工检索后再启用",
+      "verification_boundary": "本轮实测访问受限，不计入有效自动采集来源。不得宣称已抓取Reddit评论。",
+      "status": "暂不自动采集"
     }
   ],
   "search_topics": [
