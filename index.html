@@ -378,6 +378,25 @@ async function loadWeeklyIntelIntoDomains(){
       });
       anchor.after(fragment);
     }
+    // 对各领域中带有可识别发布日期的资料卡片统一按新到旧排列；缺少日期的卡片排在有日期的卡片之后。
+    document.querySelectorAll('.panel.searchable').forEach(panel=>{
+      const sectionAnchor=[...panel.children].find(el=>el.classList?.contains('section-note'))||
+        [...panel.children].find(el=>el.matches?.('h3'));
+      const cards=[...panel.children].filter(el=>el.matches?.('article.item'));
+      if(!sectionAnchor||cards.length<2)return;
+      const cardDate=card=>{
+        if(card.dataset.published)return dateKey(card.dataset.published);
+        const pillText=card.querySelector('.pill')?.textContent||'';
+        const smallText=card.querySelector('small')?.textContent||'';
+        const datePattern=/(20\\d{2})(?:[-/.年](\\d{1,2}))?(?:[-/.月](\\d{1,2}))?/;
+        const match=pillText.match(datePattern)||smallText.match(datePattern);
+        return match?dateKey(match[0]):-1;
+      };
+      const sortedCards=cards.map((card,index)=>({card,index,key:cardDate(card)}))
+        .sort((a,b)=>(b.key-a.key)||(a.index-b.index));
+      let cursor=sectionAnchor;
+      sortedCards.forEach(entry=>{cursor.after(entry.card);cursor=entry.card;});
+    });
   }catch(error){console.warn('领域新增情报暂不可读取：',error);}
 }
 loadWeeklyIntelIntoDomains();
