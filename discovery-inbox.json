@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "updated_at": "2026-12-09",
   "policy": "候选线索收件箱。自动采集不等于核验通过；不得直接并入正式资料库。只有完成原始来源核验后，才可转入 intelligence-records.json。",
-  "total_candidates": 323,
+  "total_candidates": 324,
   "new_candidates_this_run": 1,
   "items": [
     {
@@ -590,6 +590,23 @@
         "Senyao Huang"
       ],
       "discovery_kind": "scholarly_index",
+      "discovered_at": "2026-12-09",
+      "verification_status": "待核验",
+      "verification_note": "自动采集候选线索；尚未完成原始来源核验。不得直接作为已证实事实展示。",
+      "ingestion_policy": "仅在人工/可信来源核验通过后，才可转入 intelligence-records.json"
+    },
+    {
+      "discovery_id": "0f3fdcfdbb99af3cce34",
+      "title": "按摩赛道挤满了人，机器，还有机器人|解码新趋势 - 财联社",
+      "domain_bucket": "市场研究",
+      "source_name": "Google News RSS",
+      "discovery_source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VX1RKa1NTQnNDMWJTRG5CLUlqc1ZPclJiQlVxYm9ld0dzSDJWSkwwTWQ4RHNJazRueU03bXZTUElFemdmclZ3cA?oc=5",
+      "primary_source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VX1RKa1NTQnNDMWJTRG5CLUlqc1ZPclJiQlVxYm9ld0dzSDJWSkwwTWQ4RHNJazRueU03bXZTUElFemdmclZ3cA?oc=5",
+      "doi": null,
+      "published_at": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "abstract_or_snippet": "按摩赛道挤满了人，机器，还有机器人|解码新趋势 &nbsp;&nbsp; 财联社",
+      "authors": [],
+      "discovery_kind": "news_discovery",
       "discovered_at": "2026-12-09",
       "verification_status": "待核验",
       "verification_note": "自动采集候选线索；尚未完成原始来源核验。不得直接作为已证实事实展示。",
