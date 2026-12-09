@@ -174,5 +174,98 @@
         "康复机器人 智能纺织 触觉反馈"
       ]
     }
-  ]
+  ],
+  "manual_source_portals": [
+    {
+      "id": "uspto_patent_center",
+      "name": "USPTO Patent Center",
+      "url": "https://patentcenter.uspto.gov/",
+      "scope": "美国专利申请、审查过程与官方案卷",
+      "mode": "人工/逐案核验",
+      "boundary": "用于核对申请与审查法律状态；需按申请号检索，不能用聚合网站状态替代。"
+    },
+    {
+      "id": "wipo_patentscope",
+      "name": "WIPO PATENTSCOPE",
+      "url": "https://patentscope.wipo.int/",
+      "scope": "PCT国际专利申请及多国专利检索",
+      "mode": "人工/官方检索",
+      "boundary": "公开文本和国际阶段信息需区分各国家阶段法律状态。"
+    },
+    {
+      "id": "epo_espacenet",
+      "name": "EPO Espacenet",
+      "url": "https://worldwide.espacenet.com/",
+      "scope": "全球专利文献、同族与书目信息",
+      "mode": "人工/官方检索",
+      "boundary": "用于发现和专利族追踪；法律状态仍需回到相关国家专利局。"
+    },
+    {
+      "id": "cnipa",
+      "name": "中国国家知识产权局专利检索及分析系统",
+      "url": "https://pss-system.cponline.cnipa.gov.cn/",
+      "scope": "中国专利检索与审查信息",
+      "mode": "人工/官方检索",
+      "boundary": "以官方公开文本和审查信息为准。"
+    },
+    {
+      "id": "jplatpat",
+      "name": "J-PlatPat",
+      "url": "https://www.j-platpat.inpit.go.jp/",
+      "scope": "日本专利与实用新型检索",
+      "mode": "人工/官方检索",
+      "boundary": "日文题名、申请人、分类号及法律状态需逐项确认。"
+    },
+    {
+      "id": "kipris",
+      "name": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "scope": "韩国专利与实用新型检索",
+      "mode": "人工/官方检索",
+      "boundary": "韩国专利信息以官方记录为准。"
+    },
+    {
+      "id": "google_patents",
+      "name": "Google Patents",
+      "url": "https://patents.google.com/",
+      "scope": "跨国专利文献检索、关键词和同族线索",
+      "mode": "检索入口/辅助",
+      "boundary": "聚合页面法律状态为估算信息；不可作为法律意见或自由实施判断。"
+    },
+    {
+      "id": "clinicaltrials",
+      "name": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/",
+      "scope": "康复、疼痛、按摩及相关人体研究注册线索",
+      "mode": "官方检索",
+      "boundary": "注册记录不等于研究已完成或疗效已证实。"
+    },
+    {
+      "id": "who_ictRP",
+      "name": "WHO ICTRP",
+      "url": "https://trialsearch.who.int/",
+      "scope": "国际临床试验注册平台聚合检索",
+      "mode": "官方检索",
+      "boundary": "注册数据需回到各注册机构原始记录核验。"
+    }
+  ],
+  "source_governance": {
+    "primary_source_preference": [
+      "专利局/政府机构原始页面",
+      "期刊出版方/学会原始页面",
+      "品牌官网/官方新闻稿/官方产品页",
+      "原始用户帖子/评论页面",
+      "可靠媒体报道",
+      "学术聚合索引",
+      "搜索引擎摘要"
+    ],
+    "not_automated_yet": [
+      "付费市场数据库全文",
+      "需要API Key的专利数据接口",
+      "电商平台评论全量抓取",
+      "各品牌未提供RSS的官网新闻页",
+      "原始产品图片的版权与长期可用性验证"
+    ],
+    "promotion_rule": "自动发现只产生候选线索。正式入库必须核对原始来源、题名/型号/申请号、日期、作者/申请人、证据层级、可支持的结论及限制。"
+  }
 }
