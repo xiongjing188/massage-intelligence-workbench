@@ -23,7 +23,7 @@ def record(title, source, source_url, domain, published=None, abstract="", doi=N
     key=hashlib.sha256((clean(primary).lower() or title.lower()).encode()).hexdigest()[:20]
     return {"discovery_id":key,"title":title,"domain_bucket":domain,"source_name":source,
       "discovery_source_url":source_url,"primary_source_url":primary,"doi":doi,"published_at":published,
-      "abstract_or_snippet":clean(abstract)[:1800],"authors":authors or [],"discovery_kind":kind,
+      "abstract_or_snippet":clean(abstract)[:1000],"authors":authors or [],"discovery_kind":kind,
       "discovered_at":TODAY,"verification_status":"待核验",
       "verification_note":"自动采集候选线索；尚未完成原始来源核验。不得直接作为已证实事实展示。",
       "ingestion_policy":"仅在人工/可信来源核验通过后，才可转入 intelligence-records.json"}
@@ -92,6 +92,12 @@ def arxiv(terms,days,limit):
         time.sleep(1)
     return out
 
+def news_locale(term):
+    if re.search(r"[\\u3040-\\u30ff]",term): return ("ja-JP","JP:ja")
+    if re.search(r"[\\uac00-\\ud7af]",term): return ("ko-KR","KR:ko")
+    if re.search(r"[\\u4e00-\\u9fff]",term): return ("zh-CN","CN:zh-Hans")
+    return ("en-US","US:en")
+
 def rss(url,source,domain,kind,limit):
     out=[]
     try:
@@ -123,7 +129,9 @@ def main():
     for t in topics:
         if t["id"] in ("market","competitors","patents","voc","cross_industry"):
             for term in t["terms"]:
-                url="https://news.google.com/rss/search?q="+urllib.parse.quote(term)+"&hl=en-US&gl=US&ceid=US:en"
+                hl,region=news_locale(term)
+                gl,lang=region.split(":")
+                url="https://news.google.com/rss/search?q="+urllib.parse.quote(term)+f"&hl={hl}&gl={gl}&ceid={region}"
                 found+=rss(url,"Google News RSS",t["domain"],"news_discovery",a.max_per_query)
                 time.sleep(.15)
     # Public Reddit search is a VOC lead source, not representative evidence.
@@ -139,7 +147,7 @@ def main():
     by={x.get("discovery_id"):x for x in old.get("items",[]) if x.get("discovery_id")}; added=0
     for x in found:
         if x and x["discovery_id"] not in by: by[x["discovery_id"]]=x; added+=1
-    items=sorted(by.values(),key=lambda x:(x.get("discovered_at",""),x.get("title","")),reverse=True)[:5000]
+    items=sorted(by.values(),key=lambda x:(x.get("discovered_at",""),x.get("title","")),reverse=True)[:1500]
     payload={"schema_version":"1.0","updated_at":TODAY,"policy":old.get("policy", "候选线索收件箱。自动采集不等于核验通过。"),"total_candidates":len(items),"new_candidates_this_run":added,"items":items}
     INBOX.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Discovered {len(found)} candidates; {added} new; inbox total {len(items)}.")
