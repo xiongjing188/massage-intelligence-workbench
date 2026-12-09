@@ -37,7 +37,6 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 </div></section><section id="intel" class="page"><h2>情报资料｜本周重点与历史累计</h2>
 <p class="muted">每周新增/变化置顶，历史资料保留。来源链接用于追溯；证据等级和限制与内容同时展示。</p>
 <input class="searchbar" id="search" placeholder="搜索市场、技术主题、企业、新品、论文、VOC或研发机会…">
-<div class="panel" id="weekly-feed"><h3>本周新增情报｜自动更新区</h3><p class="muted" id="weekly-status">正在读取本周情报数据…</p><div id="weekly-items"></div></div>
 <div class="panel searchable"><h3>01｜全球按摩仪市场研究</h3><div class="section-note">重点看市场量级、增长预测、地区/品类结构与统计口径差异；不把商业估算冒充官方统计。</div>
 <div class="metric-grid">
  <div class="metric"><small>GVR公开页｜2025基准</small><strong>US$12.4bn</strong><span>2025年估算值</span></div>
@@ -185,14 +184,14 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <p><b>按摩产品迁移判断：</b>对只有位置控制接口、但希望增加柔顺接触能力的机构有研究价值；但仿真结果不能证明真实人体、真实机构或消费产品上达到同等误差。</p>
 <small><b>边界：</b>本条按可访问的PubMed/PMC摘要记录，未将仿真数据表述为实体样机人体实验。<a href="https://pubmed.ncbi.nlm.nih.gov/42451357/" target="_blank" rel="noopener">PubMed记录 ↗</a>　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13364311/" target="_blank" rel="noopener">PMC全文入口 ↗</a></small></article>
 
-<div class="panel searchable"><article class="item"><div class="item-head"><b>腹部软组织变刚度模型与按摩力预测算法</b><span class="pill">A｜2025开放全文</span></div><p><b>团队/方法：</b>上海理工大学康复工程与技术研究所等；12名健康志愿者；自研力学平台、直线执行器、力/位移传感器；5mm/s、最高0.25Hz逐级按压，拟合指数/幂函数模型并训练Transformer。</p><p><b>结果：</b>0–15mm范围预测准确率92.60%，全数据范围58.60%；不同体型适用模型不同。</p><p><b>迁移价值：</b>支持研究个体化腹部作用力，而不是所有人统一档位。样本仅12人，预测模型全范围性能明显下降，不能作为家用安全阈值。</p><small>Machines｜2025-05-22｜<a href="https://doi.org/10.3390/machines13060441" target="_blank" rel="noopener">论文全文 ↗</a></small></article>
+<div class="panel searchable"><h3>05｜前沿科研与论文（续）</h3><div class="section-note">延续05的资料卡片格式，保留研究方法、实验结果、迁移价值与证据边界。</div><article class="item"><div class="item-head"><b>腹部软组织变刚度模型与按摩力预测算法</b><span class="pill">A｜2025开放全文</span></div><p><b>团队/方法：</b>上海理工大学康复工程与技术研究所等；12名健康志愿者；自研力学平台、直线执行器、力/位移传感器；5mm/s、最高0.25Hz逐级按压，拟合指数/幂函数模型并训练Transformer。</p><p><b>结果：</b>0–15mm范围预测准确率92.60%，全数据范围58.60%；不同体型适用模型不同。</p><p><b>迁移价值：</b>支持研究个体化腹部作用力，而不是所有人统一档位。样本仅12人，预测模型全范围性能明显下降，不能作为家用安全阈值。</p><small>Machines｜2025-05-22｜<a href="https://doi.org/10.3390/machines13060441" target="_blank" rel="noopener">论文全文 ↗</a></small></article>
 <article class="item"><div class="item-head"><b>汽车座椅压力信号蠕变漂移建模与补偿</b><span class="pill">A｜2026开放全文</span></div><p><b>团队/方法：</b>同济大学汽车与能源工程学院；48点坐垫压力矩阵；30名参与者、90条20秒记录；单指数模型拟合漂移，参考状态映射补偿，并以随机森林验证。</p><p><b>结果：</b>76条记录通过拟合质量筛选；补偿后准确率、Macro-F1、Balanced Accuracy分别提升13.1%、22.7%、17.9%。</p><p><b>迁移价值：</b>按摩器柔性压力传感器可能随持续接触发生蠕变，单次标定和固定阈值存在误判风险。汽车座椅与按摩器的载荷/材料不同，必须重新标定。</p><small>Vehicles｜2026-07-01｜<a href="https://doi.org/10.3390/vehicles8070149" target="_blank" rel="noopener">论文全文 ↗</a></small></article>
 <article class="item"><div class="item-head"><b>座椅界面压力指标与主观舒适度：系统综述与Meta分析</b><span class="pill">A｜2026开放综述</span></div><p><b>团队/方法：</b>广东工业大学研究团队；检索4个数据库，纳入17项研究，其中11项定量综合；分别分析负荷大小、接触几何和压力分布。</p><p><b>结果：</b>负荷大小与舒适度无显著相关；接触几何在主要分析中呈小幅正相关，但扩大研究范围后关联减弱且不显著。</p><p><b>迁移价值：</b>按摩产品不能只用峰值/平均压力评价体验，应同时记录接触面积、压力集中位置、作用时间、部位和主观反馈。综述不支持通用压力舒适阈值。</p><small>Applied Sciences｜2026-11-06｜<a href="https://doi.org/10.3390/app162111018" target="_blank" rel="noopener">系统综述全文 ↗</a></small></article>
 <article class="item"><div class="item-head"><b>高密度肌电与LSTM用于肘关节外骨骼运动意图估计</b><span class="pill">A｜2026论文记录</span></div><p><b>团队/方法：</b>澳大利亚University of Canberra；高密度表面肌电采集肱二头肌、肱三头肌及前臂肌群；128单元LSTM估计关节角度，比较PID、阻抗和滑模控制。</p><p><b>迁移价值：</b>可作为肌肉状态/用户意图识别的技术路线线索，但家用按摩器增加肌电电极需要证明收益，并评估贴附、出汗、运动伪迹、清洁和成本。</p><p><b>限制：</b>研究以模拟外骨骼为主，作者指出仍需硬件验证，不能视作真实人体闭环表现。</p><small>Sensors｜2026-01-07｜<a href="https://pubmed.ncbi.nlm.nih.gov/41600184/" target="_blank" rel="noopener">PubMed记录 ↗</a>　<a href="https://doi.org/10.3390/s26020387" target="_blank" rel="noopener">DOI ↗</a></small></article><article class="item"><div class="item-head"><b>自感知仿生软气动执行器触觉系统</b><span class="pill">A｜2024 PubMed论文</span></div><p><b>团队：</b>北京理工大学、China Academy of Aerospace Science and Innovation。</p><p><b>方法：</b>将触觉传感集成到可调高度、柔顺性的软气动执行器中，机器人手通过触摸/捏取采集物体纹理和刚度信息，再用KNN识别。</p><p><b>结果：</b>15种纹理板识别率99.4%；4种刚度块识别率100%。</p><p><b>迁移价值：</b>研究“执行器本身兼做接触感知”的可能性，减少独立传感器与结构堆叠；按摩应用仍需证明能否区分人体组织接触、衣物、滑移和充气状态变化。</p><p><b>限制：</b>论文验证的是物体纹理/刚度识别，不是人体接触力的准确测量。</p><small>Bioinspiration & Biomimetics｜2024-07-24｜<a href="https://pubmed.ncbi.nlm.nih.gov/38986470/" target="_blank" rel="noopener">PubMed原始记录 ↗</a>　<a href="https://doi.org/10.1088/1748-3190/ad61a8" target="_blank" rel="noopener">DOI ↗</a></small></article>
 <article class="item"><div class="item-head"><b>柔性SMA定向触觉执行器</b><span class="pill">A｜2025 Wiley开放全文</span></div><p><b>团队：</b>意大利国家研究委员会CNR-ICMATE等。</p><p><b>结构与工具：</b>将形状记忆合金弹簧嵌入硅橡胶，通过3D打印模具成型；使用热成像评估重复动作冷却，并在裸肤及薄衣物条件下测试。</p><p><b>结果：</b>3A驱动电流、0.34mm线径时，重复行程约3.5mm，动作周期10.45秒。</p><p><b>迁移价值：</b>不是振动，而是沿皮肤切向输出方向性剪切触觉；可用于研究轻推、牵拉等差异化按摩动作。</p><p><b>限制：</b>SMA加热/冷却速度限制动作频率，3A功耗和热管理对家用产品是明显挑战；论文并未证明按摩疗效。</p><small>Advanced Intelligent Systems｜2025-03-22｜<a href="https://doi.org/10.1002/aisy.202400899" target="_blank" rel="noopener">Wiley原文 ↗</a></small></article>
 <article class="item"><div class="item-head"><b>机器人按摩：机械导纳力控制</b><span class="pill">A｜2025期刊论文</span></div><p><b>团队：</b>巴利亚多利德大学、马德里卡洛斯三世大学。</p><p><b>系统：</b>Elfin 5协作机器人、六维力/力矩传感器、ROS 2；导纳控制将测得的接触力误差转换为末端笛卡尔位移，再经逆运动学生成关节位置。</p><p><b>实验：</b>参考力4N；常规条件平均误差0.49N；更换受试对象后0.79N；改变速度后1.85N。</p><p><b>迁移价值：</b>明确展示了“测力—调整位置—维持接触力”的闭环链路，同时证明个体与速度变化会显著影响精度。</p><p><b>限制：</b>协作机械臂和六维传感器系统不能直接缩小成按摩仪方案；作者指出仍需真实皮肤模型和自适应算法。</p><small>Jornadas de Automática｜2025｜<a href="https://doi.org/10.17979/ja-cea.2025.46.12150" target="_blank" rel="noopener">期刊原文 ↗</a></small></article>
 <article class="item"><div class="item-head"><b>治疗师手法动作捕捉与指压力闭环复现</b><span class="pill">A｜2025 Advanced Robotics开放全文</span></div><p><b>团队：</b>青山学院大学、丰桥技术科学大学。</p><p><b>测量工具：</b>动作捕捉手套、手臂/手部标记、压力传感器；两位持证治疗师分别为10名受试者按摩，采集按压、揉捏、掌压和摩擦等动作。</p><p><b>控制方法：</b>PID叠加周期重复控制；人体实验进一步加入呼吸周期重复控制，补偿躯干呼吸造成的力波动。</p><p><b>结果：</b>人工肌肉实验中重复控制降低最大误差与RMSE；人体实验双环重复控制在第六次按压将最大误差降至1.46N、RMSE降至0.69N。</p><p><b>迁移价值：</b>把手法拆成轨迹、按压力、按压周期、保持时间和呼吸扰动补偿，为建立可量化按摩动作库提供了实测范例。</p><p><b>限制：</b>只研究两位治疗师；作者指出真实治疗中姿态、呼吸节律和身体活动变化仍需继续适应。</p><small>Advanced Robotics｜2025-02-27｜<a href="https://doi.org/10.1080/01691864.2025.2469695" target="_blank" rel="noopener">出版方全文 ↗</a></small></article>
-<article class="item"><div class="item-head"><b>视觉—触觉融合的机器人按摩自适应力控</b><span class="pill">B｜IEEE会议论文</span></div><p><b>来源披露：</b>2024 RICAI会议论文，2025-03-13收录IEEE Xplore。摘要描述视觉骨骼识别与六维力传感器融合，根据不同身体区域组织刚度变化调整作用力。</p><p><b>迁移价值：</b>视觉定位与力觉反馈分工：视觉解决“在哪里接触”，力觉解决“接触后施加多少力”，有助于避免仅靠电机参数推断人体接触状态。</p><p><b>证据边界：</b>目前核验到IEEE摘要，具体模型结构、样本量、量化结果和完整实验条件尚未取得可核验全文，故不补写数据。</p><small>IEEE｜DOI 10.1109/RICAI64321.2024.10911183｜<a href="https://ieeexplore.ieee.org/document/10911183/" target="_blank" rel="noopener">IEEE原始页面 ↗</a></small></article><h3>06｜用户VOC与体验研究</h3><div class="section-note">呈现原始反馈与可确认边界；单条反馈不推断为总体趋势或医学结论。</div><article class="item"><div class="item-head"><b>京东京造肩颈按摩器P7 Ultra；肩颈使用</b><span class="pill">C-可追溯公开用户反馈；评论真实性及购买身份未逐条独立验证</span></div>
+<article class="item"><div class="item-head"><b>视觉—触觉融合的机器人按摩自适应力控</b><span class="pill">B｜IEEE会议论文</span></div><p><b>来源披露：</b>2024 RICAI会议论文，2025-03-13收录IEEE Xplore。摘要描述视觉骨骼识别与六维力传感器融合，根据不同身体区域组织刚度变化调整作用力。</p><p><b>迁移价值：</b>视觉定位与力觉反馈分工：视觉解决“在哪里接触”，力觉解决“接触后施加多少力”，有助于避免仅靠电机参数推断人体接触状态。</p><p><b>证据边界：</b>目前核验到IEEE摘要，具体模型结构、样本量、量化结果和完整实验条件尚未取得可核验全文，故不补写数据。</p><small>IEEE｜DOI 10.1109/RICAI64321.2024.10911183｜<a href="https://ieeexplore.ieee.org/document/10911183/" target="_blank" rel="noopener">IEEE原始页面 ↗</a></small></article></div><div class="panel searchable"><h3>06｜用户VOC与体验研究</h3><div class="section-note">呈现原始反馈与可确认边界；单条反馈不推断为总体趋势或医学结论。</div><article class="item"><div class="item-head"><b>京东京造肩颈按摩器P7 Ultra；肩颈使用</b><span class="pill">C-可追溯公开用户反馈；评论真实性及购买身份未逐条独立验证</span></div>
     <p class="quote">京东优评页面展示的用户反馈包括：揉捏力度到位、热敷舒适、佩戴稳固、操作简单；页面也有用户提到说明书对佩戴位置和其他部位用法说明不够细。这里是对页面评论的归纳，不是逐字引语，也不代表总体评价。</p>
     <p><b>能确认：</b>页面确实展示上述用户反馈文本；页面同时展示品类聚合印象词</p><p><b>不能推断：</b>不能推断总体满意度、医学效果、实际发生率或评论是否均为真实购买者</p>
     <small>KB06-EXT-001｜京东优评公开页面；页面本次核验 2026-12-07　<a href="https://yp.jd.com/7375841243518c40746.html" target="_blank" rel="noopener">原始用户评价页面 ↗</a></small></article></div>
@@ -330,23 +329,57 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 </section></section><footer>最近刷新：2026-12-09｜全球按摩仪行业技术与市场情报网 V3.3。</footer>
 </div></main></div>
 <script>
-async function loadWeeklyIntel(){
- const status=document.getElementById('weekly-status'), root=document.getElementById('weekly-items');
- if(!status||!root)return;
- try{
-  const res=await fetch('./weekly-intel.json?ts='+Date.now(),{cache:'no-store'});
-  if(!res.ok)throw new Error('HTTP '+res.status);
-  const data=await res.json();
-  status.textContent=(data.week_of?'统计周期：'+data.week_of+'｜':'')+(data.updated_at?'更新：'+data.updated_at+'｜':'')+(data.items?.length||0)+' 条新增记录';
-  if(!data.items||!data.items.length){root.innerHTML='<p class="muted">当前尚无经过核验并发布的周更记录。没有可靠新增时保持空白，不以推测填充。</p>';return;}
-  root.innerHTML=data.items.map(item=>{
-   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-   const link=item.source_url&&/^https?:\/\//i.test(item.source_url)?'<a href="'+esc(item.source_url)+'" target="_blank" rel="noopener">原始来源 ↗</a>':'<span class="muted">原始链接待补</span>';
-   return '<div class="item"><b>'+esc(item.category)+'｜'+esc(item.title)+'</b><p>'+esc(item.summary)+'</p><p class="muted">'+esc(item.source)+'｜发布日期：'+esc(item.published_at)+'｜证据：'+esc(item.evidence_grade)+'｜核验：'+esc(item.verification_status)+'</p><p>'+link+'</p></div>';
-  }).join('');
- }catch(e){status.textContent='周更数据暂不可读取：'+e.message;}
+async function loadWeeklyIntelIntoDomains(){
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const domains=[
+    {prefix:'全球市场研究',heading:'01｜全球按摩仪市场研究'},
+    {prefix:'全球技术研究',heading:'02｜全球按摩仪技术研究'},
+    {prefix:'全球专利情报',heading:'03｜全球按摩仪专利情报'},
+    {prefix:'全球竞品研究',heading:'04｜全球按摩仪竞品研究'},
+    {prefix:'前沿科研与论文',heading:'05｜前沿科研与论文'}
+  ];
+  const dateKey=value=>{
+    const m=String(value??'').match(/(20\\d{2})(?:[-/.年](\\d{1,2}))?(?:[-/.月](\\d{1,2}))?/);
+    return m?Number(m[1])*10000+Number(m[2]||0)*100+Number(m[3]||0):-1;
+  };
+  const makeCard=item=>{
+    const link=item.source_url&&/^https?:\\/\\//i.test(item.source_url)
+      ?'<a href="'+esc(item.source_url)+'" target="_blank" rel="noopener">原始来源/出版页 ↗</a>'
+      :'<span class="muted">原始链接待补</span>';
+    const pill=[item.evidence_grade?'证据 '+item.evidence_grade:'',item.evidence_type||''].filter(Boolean).join('｜')||'待核验线索';
+    const p=(label,value)=>value?'<p><b>'+label+'：</b>'+esc(value)+'</p>':'';
+    return '<article class="item weekly-domain-item">'+
+      '<div class="item-head"><b>'+esc(item.title)+'</b><span class="pill">'+esc(pill)+'</span></div>'+
+      p('来源',item.source)+p('核心内容',item.summary)+p('关键数据',item.key_data)+
+      p('研发价值',item.rd_relevance)+p('核验状态',item.verification_status)+p('证据边界',item.limitations)+
+      '<small>发布日期：'+esc(item.published_at||'未注明')+'｜所属方向：'+esc(item.category||'')+'｜'+link+'</small>'+
+      '</article>';
+  };
+  try{
+    const response=await fetch('./weekly-intel.json?ts='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw new Error('HTTP '+response.status);
+    const data=await response.json();
+    const items=Array.isArray(data.items)?data.items:[];
+    for(const domain of domains){
+      const group=items.filter(item=>String(item.category||'').startsWith(domain.prefix));
+      if(!group.length)continue;
+      const heading=[...document.querySelectorAll('.panel.searchable h3')].find(h=>h.textContent.trim().startsWith(domain.heading));
+      if(!heading)continue;
+      const panel=heading.closest('.panel');
+      const anchor=panel.querySelector('.section-note')||heading;
+      const sorted=group.map((item,index)=>({item,index,key:dateKey(item.published_at)}))
+        .sort((a,b)=>(b.key-a.key)||(a.index-b.index));
+      const fragment=document.createDocumentFragment();
+      sorted.forEach(entry=>{
+        const template=document.createElement('template');
+        template.innerHTML=makeCard(entry.item);
+        fragment.appendChild(template.content.firstElementChild);
+      });
+      anchor.after(fragment);
+    }
+  }catch(error){console.warn('领域新增情报暂不可读取：',error);}
 }
-loadWeeklyIntel();
+loadWeeklyIntelIntoDomains();
 const buttons=[...document.querySelectorAll('.nav button')];
 buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===b.dataset.page));window.scrollTo({top:0,behavior:'smooth'});}));
 document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.searchable').forEach(p=>p.style.display=p.innerText.toLowerCase().includes(q)?'':'none');});
