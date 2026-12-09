@@ -149,6 +149,42 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <p><b>关键结果/限制：</b>综述指出导纳控制用于平衡外力与运动响应，适合人机交互；模型预测和智能控制更复杂，必须考虑模型准确性、算力和安全。对象为康复外骨骼，不能直接视作按摩器算法性能验证。</p>
 <small>Actuators｜2025-02-21｜DOI：10.3390/act14030108　<a href="https://doi.org/10.3390/act14030108" target="_blank" rel="noopener">论文原文 ↗</a></small></article>
 </div>
+
+<article class="item"><div class="item-head"><b>Introducing PNEUMA: Hybrid Soft Pneumatic Fabric Bidirectional Actuation Module for Wearable Robotics</b><span class="pill">A：Wiley开放获取全文｜2026</span></div>
+<p><b>研究团队：</b>Hellenic Mediterranean University Control Systems and Robotics Laboratory；Odysseas Simatos、Nikolaos Charalampous、Panagiotis Polygerinos。</p>
+<p><b>结构与原理：</b>两个对抗布置的充气腔体集成在单一织物软执行模块中，利用腔体预弯角度和结构布置，实现双向弯曲输出；通过刚性连接件降低充气体积，同时保留柔顺性。</p>
+<p><b>实测数据：</b>论文报告0.3MPa时双向峰值扭矩最高50Nm，充气体积约100mL，质量120g，运动范围150°；台架静态/动态实验使用万能试验机、定制关节、气动供气系统和主动关节，三种原型重复测试；并进行最高0.4MPa重复加压耐久测试。集成膝外骨骼后，在坐站、下台阶和静蹲任务中观察到肌肉激活/代谢指标变化。</p>
+<p><b>按摩产品迁移判断：</b>值得研究的是“单一织物模块内实现双向驱动”，可能帮助穿戴式按摩执行器避免单向气囊膨胀时反力路径不足。但50Nm来自膝关节外骨骼任务，不能直接当作按摩头输出力；颈肩应用必须重新设计尺寸、接触面、力臂和压力限制。</p>
+<small><b>边界：</b>论文报告的是外骨骼关节扭矩和肌肉辅助，不是人体按摩效果；需补充小尺寸化、噪声、气源、气路泄漏、疲劳、局部压强及穿戴固定实验。<a href="https://doi.org/10.1002/adrr.70130" target="_blank" rel="noopener">Wiley出版方全文 ↗</a></small></article>
+
+<article class="item"><div class="item-head"><b>Programmable Fabric-Based Soft Pneumatic Actuators for Wearables: A Review</b><span class="pill">A：Wiley开放获取综述全文｜2026</span></div>
+<p><b>研究团队：</b>香港理工大学智能可穿戴系统研究所、纺织及服装学院；澳门理工大学相关研究人员。</p>
+<p><b>研究范围：</b>系统梳理织物软气动执行器的变形模式、通道/外壳/传感材料、针织/机织/缝制制造方式，以及性能建模和可穿戴康复、人机交互应用。</p>
+<p><b>关键认识：</b>织物不只是固定气囊的外套，而可通过织物结构设计直接编码弯曲方向、刚度分布和输出力。综述同时指出，设计变量与驱动行为之间的关系尚未完全厘清，控制可预测性、精度和系统级穿戴集成仍是难点。</p>
+<p><b>按摩产品迁移判断：</b>适合建立“织物结构参数—气囊变形—反力路径—贴肤压力”的设计研究矩阵；建议比较针织、机织、缝制及局部热压/复合结构，而不是只比较气囊材料。</p>
+<small><b>边界：</b>综述不是单一新样机性能报告；不能从综述直接推导按摩设备输出力或安全阈值。<a href="https://doi.org/10.1002/sstr.202500907" target="_blank" rel="noopener">Wiley出版方全文 ↗</a></small></article>
+
+<article class="item"><div class="item-head"><b>Programmable and Variable-Stiffness Robotic Skins for Pneumatic Actuation</b><span class="pill">A：Wiley开放获取全文｜2023</span></div>
+<p><b>研究团队：</b>哈尔滨工业大学、南洋理工大学、东北大学、中国科学院深海科学与工程研究所及法国FEMTO-ST研究机构的跨机构团队。</p>
+<p><b>结构与原理：</b>将具有结构化中空单元的织物皮肤作为气动执行器外层，通过改变结构皮肤几何和气压，使同一软执行器产生不同弯曲变形与可调弯曲刚度。</p>
+<p><b>实测结果：</b>三点弯曲测试中，气压0–100kPa时弯曲刚度可从108N/m调至5654N/m；5mm位移下，反力从0.50N增至28.13N。作者还将执行器用于多自由度仿生软夹爪，完成最高1kg负载的抓取演示。</p>
+<p><b>按摩产品迁移判断：</b>可以把“外层织物结构控制刚度”用于研究按摩器外侧支撑层、局部反力层和贴肤变形层的分区设计，探索充气后力是否更多朝目标组织传递，而不是向外撑开佩戴结构。</p>
+<small><b>边界：</b>测试对象是软体执行器和夹爪，不是人体接触设备；1kg抓取能力不代表人体可用力。颈肩/腰腹需重新测量接触压力、边缘应力、变形方向和循环疲劳。<a href="https://doi.org/10.1002/aisy.202300285" target="_blank" rel="noopener">Wiley出版方全文 ↗</a></small></article>
+
+<article class="item"><div class="item-head"><b>Design and Evaluation of a 3-DoF Haptic Device for Directional Shear Cues on the Forearm</b><span class="pill">A：PubMed收录论文摘要｜2024</span></div>
+<p><b>研究团队：</b>Kyle T. Yoshida、Zane A. Zook、Hojung Choi、Ming Luo、Marcia K. O’Malley、Allison M. Okamura；IEEE Transactions on Haptics。</p>
+<p><b>结构与测量：</b>软触觉执行端向前臂皮肤施加法向力和切向剪切力；刚性外壳与齿轮电机控制剪切方向；集成六轴力/力矩传感器、距离传感器和压力传感器量化皮肤交互。</p>
+<p><b>人体实验结果：</b>受试者佩戴时，剪切力最高0.64N、法向力最高0.56N，位移最大14.3mm；四方向辨识任务准确率85.1%，八方向任务准确率43.5%。长行程线索辨识较好，且存在方向偏差。</p>
+<p><b>按摩产品迁移判断：</b>该技术说明触觉输出可以从“垂直压下/振动”扩展到可控切向牵拉。适合探索轻推、皮肤滑动、方向性触感等浅层动作，不应将其等同深层揉捏或按压。</p>
+<small><b>边界：</b>前臂触觉提示研究，不是按摩疗效研究；实验辨识率不等于用户偏好。迁移时需重新研究皮肤摩擦、衣物覆盖、局部剪切舒适阈值及不同部位差异。<a href="https://pubmed.ncbi.nlm.nih.gov/38349838/" target="_blank" rel="noopener">PubMed原始记录与摘要 ↗</a>　<a href="https://doi.org/10.1109/TOH.2024.3365669" target="_blank" rel="noopener">DOI ↗</a></small></article>
+
+<article class="item"><div class="item-head"><b>Variable Impedance Control for Force Tracking in Multi-Mode Robotic Back Massage</b><span class="pill">B：PubMed/PMC摘要与索引｜2026</span></div>
+<p><b>研究对象：</b>机器人背部按摩中的呼吸节律、人体曲面和组织刚度变化等接触不确定性。</p>
+<p><b>控制方法：</b>多维力传感器反馈驱动的自适应可变阻尼导纳控制；论文提出无虚拟刚度项的导纳模型以避免稳态跟踪误差，并用非线性自适应阻尼处理动态接触冲击。</p>
+<p><b>仿真结果：</b>MATLAB R2024b与CoppeliaSim联合仿真；摘要报告复杂按摩波形下RMSE低于0.42N、MAE不高于0.32N、决定系数r²高于0.97。</p>
+<p><b>按摩产品迁移判断：</b>对只有位置控制接口、但希望增加柔顺接触能力的机构有研究价值；但仿真结果不能证明真实人体、真实机构或消费产品上达到同等误差。</p>
+<small><b>边界：</b>本条按可访问的PubMed/PMC摘要记录，未将仿真数据表述为实体样机人体实验。<a href="https://pubmed.ncbi.nlm.nih.gov/42451357/" target="_blank" rel="noopener">PubMed记录 ↗</a>　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13364311/" target="_blank" rel="noopener">PMC全文入口 ↗</a></small></article>
+
 <div class="panel searchable"><h3>06｜用户VOC与体验研究</h3><div class="section-note">呈现原始反馈与可确认边界；单条反馈不推断为总体趋势或医学结论。</div><article class="item"><div class="item-head"><b>京东京造肩颈按摩器P7 Ultra；肩颈使用</b><span class="pill">C-可追溯公开用户反馈；评论真实性及购买身份未逐条独立验证</span></div>
     <p class="quote">京东优评页面展示的用户反馈包括：揉捏力度到位、热敷舒适、佩戴稳固、操作简单；页面也有用户提到说明书对佩戴位置和其他部位用法说明不够细。这里是对页面评论的归纳，不是逐字引语，也不代表总体评价。</p>
     <p><b>能确认：</b>页面确实展示上述用户反馈文本；页面同时展示品类聚合印象词</p><p><b>不能推断：</b>不能推断总体满意度、医学效果、实际发生率或评论是否均为真实购买者</p>
@@ -201,7 +237,49 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <p><b>暂列探索：</b>SMA方向性剪切触觉。它有新动作潜力，但冷却、温升和功耗约束明显，暂不作为主按摩执行方案。</p>
 </div></div>
 
-</section></section><footer>最近刷新：2026-12-09｜全球按摩仪行业技术与市场情报网 V3.0。</footer>
+
+<div class="panel"><h3>新增跨行业技术成果｜第二批深度案例</h3>
+<div class="item"><div class="item-head"><b>案例D｜PNEUMA双向织物气动模块：单模块双向弯曲输出</b><span class="pill">可穿戴外骨骼 → 穿戴式按摩结构</span></div>
+<p><b>原行业任务：</b>为膝关节外骨骼提供轻量、柔顺且能在两个方向输出扭矩的辅助驱动。</p>
+<p><b>方法与工具：</b>两个对抗布置的充气织物腔体；通过预弯几何与结构件降低充气体积。台架采用万能试验机、定制被动关节、气动子系统测静态扭矩；主动关节测动态性能；三种原型重复测试，并开展重复加压和疲劳实验。</p>
+<p><b>实测：</b>0.3MPa时双向峰值扭矩最高50Nm，约100mL充气体积、120g质量、150°运动范围；最高0.4MPa重复加压测试。以上为膝外骨骼执行模块指标。</p>
+<p><b>可迁移点：</b>研究穿戴式按摩器中，单个模块如何主动推压并控制回程，减少单气囊依赖弹性回弹的局限；同时可研究两个腔体对抗驱动对贴肤方向力和外侧反力的影响。</p>
+<p><b>不能直接照搬：</b>50Nm不等于按摩头法向力；模块尺寸、压力、气源和运动范围均需按按摩场景缩放，且需建立人体接触面的独立力限制。</p>
+<small><a href="https://doi.org/10.1002/adrr.70130" target="_blank" rel="noopener">Wiley原始论文全文 ↗</a></small></div>
+
+<div class="item"><div class="item-head"><b>案例E｜织物结构本身成为可编程执行器</b><span class="pill">智能纺织/软体机器人 → 穿戴结构和反力层</span></div>
+<p><b>原行业任务：</b>让织物软气动执行器在保持柔软、透气和贴身的同时，获得可设计的变形方向、刚度分布和输出力。</p>
+<p><b>研究方法：</b>2026年Wiley综述归纳针织、机织、缝制等纺织工艺，以及通道、壳体和传感材料如何共同决定执行器行为；强调通过材料与织物架构共同设计，而非仅在织物上附加气囊。</p>
+<p><b>按摩迁移：</b>将肩颈/腰腹按摩器织物拆成贴肤柔顺层、气囊约束层、外侧反力层和绑带连接区；针对每层定义刚度、伸长率、透气、耐汗、摩擦和疲劳指标。</p>
+<p><b>待验证：</b>综述指出设计参数与动作表现关系尚未完全厘清，控制可预测性与系统级穿戴集成仍是挑战；需建立织物样片—气囊组件—人体仿形件三级测试。</p>
+<small><a href="https://doi.org/10.1002/sstr.202500907" target="_blank" rel="noopener">Wiley综述全文 ↗</a></small></div>
+
+<div class="item"><div class="item-head"><b>案例F｜结构化“机器人皮肤”实现气动执行器变刚度</b><span class="pill">软体夹爪 → 按摩器外层支撑与反力结构</span></div>
+<p><b>原行业任务：</b>让同一个气动软执行器通过外层结构变化完成不同变形，并调整抗弯刚度。</p>
+<p><b>结构与测试：</b>结构化中空织物单元作为执行器皮肤；三点弯曲测试测量不同气压下的力—位移曲线，并将执行器用于多自由度仿生夹爪。</p>
+<p><b>量化结果：</b>0–100kPa时弯曲刚度从108N/m调至5654N/m；位移5mm时反力由0.50N升至28.13N。</p>
+<p><b>按摩迁移：</b>值得试验不同织物/外壳结构是否能把气囊膨胀约束成朝向人体的有效位移，或让外侧结构承担反力，避免装置被气囊顶开。建议做同气压、同气囊体积下的接触面法向力、外壳张开量和压力分布对比。</p>
+<p><b>限制：</b>原论文为执行器和夹爪测试；28.13N不是人体按摩力，1kg抓取也不是安全或舒适性证据。</p>
+<small><a href="https://doi.org/10.1002/aisy.202300285" target="_blank" rel="noopener">Wiley原始论文全文 ↗</a></small></div>
+
+<div class="item"><div class="item-head"><b>案例G｜方向性皮肤剪切：从“压下去”扩展到“沿皮肤推移”</b><span class="pill">可穿戴触觉交互 → 新型按摩动作</span></div>
+<p><b>原行业任务：</b>在手部不被占用的情况下，向前臂传递机器人/虚拟环境的方向提示。</p>
+<p><b>结构与工具：</b>软触觉执行端、齿轮电机与刚性外壳控制剪切方向；六轴力/力矩、距离及压力传感器量化接触；通过四方向和八方向任务进行受试者辨识实验。</p>
+<p><b>实测：</b>剪切力最高0.64N、法向力最高0.56N、行程最大14.3mm；四方向辨识准确率85.1%，八方向为43.5%。</p>
+<p><b>按摩迁移：</b>可研究轻推、滑动、方向性皮肤牵拉等不同于振动和垂直按压的触感动作；应先在前臂等较易控制区域验证，再评估其他部位。</p>
+<p><b>限制：</b>这是触觉提示研究，不是按摩研究；辨识率不等于舒适度。剪切力、皮肤摩擦、衣物覆盖和局部皮肤安全需独立验证。</p>
+<small><a href="https://pubmed.ncbi.nlm.nih.gov/38349838/" target="_blank" rel="noopener">PubMed论文记录 ↗</a>　<a href="https://doi.org/10.1109/TOH.2024.3365669" target="_blank" rel="noopener">DOI ↗</a></small></div>
+
+<div class="item"><div class="item-head"><b>案例H｜可变阻尼导纳控制：在接触冲击与稳态跟踪间动态切换</b><span class="pill">机器人控制 → 接触安全和力度稳定</span></div>
+<p><b>原行业任务：</b>机器人背部按摩时，面对呼吸、背部曲面和软组织刚度变化，降低接触冲击并提高多模式力跟踪。</p>
+<p><b>方法：</b>多维力传感器反馈驱动自适应可变阻尼导纳控制；采用无虚拟刚度项模型以避免稳态力误差，并通过自适应阻尼耗散动态接触能量。</p>
+<p><b>报告结果：</b>MATLAB R2024b与CoppeliaSim联合仿真，摘要报告RMSE低于0.42N、MAE不高于0.32N、r²高于0.97。</p>
+<p><b>按摩迁移：</b>对具备可控位移执行器的按摩产品，可作为研究“接触瞬间柔顺、稳态维持目标力”的控制思路；若设备只有偏心振动电机而无主动法向位移机构，则不能直接实现该导纳力闭环。</p>
+<p><b>限制：</b>当前可核验结果为仿真，不能写成真实人体实验或量产设备指标。</p>
+<small><a href="https://pubmed.ncbi.nlm.nih.gov/42451357/" target="_blank" rel="noopener">PubMed摘要记录 ↗</a>　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13364311/" target="_blank" rel="noopener">PMC全文入口 ↗</a></small></div>
+</div>
+
+</section></section><footer>最近刷新：2026-12-09｜全球按摩仪行业技术与市场情报网 V3.1。</footer>
 </div></main></div>
 <script>
 async function loadWeeklyIntel(){
