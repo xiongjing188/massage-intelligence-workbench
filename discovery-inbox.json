@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "updated_at": "2026-12-09",
   "policy": "候选线索收件箱。自动采集不等于核验通过；不得直接并入正式资料库。只有完成原始来源核验后，才可转入 intelligence-records.json。",
-  "total_candidates": 322,
-  "new_candidates_this_run": 322,
+  "total_candidates": 323,
+  "new_candidates_this_run": 1,
   "items": [
     {
       "discovery_id": "e75d933cd2de5452ca26",
@@ -981,6 +981,27 @@
         "Yuanping Liang"
       ],
       "discovery_kind": "scholarly_index",
+      "discovered_at": "2026-12-09",
+      "verification_status": "待核验",
+      "verification_note": "自动采集候选线索；尚未完成原始来源核验。不得直接作为已证实事实展示。",
+      "ingestion_policy": "仅在人工/可信来源核验通过后，才可转入 intelligence-records.json"
+    },
+    {
+      "discovery_id": "fb78dcb42ac95f77b75d",
+      "title": "中国画创作的当代传承与创新——从“文化主体性的体现”与“中华文明的国际传播”谈起",
+      "domain_bucket": "科研论文",
+      "source_name": "Crossref",
+      "discovery_source_url": "https://doi.org/10.68070/4h3cst18",
+      "primary_source_url": "https://doi.org/10.68070/4h3cst18",
+      "doi": "10.68070/4h3cst18",
+      "published_at": "2026-11-30",
+      "abstract_or_snippet": "Structured around four interlocking questions—what contemporary Chinese painting should inherit, how it should innovate, where cultural subjectivity is to be grounded, and how Chinese civilization can reach the world—this interview with Professor Cao Tiancheng distills four core insights. First, the essence of inheritance lies not in outward form but in spiritual character: what makes “Shan Shui” rather than mere scenery is its philosophical import—the joy of the benevolent and the wise, with mountains and waters as metaphors of virtue; scenery and technique may change, yet this spirit must not. Second, the boundary between innovation and alienation lies in “cultural cognition”: as Giuseppe Castiglione’s “Chinese experience” demonstrates, techniques can be learned and replicated, whereas cultural taste and spiritual ethos cannot; the tendency to privilege fabrication over brushwork, bred by the exhibition mechanism, arises precisely from the erosion of this cognition. Third, cultural s",
+      "authors": [
+        "文卿 王",
+        "天成 曹",
+        "彬 徐"
+      ],
+      "discovery_kind": "bibliographic_api",
       "discovered_at": "2026-12-09",
       "verification_status": "待核验",
       "verification_note": "自动采集候选线索；尚未完成原始来源核验。不得直接作为已证实事实展示。",
