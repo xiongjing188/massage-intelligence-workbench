@@ -1,5 +1,6 @@
 """Merge workflow-generated refresh data with latest main, deduplicating by canonical source identity."""
 import csv
+import hashlib
 import io
 import json
 import re
@@ -80,7 +81,25 @@ def deduplicate_records(items):
             merged[identity] = preferred
         else:
             merged[identity] = merge_image_metadata(current, item)
-    return [merged[key] for key in order]
+    result = [merged[key] for key in order]
+    # A slug-based dedupe_key can collide even when two source identities differ.
+    # Keep both distinct records but make their keys deterministic and unique.
+    used_keys = set()
+    for item in result:
+        key = str(item.get("dedupe_key", "") or "").strip()
+        if not key:
+            key = "source_" + hashlib.sha1(source_identity(item).encode("utf-8")).hexdigest()[:12]
+        if key in used_keys:
+            suffix = hashlib.sha1(source_identity(item).encode("utf-8")).hexdigest()[:8]
+            candidate = key + "_" + suffix
+            serial = 2
+            while candidate in used_keys:
+                candidate = key + "_" + suffix + "_" + str(serial)
+                serial += 1
+            key = candidate
+            item["dedupe_key"] = key
+        used_keys.add(key)
+    return result
 
 
 def merge_intelligence(base):
