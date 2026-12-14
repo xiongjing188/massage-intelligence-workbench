@@ -159,14 +159,18 @@ def main():
     data["week_of"] = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
     data["note"] = (data.get("note", "").rstrip() + "；自动检索候选由Europe PMC公开接口补充，候选条目明确标记为待人工核验。").strip("；")
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    week_of = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
+    prior_week_count = old_status.get("new_candidate_records", 0) if old_status.get("week_of") == week_of else 0
     status = {
         "status": "success" if succeeded == len(QUERIES) else ("partial" if succeeded else "failed"),
         "last_run_at": NOW_ISO,
         "last_success_at": NOW_ISO if succeeded == len(QUERIES) else old_status.get("last_success_at"),
+        "week_of": week_of,
         "source": "Europe PMC public API",
         "queries_attempted": len(QUERIES),
         "queries_succeeded": succeeded,
-        "new_candidate_records": len(new_items),
+        "new_candidate_records": prior_week_count + len(new_items),
+        "last_run_new_candidate_records": len(new_items),
         "total_records": len(data["items"]),
         "errors": errors,
         "note": "自动检索只负责发现并附上可追溯数据库/出版来源；候选资料不自动标记为已完成全文核验。",
