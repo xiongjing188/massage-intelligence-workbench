@@ -119,7 +119,7 @@ def is_relevant_news_title(title):
         "gift guide", "gifts for", "walmart deals", "best massage", "best of",
         "massage therapist jobs", "spa hiring", "panic buying", "top-rated wellness gifts",
         "大促", "优惠", "折扣", "促销", "优惠券", "怎么选", "产品推荐",
-        "按摩椅消费盘点", "热门排行榜", "推荐热门", "特价", "优惠活动", "抽奖", "giveaway", "raffle", "콧볼", "복코", "鼻翼缩小",
+        "按摩椅消费盘点", "热门排行榜", "推荐热门", "特价", "优惠活动", "抽奖", "等你赢", "giveaway", "raffle", "콧볼", "복코", "鼻翼缩小",
         "특가", "할인", "추천", "퀴즈", "수상", "우수브랜드", "사은품",
         "ランキング", "おすすめ", "セール", "割引", "クーポン",
     )
