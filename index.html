@@ -27,11 +27,11 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <section id="dashboard" class="page active">
 <h2>全球行业情报首页</h2>
 <div class="stats">
-<div class="stat"><span>市场研究</span><strong>2</strong><span>条已核实市场来源</span></div><div class="stat"><span>技术研究</span><strong>9</strong><span>条有来源技术记录</span></div><div class="stat"><span>专利情报</span><strong>4</strong><span>条有公开文本链接</span></div><div class="stat"><span>竞品企业</span><strong>8</strong><span>条产品/发布来源</span></div><div class="stat"><span>科研论文</span><strong>25</strong><span>条有DOI/出版页记录</span></div>
+<div class="stat"><span>市场研究</span><strong>2</strong><span>条已核实市场来源</span></div><div class="stat"><span>技术研究</span><strong>9</strong><span>条有来源技术记录</span></div><div class="stat"><span>专利情报</span><strong>0</strong><span>官方原始记录核验后恢复展示</span></div><div class="stat"><span>竞品企业</span><strong>4</strong><span>条企业官方原始来源记录</span></div><div class="stat"><span>科研论文</span><strong>29</strong><span>条官方学术数据库/出版方记录</span></div>
 </div>
 <div class="panel"><h3>重点情报</h3>
 <div class="item"><b>市场：</b>GVR与GMI公开估算口径存在差异，需分别引用，不合并为单一市场曲线。</div>
-<div class="item"><b>竞品：</b>近期颈背多模态可穿戴设备、韩国按摩椅新品及新品牌动态。</div>
+<div class="item"><b>竞品：</b>当前正式展示保留4条企业官方原始发布记录；媒体线索不再作为已确认新品展示。</div>
 <div class="item"><b>技术：</b>气动软体执行器、接触力反馈、真人手法采集与柔性触觉执行值得持续跟踪。</div>
 <div class="item"><b>科研：</b>康复机器人动作采集与周期力控、SMA方向性皮肤剪切等研究提供了新的技术线索。</div>
 </div></section><section id="intel" class="page"><h2>情报资料｜本周重点与历史累计</h2>
@@ -264,7 +264,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <p><b>主要障碍：</b>热驱动、电流较大、冷却慢、重复频率低；必须先解决皮肤温度和长周期稳定性。若目标是连续按摩，当前样机参数明显不足以直接迁移。</p>
 <p><a href="https://doi.org/10.1002/aisy.202400899" target="_blank" rel="noopener">查看论文原文 ↗</a></p></div>
 <div class="item"><div class="item-head"><b>本轮结论：优先级判断</b><span class="pill">工程分析，不是已验证产品方案</span></div>
-<p><b>优先深入：</b>可变刚度织物 + 软气动执行器的反力路径设计。它与穿戴式按摩器的结构矛盾直接相关，且专利已给出结构分区和执行器布置细节。</p>
+<p><b>优先深入：</b>先基于已核验的官方论文研究软气动执行器与织物结构的反力路径；此前Haptiknit专利线索尚未完成官方专利局核验，不再作为本轮优先级判断的证据。可参考<a href="https://doi.org/10.1002/sstr.202500907" target="_blank" rel="noopener">Small Structures官方出版记录</a>，但迁移到按摩器仍需独立验证。</p>
 <p><b>其次深入：</b>真人手法采集与动作参数化。它可形成按摩体验差异化的基础数据，但消费设备要简化传感与执行架构。</p>
 <p><b>暂列探索：</b>SMA方向性剪切触觉。它有新动作潜力，但冷却、温升和功耗约束明显，暂不作为主按摩执行方案。</p>
 </div>
@@ -390,8 +390,8 @@ loadWeeklyIntelIntoDomains();
     const patentLabel=pStatus==='blocked_missing_credentials'?'专利API待凭证':('专利候选 '+Number(patents.weekly_new_records||0)+'条');
     const voc=src.voc_import||{};
     const vocLabel=Number(voc.weekly_new_records||0)>0?'VOC '+Number(voc.weekly_new_records||0)+'条':'VOC待授权导入';
-    const coverage='科研 '+Number(pmc.weekly_new_records||0)+'条｜竞品公开动态 '+Number(news.weekly_new_records||0)+'条｜'+patentLabel+'｜'+vocLabel;
-    el.textContent=result+'：'+stamp+'｜本周累计新增候选 '+count+'条（'+coverage+'）｜自动源：Europe PMC + 多语种Google News RSS；专利API适配器已就绪，待凭证｜平台VOC待授权数据源｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.7';
+    const coverage='科研 '+Number(pmc.weekly_new_records||0)+'条｜后台新闻候选（不展示） '+Number(news.weekly_new_records||0)+'条｜'+patentLabel+'｜'+vocLabel;
+    el.textContent=result+'：'+stamp+'｜本周累计新增候选 '+count+'条（'+coverage+'）｜自动源：Europe PMC官方学术数据库；新闻聚合仅作后台发现、不进入正式展示；官方专利API待凭证｜平台VOC待授权数据源｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.7';
   }catch(e){el.textContent='自动检索计划：每周一 09:00（新加坡时间）；尚未读取到运行状态。｜全球按摩仪行业技术与市场情报网 V3.7';}
 })();
 const buttons=[...document.querySelectorAll('.nav button')];
