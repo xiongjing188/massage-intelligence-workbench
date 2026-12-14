@@ -7,8 +7,8 @@
 </style></head><body><main class="wrap">
 <a class="back" href="./">← 返回情报工作台</a>
 <h1>全球用户VOC</h1>
-<p class="muted">只展示来自合法平台导出或用户提供的真实评价记录。媒体报道、品牌宣传和未经核验的社交转述不会冒充买家VOC。</p>
-<div class="intro"><b>数据接入方式</b><p>京东、天猫/淘宝、Amazon等平台评价须通过平台允许的导出方式或授权接口取得。将记录按模板列整理后放入仓库根目录 <code>voc-import.csv</code>，每周任务会去重并导入。</p><p><a href="./voc-import.csv">查看CSV导入模板</a> · <a href="./source-register.html">查看平台数据来源与边界</a></p><div id="count" class="meta">正在读取VOC记录…</div></div>
+<p class="muted">只展示可追溯的真实用户反馈，并按来源分级：平台导出的买家评价与公开社区自述分开标注；社区反馈的购买验证状态未知，不冒充已购评价。媒体报道和品牌宣传不冒充VOC。</p>
+<div class="intro"><b>数据接入方式</b><p>京东、天猫/淘宝、Amazon等平台买家评价须通过平台允许的导出方式或授权接口取得，按模板整理后放入 <code>voc-import.csv</code>。Reddit等公开社区反馈单独标注为“公开社区反馈/购买未验证”，不混入已购评价统计。每条记录保留原始链接、日期、型号和证据边界。</p><p><a href="./voc-import.csv">查看CSV导入模板</a> · <a href="./source-register.html">查看平台数据来源与边界</a></p><div id="count" class="meta">正在读取VOC记录…</div></div>
 <div id="records"></div>
 </main><script>
 (async()=>{
@@ -19,8 +19,14 @@
   if(!res.ok)throw new Error('HTTP '+res.status);
   const data=await res.json();
   const items=(Array.isArray(data.items)?data.items:[]).filter(x=>String(x.category||'').startsWith('全球用户VOC')).sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
-  count.textContent='当前累计 '+items.length+' 条VOC导入记录。'+(items.length?'':'尚未导入真实平台评价；当前没有虚构或占位VOC。');
-  root.innerHTML=items.map(x=>'<article class="item"><div class="meta">'+esc(x.source)+'｜'+esc(x.published_at)+'｜'+esc(x.key_data)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.summary)+'</p><div class="meta"><span class="tag">待核验</span> '+esc(x.verification_status)+'</div><p class="meta">'+esc(x.rd_relevance)+'</p><a href="'+esc(x.source_url)+'" target="_blank" rel="noopener">打开原始评价/商品来源 ↗</a></article>').join('');
+  const communityCount=items.filter(x=>x.evidence_type==='public_community_voc').length;
+  const platformCount=items.length-communityCount;
+  count.textContent='当前累计 '+items.length+' 条VOC记录：平台导入评价 '+platformCount+' 条；公开社区反馈 '+communityCount+' 条（购买状态未知，单独标注）。'+(items.length?'':'尚未导入真实平台评价或社区反馈；当前没有虚构或占位VOC。');
+  root.innerHTML=items.map(x=>{
+   const isCommunity=x.evidence_type==='public_community_voc';
+   const tag=isCommunity?'公开社区反馈｜购买未验证':'平台评价导入';
+   return '<article class="item"><div class="meta">'+esc(x.source)+'｜'+esc(x.published_at)+'｜'+esc(x.key_data)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.summary)+'</p><div class="meta"><span class="tag">'+tag+'</span> '+esc(x.verification_status)+'</div><p class="meta">'+esc(x.rd_relevance)+'</p><a href="'+esc(x.source_url)+'" target="_blank" rel="noopener">打开原始评价/社区讨论 ↗</a></article>';
+  }).join('');
  }catch(e){count.textContent='暂时无法读取VOC数据：'+e.message;}
 })();
 </script></body></html>
