@@ -20,7 +20,7 @@
 <div class="source"><div class="top"><h3>中国国家知识产权局专利检索</h3><span class="tag pending">待核实接口</span></div><p>用途：中国专利申请及公告检索。</p><p>边界：目前只保留官方检索入口；未验证可稳定、合规调用的公开接口。</p><a href="https://pss-system.cponline.cnipa.gov.cn/">国家知识产权局专利检索系统</a></div>
 <div class="source"><div class="top"><h3>Google Patents</h3><span class="tag pending">辅助检索</span></div><p>用途：跨国家/地区的关键词检索、专利族及原始公开文本线索。</p><p>边界：未发现可依赖的官方公开搜索API；不使用未公开或不稳定内部接口冒充正式数据接口。</p><a href="https://patents.google.com/">Google Patents</a></div>
 </section>
-<section class="group"><h2>用户VOC：保留真实平台来源，不抓取未授权数据</h2><p><a href="./voc.html">打开独立VOC浏览页</a> · <a href="./voc-import.csv">下载/查看VOC导入模板</a>。该页独立于首页和跨行业技术成果页，不增加06/07领域排版。</p>
+<section class="group"><h2>用户VOC：保留真实平台来源，不抓取未授权数据</h2><p><a href="./voc.html">打开独立VOC浏览页</a> · <a href="./voc-import.csv">下载/查看VOC导入模板</a>。该页独立于首页和跨行业技术成果页，不增加06/07领域排版。将平台允许导出的真实评价按模板列整理并更新仓库根目录voc-import.csv，文件变更会自动触发周更任务去重导入。</p>
 <div class="source"><div class="top"><h3>京东商品评价</h3><span class="tag pending">待授权/人工采集</span></div><p>用途：国内按摩椅、颈部按摩仪、腰腹按摩仪、按摩枪等商品评价与追评。</p><p>边界：商品评价与追评常受登录、反爬和平台规则限制；未配置授权接口或用户提供的合法导出文件前，不自动抓取、不生成虚构VOC。</p><a href="https://www.jd.com/">京东</a></div>
 <div class="source"><div class="top"><h3>天猫/淘宝商品评价</h3><span class="tag pending">待授权/人工采集</span></div><p>用途：购买者对力度、舒适度、噪声、耐久性、佩戴/贴合、售后等问题的真实反馈。</p><p>边界：商品评价页面访问及数据使用受平台规则约束；需要合法导出或授权接口。</p><a href="https://www.tmall.com/">天猫</a> · <a href="https://www.taobao.com/">淘宝</a></div>
 <div class="source"><div class="top"><h3>Amazon及海外零售商评价</h3><span class="tag pending">待授权/人工采集</span></div><p>用途：海外市场真实购买评价、差评与长期使用反馈。</p><p>边界：按商品ASIN/型号采集；需遵循各平台访问和数据使用规则，不能把媒体测评代替买家VOC。</p><a href="https://www.amazon.com/">Amazon</a> · <a href="https://www.bestbuy.com/">Best Buy</a></div>
