@@ -102,6 +102,7 @@
 
 - `weekly-intel.json`：39条增至54条；新增15条市场/技术/科研资料；修正3条2026年按摩研究的原始出版链接和摘要边界；54条去重键和来源URL唯一。
 - `company-watchlist.csv`：删除2条重复企业主体，51行降至49行。
+- `competitor-dynamic-leads.csv`：修复CUCKOO记录未闭合引号导致的CSV结构错误，恢复为6条独立记录；来源字段区分企业官方发布与权威媒体原创报道。
 - 新增`patent-candidates-review.csv`：把4组候选专利线索与正式记录分开。
 - 本审计文件记录重复项、来源准入和后续核验边界。
 
