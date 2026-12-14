@@ -451,13 +451,9 @@
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
       "dedupe_key": "epmc_pmcid_pmc13862881",
-      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "image_check_status": "已核验自动提取图为Creative Commons许可标识（88×31），不是资料核心图片，已移除；不展示。",
       "key": "epmc_pmcid_pmc13862881",
-      "image_url": "https://i.creativecommons.org/l/by-nc-nd/3.0/88x31.png",
-      "image_alt": "Creative Commons License",
-      "image_credit": "图片取自该条资料原始发布页面：https://ijtmb.org/index.php/ijtmb/article/view/1481",
-      "image_source_url": "https://ijtmb.org/index.php/ijtmb/article/view/1481",
-      "image_verification": "source_page_metadata_extracted"
+      "image_verification": "rejected_non_core_or_brand_asset"
     },
     {
       "category": "前沿科研与论文｜按摩相关研究候选",
@@ -474,13 +470,9 @@
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
       "dedupe_key": "epmc_pmcid_pmc13862880",
-      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "image_check_status": "已核验自动提取图为Creative Commons许可标识（88×31），不是资料核心图片，已移除；不展示。",
       "key": "epmc_pmcid_pmc13862880",
-      "image_url": "https://i.creativecommons.org/l/by-nc-nd/3.0/88x31.png",
-      "image_alt": "Creative Commons License",
-      "image_credit": "图片取自该条资料原始发布页面：https://ijtmb.org/index.php/ijtmb/article/view/1341",
-      "image_source_url": "https://ijtmb.org/index.php/ijtmb/article/view/1341",
-      "image_verification": "source_page_metadata_extracted"
+      "image_verification": "rejected_non_core_or_brand_asset"
     },
     {
       "category": "前沿科研与论文｜按摩相关研究候选",
@@ -497,13 +489,9 @@
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
       "dedupe_key": "epmc_pmcid_pmc13862885",
-      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "image_check_status": "已核验自动提取图为Creative Commons许可标识（88×31），不是资料核心图片，已移除；不展示。",
       "key": "epmc_pmcid_pmc13862885",
-      "image_url": "https://i.creativecommons.org/l/by-nc-nd/3.0/88x31.png",
-      "image_alt": "Creative Commons License",
-      "image_credit": "图片取自该条资料原始发布页面：https://ijtmb.org/index.php/ijtmb/article/view/1453",
-      "image_source_url": "https://ijtmb.org/index.php/ijtmb/article/view/1453",
-      "image_verification": "source_page_metadata_extracted"
+      "image_verification": "rejected_non_core_or_brand_asset"
     },
     {
       "category": "前沿科研与论文｜触觉传感与生物力学候选",
