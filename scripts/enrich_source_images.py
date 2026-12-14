@@ -26,7 +26,10 @@ class SourceImages(HTMLParser):
                 self.current = []
             self.figure_depth += 1
         if tag == "img":
-            src = a.get("src") or a.get("data-src") or a.get("data-original")
+            src = a.get("src") or a.get("data-src") or a.get("data-original") or a.get("data-lazy-src") or a.get("data-original-src")
+            srcset = a.get("srcset") or a.get("data-srcset") or a.get("data-lazy-srcset")
+            if not src and srcset:
+                src = srcset.split(",")[0].strip().split(" ")[0]
             if src:
                 item = {"src": src, "alt": a.get("alt", "").strip()}
                 if self.figure_depth:
@@ -67,6 +70,9 @@ def main():
     skipped = 0
     for item in data.get("items", []):
         if item.get("image_url"):
+            if isinstance(item["image_url"], list):
+                item["image_url"] = item["image_url"][0] if item["image_url"] else ""
+            item.setdefault("image_check_status", "existing_image_preserved")
             continue
         source = item.get("source_url", "")
         if not source.startswith("https://"):
@@ -94,17 +100,19 @@ def main():
                 if chosen:
                     break
             if not chosen:
+                item["image_check_status"] = "no_image_found_in_accessible_source_html"
                 skipped += 1
                 continue
             item["image_url"] = chosen
             item["image_alt"] = candidate.get("alt") or ("原始资料配图：" + item.get("title", ""))
             item["image_credit"] = "图片取自该条资料原始发布页面：" + page_url
             item["image_source_url"] = page_url
-            item["image_verification"] = "source_page_html_extracted"
+            item["image_verification"] = "source_page_html_extracted" if parser.figures else "source_page_metadata_extracted"
+            item["image_check_status"] = "image_found_and_attached"
             added += 1
             time.sleep(0.25)
         except Exception as exc:
-            item.setdefault("image_check_status", "原始页面图片提取失败：" + type(exc).__name__)
+            item["image_check_status"] = "source_page_fetch_or_parse_failed:" + type(exc).__name__
             skipped += 1
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"checked_without_image": checked, "images_added": added, "skipped_or_no_image": skipped, "total": len(data.get("items", []))}, ensure_ascii=False))
