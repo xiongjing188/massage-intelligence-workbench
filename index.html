@@ -12,7 +12,7 @@ main{min-width:0}header{background:linear-gradient(105deg,#143766,#285d9e);color
 .panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px;margin:16px 0;box-shadow:0 3px 12px #20395b08}.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.metric{background:#f0f5fd;border-radius:12px;padding:17px}.metric strong{display:block;font-size:29px;color:#1759a8}.metric small,.metric span{display:block;color:var(--muted);font-size:12px}
 .insight{background:#fbfcff;border-left:4px solid var(--blue);padding:15px 17px;margin-top:14px}.insight p{margin:8px 0}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.tags span,.pill{background:#edf3fb;color:#315c8c;border-radius:20px;padding:3px 9px;font-size:11px}.source-row{font-size:13px;margin-top:10px}a{color:#1766bd;text-decoration:none}a:hover{text-decoration:underline}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.subcard{background:#f8fafc;border:1px solid var(--line);padding:15px;border-radius:12px}.subcard p{margin:7px 0}.mini-title{font-weight:800;margin:20px 0 8px}
-.item{border-bottom:1px solid var(--line);padding:14px 0}.item:last-child{border:0}.item p{margin:6px 0;font-size:14px}.item small,.event small{font-size:12px;color:var(--muted)}.item-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.item-head b{font-size:15px}.quote{padding:10px 13px;background:#f7f9fc;border-radius:8px;border-left:3px solid #93a9c4}
+.item{border-bottom:1px solid var(--line);padding:14px 0}.item:last-child{border:0}.item p{margin:6px 0;font-size:14px}.weekly-source-image{margin:10px 0 2px;max-width:560px}.weekly-source-image img{display:block;max-width:100%;max-height:360px;width:auto;height:auto;object-fit:contain;object-position:left center;border:1px solid var(--line);border-radius:8px;background:#f7f9fc}.weekly-source-image figcaption{font-size:11px;color:var(--muted);margin-top:4px}.item small,.event small{font-size:12px;color:var(--muted)}.item-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.item-head b{font-size:15px}.quote{padding:10px 13px;background:#f7f9fc;border-radius:8px;border-left:3px solid #93a9c4}
 .event{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}.event-date{font-weight:800;color:#235b9c;font-size:14px}.event-body p{margin:7px 0;font-size:14px}.event{grid-template-columns:110px minmax(0,1fr);align-items:start}.event-body{min-width:0}.event-media{margin-top:12px;display:block}.event-media img{display:block;width:auto;max-width:100%;max-height:440px;object-fit:contain;object-position:left center;border:1px solid var(--line);border-radius:10px;background:#f7f9fc}.event-gallery{display:flex;flex-wrap:wrap;gap:12px}.event-gallery img{max-width:min(48%,520px)}.image-credit{font-size:11px;color:var(--muted);margin-top:5px}.event-body small{display:block;margin-top:9px}@media(max-width:760px){.event{grid-template-columns:1fr;gap:4px}.event-gallery img{max-width:100%}}
 .section-note{background:#f6f9fe;padding:12px 14px;border-radius:10px;color:#4b607b;font-size:13px;margin-bottom:10px}
 .searchbar{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:14px;margin:8px 0 14px}
@@ -318,19 +318,31 @@ async function loadWeeklyIntelIntoDomains(){
     const m=String(value??'').match(/(20\d{2})(?:[-/.年](\d{1,2}))?(?:[-/.月](\d{1,2}))?/);
     return m?Number(m[1])*10000+Number(m[2]||0)*100+Number(m[3]||0):-1;
   };
+  const cleanSourceText=value=>{
+    if(!value)return '';
+    return String(value).replace(/<title[^>]*>[\\s\\S]*?<\\/title>/gi,'')
+      .replace(/<\\/(p|div|li|h[1-6]|section|article)>/gi,'\\n')
+      .replace(/<br\\s*\\/?\\s*>/gi,'\\n').replace(/<[^>]*>/g,' ')
+      .replace(/&nbsp;/gi,' ').replace(/&amp;/gi,'&').replace(/&lt;/gi,'<').replace(/&gt;/gi,'>')
+      .replace(/&#39;/g,"'").replace(/&quot;/gi,'"')
+      .split('\\n').map(x=>x.replace(/\\s+/g,' ').trim()).filter(Boolean).join('\\n');
+  };
   const makeCard=item=>{
     const url=String(item.source_url||'');
     const link=url.startsWith('https://')||url.startsWith('http://')
       ?'<a href="'+esc(url)+'" target="_blank" rel="noopener">原始来源/出版页 ↗</a>'
       :'<span class="muted">原始链接待补</span>';
     const pill=[item.evidence_grade?'证据 '+item.evidence_grade:'',item.evidence_type||''].filter(Boolean).join('｜')||'待核验线索';
-    const p=(label,value)=>value?'<p><b>'+label+'：</b>'+esc(value)+'</p>':'';
+    const p=(label,value)=>value?'<p><b>'+label+'：</b>'+esc(cleanSourceText(value)).replace(/\\n/g,'<br>')+'</p>':'';
+    const rawImage=Array.isArray(item.image_url)?item.image_url[0]:item.image_url;
+    const imageUrl=typeof rawImage==='string'&&/^https?:\\/\\//i.test(rawImage)?rawImage:'';
+    const image=imageUrl?'<figure class="weekly-source-image"><img src="'+esc(imageUrl)+'" alt="'+esc(item.image_alt||('资料原始配图：'+item.title))+'" loading="lazy"><figcaption>'+esc(item.image_credit||'图片来源：对应资料原始发布页面')+'</figcaption></figure>':'';
     return '<article class="item weekly-domain-item">'+
       '<div class="item-head"><b>'+esc(item.title)+'</b><span class="pill">'+esc(pill)+'</span></div>'+
       p('来源',item.source)+p('核心内容',item.summary)+p('关键数据',item.key_data)+
       p('研发价值',item.rd_relevance)+p('核验状态',item.verification_status)+p('证据边界',item.limitations)+
       '<small>发布日期：'+esc(item.published_at||'未注明')+'｜所属方向：'+esc(item.category||'')+'｜'+link+'</small>'+
-      '</article>';
+      image+'</article>';
   };
   try{
     const response=await fetch('./weekly-intel.json?ts='+Date.now(),{cache:'no-store'});
