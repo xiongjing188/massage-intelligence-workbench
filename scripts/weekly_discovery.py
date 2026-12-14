@@ -6,6 +6,7 @@ import sys
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,7 +16,7 @@ UTC = timezone.utc
 NOW = datetime.now(UTC)
 TODAY = NOW.date()
 SINCE = TODAY - timedelta(days=7)
-NOW_ISO = NOW.isoformat(timespec="seconds").replace("+00:00", "Z")
+NOW_ISO = datetime.now(ZoneInfo("Asia/Singapore")).isoformat(timespec="seconds")
 HEADERS = {"User-Agent": "massage-intelligence-workbench/1.0 (weekly public-literature discovery)"}
 
 QUERIES = [
@@ -133,8 +134,8 @@ def main():
     }
     STATUS_PATH.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False))
-    if succeeded == 0:
-        raise RuntimeError("All Europe PMC queries failed; weekly refresh is not successful.")
+    if succeeded != len(QUERIES):
+        raise RuntimeError(f"Only {succeeded}/{len(QUERIES)} Europe PMC queries succeeded; weekly refresh is partial or failed.")
 
 if __name__ == "__main__":
     main()
