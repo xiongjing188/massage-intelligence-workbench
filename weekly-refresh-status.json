@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_run_at": "2026-12-14T15:08:57+08:00",
-  "last_success_at": "2026-12-14T15:08:57+08:00",
+  "last_run_at": "2026-12-14T15:31:17+08:00",
+  "last_success_at": "2026-12-14T15:31:17+08:00",
   "week_of": "2026-12-14",
   "sources": {
     "europe_pmc": {
@@ -61,7 +61,7 @@
   },
   "new_candidate_records": 13,
   "last_run_new_candidate_records": 0,
-  "total_records": 37,
+  "total_records": 39,
   "errors": [],
-  "note": "正式展示只接收官方企业/机构页面、官方专利局记录、官方学术出版方/数据库及授权平台原始VOC。Google News RSS只写入candidate-news-discovery.csv，不写入正式情报库。专利：EPO OPS/USPTO ODP适配器缺少凭证时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。"
+  "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。"
 }

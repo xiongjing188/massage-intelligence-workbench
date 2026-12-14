@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "week_of": "2026-12-14",
   "updated_at": "2026-12-14",
-  "note": "正式展示准入：政府与公共机构、国际组织、权威媒体、学术科研与出版机构、专业协会/研究机构、企业及其他经核验具备公信力和专业能力的机构均可作为来源。按单条资料核验机构、作者/责任主体、原文、日期、内容和图片；媒体原创报道须标注媒体报道，不得写成官方确认。聚合RSS仅用于发现线索；专利法律事实须回查专利局记录；VOC须使用可追溯的用户原始评价。图片仅展示该条原始资料中可确认对应的一张核心图片，无图或无法确认则不展示。自动新增资料按题录、全文和原始证据核验程度分别标注。",
+  "note": "正式展示准入：政府与公共机构、国际组织、权威媒体、科研与学术出版机构、专业协会/研究机构、企业等经核验具备公信力或专业能力的机构均可作为来源。媒体原创报道须标注媒体报道，不得表述为官方确认；聚合RSS仅作发现线索。专利法律事实须回查专利局记录；VOC须来自可追溯用户原始评价。图片仅展示对应原始资料中可确认的一张核心图片，无图或无法确认则不展示。自动新增资料按题录、全文及原始证据核验程度分别标注。",
   "items": [
     {
       "category": "全球竞品研究｜公开新品与行业动态",
@@ -18,7 +18,12 @@
       "rd_relevance": "重点研究穿戴式颈背设备的反力路径、贴合调节、压力分布、热/光安全及多模态集成。",
       "limitations": "未披露接触压力范围、质量分布、温控精度、光照参数和独立测试数据。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "therabody_thermneck_official_20261020"
+      "dedupe_key": "therabody_thermneck_official_20261020",
+      "image_url": "http://www.therabody.com/cdn/shop/articles/Fall-NPI-Press-Release-Blog-Hero.webp?v=1792458765",
+      "image_alt": "原始资料配图：ThermNeck & Upper Back：可穿戴颈背揉捏与热/光多模态设备",
+      "image_credit": "图片取自该条资料原始发布页面：https://www.therabody.com/blogs/news/therabody-launches-thermneck-upper-back-and-thermface-massage-bringing-targeted-relief-to-the-neck-back-jaw-and-face",
+      "image_source_url": "https://www.therabody.com/blogs/news/therabody-launches-thermneck-upper-back-and-thermface-massage-bringing-targeted-relief-to-the-neck-back-jaw-and-face",
+      "image_verification": "source_page_html_extracted"
     },
     {
       "category": "全球竞品研究｜公开新品与行业动态",
@@ -34,7 +39,12 @@
       "rd_relevance": "可研究用户状态指标如何参与按摩体验个性化；需将生理状态评估与机械接触/压力闭环分开设计和验证。",
       "limitations": "官方明确为生活健康用途，不用于医疗诊断；页面未证明设备端直接采集按摩头压力或自动闭环调节接触力。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "osim_udream_ai_official_rppg_product_page"
+      "dedupe_key": "osim_udream_ai_official_rppg_product_page",
+      "image_url": "http://us.osim.com/cdn/shop/files/Artboard_1_48e2e4cb-6874-4424-98f9-62ad97618e79_grande.png?v=1796664561",
+      "image_alt": "原始资料配图：OSIM uDream·AI：rPPG健康指标与按摩体验个性化",
+      "image_credit": "图片取自该条资料原始发布页面：https://us.osim.com/products/udream-ai-well-being-massage-chair",
+      "image_source_url": "https://us.osim.com/products/udream-ai-well-being-massage-chair",
+      "image_verification": "source_page_html_extracted"
     },
     {
       "category": "全球竞品研究｜公开新品与行业动态",
@@ -50,7 +60,12 @@
       "rd_relevance": "可作为中端按摩椅的身体定位、参数可调、轨道柔性和多执行机构组合的竞品样本。",
       "limitations": "未披露身体扫描传感器类型、定位误差、接触力反馈方式和成本结构。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "ogawa_refresh3d_official_20261009"
+      "dedupe_key": "ogawa_refresh3d_official_20261009",
+      "image_url": "http://www.ogawaworldusa.com/cdn/shop/articles/1-ogawa-new-3d-massage-chair-hero.png?v=1791505997",
+      "image_alt": "原始资料配图：Ogawa Refresh 3D：自动身体扫描与可调深度按摩",
+      "image_credit": "图片取自该条资料原始发布页面：https://www.ogawaworldusa.com/blogs/health-wellness/introducing-the-new-ogawa-3d-massage-chair-premium-recovery-at-an-accessible-price",
+      "image_source_url": "https://www.ogawaworldusa.com/blogs/health-wellness/introducing-the-new-ogawa-3d-massage-chair-premium-recovery-at-an-accessible-price",
+      "image_verification": "source_page_html_extracted"
     },
     {
       "category": "全球竞品研究｜公开新品与行业动态",
@@ -66,7 +81,12 @@
       "rd_relevance": "可跟踪新加坡本地按摩椅新品、身体扫描和仿生按摩组合，以及品牌产品线整合。",
       "limitations": "新闻稿未披露扫描原理、按摩执行器结构、力控方法；币种及不同市场售价需进一步确认。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "stryv_oasis_official_20260903"
+      "dedupe_key": "stryv_oasis_official_20260903",
+      "image_url": "http://stryv.com/cdn/shop/articles/Stryv_Oasis_01.png?v=1788852969",
+      "image_alt": "原始资料配图：Stryv Oasis：新加坡品牌推出首款自有品牌按摩椅",
+      "image_credit": "图片取自该条资料原始发布页面：https://stryv.com/blogs/newsroom/stryv-hits-home-wellness-milestone-with-launch-of-stryv-oasis-massage-chair",
+      "image_source_url": "https://stryv.com/blogs/newsroom/stryv-hits-home-wellness-milestone-with-launch-of-stryv-oasis-massage-chair",
+      "image_verification": "source_page_html_extracted"
     },
     {
       "category": "前沿科研与论文｜日本触觉工程",
@@ -98,7 +118,12 @@
       "rd_relevance": "肌电意图识别和气动柔性执行器的跨行业方法参考",
       "limitations": "康复手套场景；肌电不等于疼痛/疲劳识别或按摩需求；完整性能需全文核验",
       "updated_at": "2026-12-09",
-      "dedupe_key": "hfut_2024_03_001"
+      "dedupe_key": "hfut_2024_03_001",
+      "image_url": "https://xbzzs.hfut.edu.cn/images/校徽.png",
+      "image_alt": "合肥工业大学校徽",
+      "image_credit": "图片取自该条资料原始发布页面：https://xbzzs.hfut.edu.cn/xbzk/default/manuscript.html?id=482",
+      "image_source_url": "https://xbzzs.hfut.edu.cn/xbzk/default/manuscript.html?id=482",
+      "image_verification": "source_page_html_extracted"
     },
     {
       "category": "前沿科研与论文｜中国多模态触觉",
@@ -114,7 +139,12 @@
       "rd_relevance": "用于区分压力、滑移与表面触感的多模态设计研究",
       "limitations": "指尖康复装置而非按摩器；电刺激人体安全及适用部位不能直接外推",
       "updated_at": "2026-12-09",
-      "dedupe_key": "xjtuxb_2024_01017"
+      "dedupe_key": "xjtuxb_2024_01017",
+      "image_url": "https://founder-rc-product.oss-cn-zhangjiakou.aliyuncs.com/upload/2026-08-13/502DJC1PIPQWO0914213.png?response-content-type=image%2Fjpeg",
+      "image_alt": "原始资料配图：压觉-滑觉-粗糙度多模态指尖触觉刺激装置研究",
+      "image_credit": "图片取自该条资料原始发布页面：https://zkxb.xjtu.edu.cn/zh/article/doi/10.7652/xjtuxb202401017/",
+      "image_source_url": "https://zkxb.xjtu.edu.cn/zh/article/doi/10.7652/xjtuxb202401017/",
+      "image_verification": "source_page_html_extracted"
     },
     {
       "category": "全球技术研究｜中国按摩执行器",
@@ -130,7 +160,8 @@
       "rd_relevance": "可参考手法动作—机构模块—末端力的机械设计分析路径",
       "limitations": "摘要级记录；全文实验数据和优化对照尚待提取",
       "updated_at": "2026-12-09",
-      "dedupe_key": "cmes_jme_2025_15_247"
+      "dedupe_key": "cmes_jme_2025_15_247",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜中国理疗机器人",
@@ -163,7 +194,8 @@
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_1080_01691864_2025_2469695"
+      "dedupe_key": "doi_org_10_1080_01691864_2025_2469695",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜软体材料与触觉",
@@ -179,7 +211,8 @@
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_1002_aisy_202400899"
+      "dedupe_key": "doi_org_10_1002_aisy_202400899",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜康复控制",
@@ -195,7 +228,8 @@
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_3390_act14030108"
+      "dedupe_key": "doi_org_10_3390_act14030108",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜可穿戴软体机器人",
@@ -211,7 +245,8 @@
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_1002_adrr_70130"
+      "dedupe_key": "doi_org_10_1002_adrr_70130",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜智能纺织与软气动",
@@ -227,7 +262,8 @@
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_1002_sstr_202500907"
+      "dedupe_key": "doi_org_10_1002_sstr_202500907",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜可编程变刚度软体机器人",
@@ -243,7 +279,8 @@
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_1002_aisy_202300285"
+      "dedupe_key": "doi_org_10_1002_aisy_202300285",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜可穿戴触觉",
@@ -291,7 +328,8 @@
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_3390_machines13060441"
+      "dedupe_key": "doi_org_10_3390_machines13060441",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜汽车人体工程学与传感",
@@ -307,7 +345,8 @@
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_3390_vehicles8070149"
+      "dedupe_key": "doi_org_10_3390_vehicles8070149",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜人因工程与舒适性评价",
@@ -323,7 +362,8 @@
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
       "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_3390_app162111018"
+      "dedupe_key": "doi_org_10_3390_app162111018",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜康复外骨骼与肌电控制",
@@ -371,7 +411,12 @@
       "rd_relevance": "证明闭环力控必须考虑人体差异和动作速度；可作为按摩机器人控制架构参考。",
       "limitations": "大型协作机器人架构不能直接缩小为消费级产品；若按摩设备没有主动法向位移执行机构，仅修改固件无法实现完整导纳力闭环。",
       "updated_at": "2026-12-09",
-      "dedupe_key": "doi_org_10_17979_ja_cea_2025_46_12150"
+      "dedupe_key": "doi_org_10_17979_ja_cea_2025_46_12150",
+      "image_url": "https://revistas.udc.es/public/journals/23/cover_issue_550_es_ES.jpg",
+      "image_alt": "Cartel Jornadas de Automática 2025",
+      "image_credit": "图片取自该条资料原始发布页面：https://revistas.udc.es/index.php/JA_CEA/article/view/12150",
+      "image_source_url": "https://revistas.udc.es/index.php/JA_CEA/article/view/12150",
+      "image_verification": "source_page_html_extracted"
     },
     {
       "category": "全球技术研究｜机器人视觉与触觉融合",
@@ -403,7 +448,8 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_pmcid_pmc13862881"
+      "dedupe_key": "epmc_pmcid_pmc13862881",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜按摩相关研究候选",
@@ -419,7 +465,8 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_pmcid_pmc13862880"
+      "dedupe_key": "epmc_pmcid_pmc13862880",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜按摩相关研究候选",
@@ -435,7 +482,8 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_pmcid_pmc13862885"
+      "dedupe_key": "epmc_pmcid_pmc13862885",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜触觉传感与生物力学候选",
@@ -451,7 +499,8 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_doi_10_1039_d6nh00299d"
+      "dedupe_key": "epmc_doi_10_1039_d6nh00299d",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜按摩相关研究候选",
@@ -467,7 +516,12 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_doi_10_1097_dss_0000000000005471"
+      "dedupe_key": "epmc_doi_10_1097_dss_0000000000005471",
+      "image_url": "https://www.ovid.com/image-api/imgsrv/article/i/thumb/wkmrid/JOURNAL%252Fdersu%252F04.03%252F00042728-990000000-01998%252Ffigure1%252Fv%252F2026-12-09T210624Z%252Fr%252Fimage-tiff/width/710.png",
+      "image_alt": "原始资料配图：Directional Deformation of Hyaluronic Acid Gels After Massage: Dynamic Ultrasound Analysis by Crosslinking Technology.",
+      "image_credit": "图片取自该条资料原始发布页面：https://www.ovid.com/jnls/dermatologicsurgery/fulltext/10.1097/dss.0000000000005471~directional-deformation-of-hyaluronic-acid-gels-after",
+      "image_source_url": "https://www.ovid.com/jnls/dermatologicsurgery/fulltext/10.1097/dss.0000000000005471~directional-deformation-of-hyaluronic-acid-gels-after",
+      "image_verification": "source_page_html_extracted"
     },
     {
       "category": "前沿科研与论文｜软体机器人与可穿戴候选",
@@ -499,7 +553,8 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_doi_10_1021_acsami_6c20936"
+      "dedupe_key": "epmc_doi_10_1021_acsami_6c20936",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜触觉传感与生物力学候选",
@@ -515,7 +570,8 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_doi_10_1021_acsami_6c17261"
+      "dedupe_key": "epmc_doi_10_1021_acsami_6c17261",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜触觉传感与生物力学候选",
@@ -531,7 +587,8 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_doi_10_1126_sciadv_aej0055"
+      "dedupe_key": "epmc_doi_10_1126_sciadv_aej0055",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜触觉传感与生物力学候选",
@@ -547,7 +604,8 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_doi_10_1002_smll_77020"
+      "dedupe_key": "epmc_doi_10_1002_smll_77020",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜触觉传感与生物力学候选",
@@ -563,7 +621,12 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_doi_10_1088_1741_2552_aecba9"
+      "dedupe_key": "epmc_doi_10_1088_1741_2552_aecba9",
+      "image_url": "https://cms.iopscience.org/1a4440b3-ec1f-11e5-b0b6-759f86a2008e/journal_cover?guest=true",
+      "image_alt": "原始资料配图：Age-related EEG modulation by visual and haptic feedback during interactive hand rehabilitation: A comparison of younger and older adults.",
+      "image_credit": "图片取自该条资料原始发布页面：https://iopscience.iop.org/article/10.1088/1741-2552/aecba9",
+      "image_source_url": "https://iopscience.iop.org/article/10.1088/1741-2552/aecba9",
+      "image_verification": "source_page_html_extracted"
     },
     {
       "category": "前沿科研与论文｜软体机器人与可穿戴候选",
@@ -579,7 +642,8 @@
       "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
-      "dedupe_key": "epmc_doi_10_1080_00140139_2026_2772905"
+      "dedupe_key": "epmc_doi_10_1080_00140139_2026_2772905",
+      "image_check_status": "原始页面图片提取失败：HTTPError"
     },
     {
       "category": "前沿科研与论文｜软体机器人与可穿戴候选",
