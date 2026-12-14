@@ -31,7 +31,7 @@ jobs:
         continue-on-error: true
         run: python scripts/weekly_discovery.py
       - name: Validate accumulated intelligence JSON
-        if: steps.discovery.outcome == 'success'
+        if: always()
         run: |
           python - <<'PY'
           import json
