@@ -328,7 +328,9 @@ async function loadWeeklyIntelIntoDomains(){
         .map(node=>normalizeTitle(node.textContent)));
       const fragment=document.createDocumentFragment();
       sorted.forEach(entry=>{
-        if(existingTitles.has(normalizeTitle(entry.item.title)))return;
+        const titleKey=normalizeTitle(entry.item.title);
+        if(existingTitles.has(titleKey))return;
+        existingTitles.add(titleKey);
         const template=document.createElement('template');
         template.innerHTML=makeCard(entry.item);
         fragment.appendChild(template.content.firstElementChild);
