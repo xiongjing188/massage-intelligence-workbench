@@ -1,12 +1,12 @@
 {
-  "status": "not_run",
-  "last_run_at": null,
-  "last_success_at": null,
+  "status": "success",
+  "last_run_at": "2026-12-14T11:34:01+08:00",
+  "last_success_at": "2026-12-14T11:34:01+08:00",
   "source": "Europe PMC public API",
   "queries_attempted": 6,
-  "queries_succeeded": 3,
-  "new_candidate_records": 0,
-  "total_records": 22,
+  "queries_succeeded": 6,
+  "new_candidate_records": 28,
+  "total_records": 50,
   "errors": [],
-  "note": "首次运行已发现部分不相关候选，已移除该轮自动生成记录并增加相关性筛选；等待重新测试。"
+  "note": "自动检索只负责发现并附上可追溯数据库/出版来源；候选资料不自动标记为已完成全文核验。"
 }
