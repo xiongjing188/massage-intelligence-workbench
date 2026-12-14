@@ -1,0 +1,12 @@
+image_item,verified_legal_entity,brand_or_relationship,official_website,authoritative_identity_or_business_source,patent_search_applicant_aliases,verification_status,notes
+1 深圳市倍轻松科技股份有限公司,深圳市倍轻松科技股份有限公司,breo 倍轻松,https://www.breo.com/,https://www.breo.com/index/article/detail/id/259.html,深圳市倍轻松科技股份有限公司;深圳市轻松科技股份有限公司;深圳市康思电子有限公司,official_site_verified,官网企业简介明确公司名称及曾用名；专利检索需同时检索现名和历史名称
+14 大东电机工业株式会社,大东电机工业株式会社,THRIVE,https://www.thrive.jp/,https://www.thrive.jp/,大東電機工業株式会社;大東電機工業,needs_primary_source_capture,本轮未取得能核验完整主体与品牌关系的官网公司概要页面；暂不标记已核验
+15 奥佳华智能健康科技集团股份有限公司,奥佳华智能健康科技集团股份有限公司,OGAWA;ihoco;BRI;FUJI;cozzia;medisana,https://www.ogawa.com.cn/,https://ogawa.com.cn/about.html,奥佳华智能健康科技集团股份有限公司;厦门蒙发利科技（集团）股份有限公司,official_site_verified,官网披露前身及更名历史；上市公司年报披露按摩椅及按摩小电器业务
+18 傲胜（中国）商业有限公司,OSIM International,OSIM,https://www.osim.com/,https://www.osim.com/,傲胜（中国）商业有限公司;OSIM International Pte Ltd,needs_legal_entity_mapping,品牌与中国商业主体/全球品牌持有人需分开；未核实中国主体与专利申请人的关系
+19 上海荣泰健康科技股份有限公司,上海荣泰健康科技股份有限公司,荣泰;摩摩哒,https://www.rotai.com/,https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=603579,上海荣泰健康科技股份有限公司;上海荣泰健康科技股份有限公司相关子公司,official_identity_verified,上交所公司概况核实法定名称；2025年年报核对公司业务及品牌
+20 艾力斯特健康科技有限公司,艾力斯特健康科技有限公司;iRest;关联主体豪中豪健康科技有限公司等,iRest官网：https://www.irest.com/,https://www.irest.com/Col/Col12/Index.aspx,艾力斯特健康科技有限公司;豪中豪健康科技有限公司;浙江豪中豪健康产品有限公司;杭州豪中豪科技有限公司,official_site_entities_disclosed,官网列出多家关联业务主体；不能未经核验将所有主体视为同一专利申请人
+26 四川千里倍益康医疗科技股份有限公司,四川千里倍益康医疗科技股份有限公司,倍益康;beoka,https://www.qlbeoka.com/,https://static.cninfo.com.cn/finalpage/2025-08-25/1224571700.PDF,四川千里倍益康医疗科技股份有限公司;四川千里倍益康医疗科技有限公司,official_identity_verified,年报明确中文全称；官网列示康复理疗设备及产品线；股票代码920199
+40 日本稻田,ファミリーイナダ株式会社（Family Inada Co., Ltd.）,Family Inada,https://family-inada.com/,https://family-inada.com/company/,ファミリーイナダ株式会社;Family Inada Co., Ltd.,official_site_verified,官网公司概要明确法定商号及按摩椅制造销售业务；注意不要误写为株式会社フジ医療器
+49 华为终端有限公司,华为终端有限公司,HUAWEI,https://consumer.huawei.com/cn/,https://consumer.huawei.com/cn/,华为终端有限公司;华为技术有限公司;华为终端（东莞）有限公司,needs_patent_assignee_entity_audit,品牌/终端经营主体与专利申请主体可能不同；需按专利记录逐条确认
+50 荣耀终端有限公司,荣耀终端有限公司,荣耀 HONOR,https://www.honor.com/cn/,https://www.honor.com/cn/,荣耀终端有限公司;荣耀终端技术有限公司,needs_patent_assignee_entity_audit,品牌/终端经营主体与专利申请主体可能不同；需按专利记录逐条确认
+51 欧姆龙健康医疗（中国）有限公司,欧姆龙健康医疗（中国）有限公司,OMRON,https://www.omronhealthcare.com.cn/,https://www.omronhealthcare.com.cn/,欧姆龙健康医疗（中国）有限公司;オムロンヘルスケア株式会社;OMRON HEALTHCARE CO., LTD.,needs_patent_assignee_entity_audit,中国销售主体与日本母公司需分别检索，不能混用申请人
