@@ -41,12 +41,12 @@
       "limitations": "官方明确为生活健康用途，不用于医疗诊断；页面未证明设备端直接采集按摩头压力或自动闭环调节接触力。",
       "updated_at": "2026-12-14",
       "dedupe_key": "osim_udream_ai_official_rppg_product_page",
-      "image_url": "http://us.osim.com/cdn/shop/files/Artboard_1_48e2e4cb-6874-4424-98f9-62ad97618e79_grande.png?v=1796664561",
-      "image_alt": "原始资料配图：OSIM uDream·AI：rPPG健康指标与按摩体验个性化",
-      "image_credit": "图片取自该条资料原始发布页面：https://us.osim.com/products/udream-ai-well-being-massage-chair",
+      "image_url": "https://us.osim.com/cdn/shop/files/uDream_AI_Grey_Home_900x900_6b8ec562-7891-4fe3-b310-20a857b94a7e.png?v=1786510620",
+      "image_alt": "OSIM uDream·AI 按摩椅官方产品图",
+      "image_credit": "图片来源：OSIM美国官网同一产品页的官方产品图片",
       "image_source_url": "https://us.osim.com/products/udream-ai-well-being-massage-chair",
-      "image_verification": "source_page_html_extracted",
-      "image_check_status": "existing_image_preserved"
+      "image_verification": "manually_verified_original_product_page",
+      "image_check_status": "已核验：取自该条OSIM官方产品页，展示产品主体，不使用促销首图"
     },
     {
       "category": "全球竞品研究｜公开新品与行业动态",
