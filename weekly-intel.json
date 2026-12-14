@@ -452,7 +452,12 @@
       "updated_at": "2026-12-14",
       "dedupe_key": "epmc_pmcid_pmc13862881",
       "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
-      "key": "epmc_pmcid_pmc13862881"
+      "key": "epmc_pmcid_pmc13862881",
+      "image_url": "https://i.creativecommons.org/l/by-nc-nd/3.0/88x31.png",
+      "image_alt": "Creative Commons License",
+      "image_credit": "图片取自该条资料原始发布页面：https://ijtmb.org/index.php/ijtmb/article/view/1481",
+      "image_source_url": "https://ijtmb.org/index.php/ijtmb/article/view/1481",
+      "image_verification": "source_page_metadata_extracted"
     },
     {
       "category": "前沿科研与论文｜按摩相关研究候选",
@@ -470,7 +475,12 @@
       "updated_at": "2026-12-14",
       "dedupe_key": "epmc_pmcid_pmc13862880",
       "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
-      "key": "epmc_pmcid_pmc13862880"
+      "key": "epmc_pmcid_pmc13862880",
+      "image_url": "https://i.creativecommons.org/l/by-nc-nd/3.0/88x31.png",
+      "image_alt": "Creative Commons License",
+      "image_credit": "图片取自该条资料原始发布页面：https://ijtmb.org/index.php/ijtmb/article/view/1341",
+      "image_source_url": "https://ijtmb.org/index.php/ijtmb/article/view/1341",
+      "image_verification": "source_page_metadata_extracted"
     },
     {
       "category": "前沿科研与论文｜按摩相关研究候选",
@@ -488,7 +498,12 @@
       "updated_at": "2026-12-14",
       "dedupe_key": "epmc_pmcid_pmc13862885",
       "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
-      "key": "epmc_pmcid_pmc13862885"
+      "key": "epmc_pmcid_pmc13862885",
+      "image_url": "https://i.creativecommons.org/l/by-nc-nd/3.0/88x31.png",
+      "image_alt": "Creative Commons License",
+      "image_credit": "图片取自该条资料原始发布页面：https://ijtmb.org/index.php/ijtmb/article/view/1453",
+      "image_source_url": "https://ijtmb.org/index.php/ijtmb/article/view/1453",
+      "image_verification": "source_page_metadata_extracted"
     },
     {
       "category": "前沿科研与论文｜触觉传感与生物力学候选",
@@ -726,7 +741,8 @@
       "rd_relevance": "与肩颈柔性气动仿生按摩直接相关，可作为执行端力反馈、气路集成、前馈补偿+PID闭环的对照样机。",
       "limitations": "实验强度不能直接作为消费产品的安全阈值；需复核原文受试者、测试部位、重复性、疲劳寿命、气源噪声和穿戴反力路径。",
       "dedupe_key": "doi_10_1002_aisy_202500365",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "前沿科研与论文｜软体机器人与可穿戴系统",
@@ -742,7 +758,13 @@
       "rd_relevance": "补充可穿戴软体机器人、触觉刺激、执行器与感知一体化的高水平综述入口，适合系统扩展技术分类。",
       "limitations": "综述覆盖辅助、康复和触觉应用，不能直接证明按摩舒适度、治疗效果或量产可行性。",
       "dedupe_key": "nature_s44222_025_00359_6",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs44222-025-00359-6/MediaObjects/44222_2025_359_Fig1_HTML.png",
+      "image_alt": "原始资料配图：Soft robotics for personalized and sustainable wearables",
+      "image_credit": "图片取自该条资料原始发布页面：https://www.nature.com/articles/s44222-025-00359-6?error=cookies_not_supported&code=ff854be7-388e-4fc7-b0bb-c84a9f400368",
+      "image_source_url": "https://www.nature.com/articles/s44222-025-00359-6?error=cookies_not_supported&code=ff854be7-388e-4fc7-b0bb-c84a9f400368",
+      "image_verification": "source_page_html_extracted",
+      "image_check_status": "image_found_and_attached"
     },
     {
       "category": "全球技术研究｜气动执行器与可穿戴集成",
@@ -758,7 +780,8 @@
       "rd_relevance": "直接回应穿戴式按摩器的薄型化、气囊鼓胀反力、连接方式、气路复杂度和低压系统集成问题。",
       "limitations": "综述中的可穿戴案例不等同于按摩器验证；需按颈肩/腰腹曲率、束带约束和人体接触力重新测试。",
       "dedupe_key": "doi_10_1088_2516_1091_ae6d5e",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "no_image_found_in_accessible_source_html"
     },
     {
       "category": "全球技术研究｜软体按摩机器人控制",
@@ -774,7 +797,8 @@
       "rd_relevance": "可用于研究气动按摩头迟滞、欠驱动执行器模型、前馈逆补偿与自适应控制的工程实现。",
       "limitations": "摘要不足以判断控制器在不同人体曲率、衣物和长时间运行下的鲁棒性；不应把仿真/实验结论等同于消费级量产性能。",
       "dedupe_key": "doi_10_1016_j_engappai_2025_112792",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "前沿科研与论文｜按摩机器人系统综述",
@@ -790,7 +814,8 @@
       "rd_relevance": "为按摩机器人领域建立系统综述入口，避免只依据单个样机论文判断技术成熟度。",
       "limitations": "综述中的机器人平台、按摩任务和评价指标存在异质性；需阅读全文后才能提取具体研究数量与结论。",
       "dedupe_key": "pmid_38379713",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "no_image_found_in_accessible_source_html"
     },
     {
       "category": "前沿科研与论文｜机器人按摩人体研究",
@@ -806,7 +831,8 @@
       "rd_relevance": "补充自动按摩机器人真实人体使用研究，可关注按摩程序、疗程、体验指标和设备应用场景。",
       "limitations": "样本量小、多结局比较；设备、研究场地及部分研究费用由Capsix提供；不能外推到普通家用按摩器或其他人群。",
       "dedupe_key": "pmid_43110111",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "no_image_found_in_accessible_source_html"
     },
     {
       "category": "前沿科研与论文｜按摩枪与运动恢复",
@@ -822,7 +848,8 @@
       "rd_relevance": "为按摩枪的刺激频率、处理时长和运动后主观疼痛评价提供人体研究参照。",
       "limitations": "样本仅为身体活动男性；未证明组间肌力优势；不能外推到颈部、老年人或家用长期使用场景。",
       "dedupe_key": "doi_10_1002_pri_70246",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球技术研究｜柔性触觉传感器",
@@ -838,7 +865,8 @@
       "rd_relevance": "可研究柔性压力传感器的多轴感知、滑移检测、阵列冗余与受损后持续工作能力。",
       "limitations": "抓取对象与按摩人体软组织差异大；压力范围、舒适阈值和寿命不能直接迁移。",
       "dedupe_key": "doi_10_1021_acsami_6c17261",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球技术研究｜光纤触觉阵列",
@@ -854,7 +882,8 @@
       "rd_relevance": "为大面积柔性触觉阵列的布线、空间分辨率和通道串扰抑制提供跨行业材料/结构路线。",
       "limitations": "原研究是触觉界面，不是按摩产品；需验证汗液、弯折、衣物、长期贴合和制造成本。",
       "dedupe_key": "doi_10_1126_sciadv_aej0055",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球技术研究｜皮肤集成触觉执行器",
@@ -870,7 +899,8 @@
       "rd_relevance": "补充皮肤集成气动、液压和介电弹性体执行器的技术路线，适合评估不同按摩触感与可穿戴形态。",
       "limitations": "触觉反馈设备不等同于按摩设备；需重新验证作用力、舒适度、热/电安全、耐久和成本。",
       "dedupe_key": "doi_10_1016_j_device_2026_101110",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球市场研究｜全球按摩设备市场规模",
@@ -886,7 +916,8 @@
       "rd_relevance": "提供全球按摩设备产品、应用与区域拆分的市场研究入口，可用于建立市场规模区间和细分市场分析框架。",
       "limitations": "为付费研究机构估算；报告模型与底层数据不可完全公开复核，不能作为唯一市场规模依据。",
       "dedupe_key": "gvr_massage_equipment_market_2026_2033",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球市场研究｜全球按摩设备市场规模",
@@ -902,7 +933,13 @@
       "rd_relevance": "作为第二家商业研究机构的独立估算，与Grand View Research交叉比较，观察市场定义和区域判断差异。",
       "limitations": "估算口径和研究模型与其他机构不同；不得直接平均或当作官方统计。",
       "dedupe_key": "gmi_massage_equipment_market_2026_2035",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_url": "https://cdn.gminsights.com/cdn-cgi/image/fit=scale-down,format=webp,quality=60,width=1200/image/rd/consumer-goods-and-services/global-massage-equipment-market-size-by-product-type-2025-and-2035-usd-million.webp",
+      "image_alt": "Global Massage Equipment Market Size By Product Type 2025 And 2035 Usd Million",
+      "image_credit": "图片取自该条资料原始发布页面：https://www.gminsights.com/industry-analysis/massage-equipment-market",
+      "image_source_url": "https://www.gminsights.com/industry-analysis/massage-equipment-market",
+      "image_verification": "source_page_html_extracted",
+      "image_check_status": "image_found_and_attached"
     },
     {
       "category": "全球市场研究｜全球按摩设备市场规模",
@@ -918,7 +955,8 @@
       "rd_relevance": "提供第三个独立市场估算，帮助识别按摩设备市场定义差异及估值区间。",
       "limitations": "该机构估算显著高于其他两家；产品范围、收入边界和模型需进一步核对，不可与其他报告直接合并。",
       "dedupe_key": "fbi_massage_equipment_market_2026_2034",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     }
   ]
 }
