@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
+from patent_discovery import collect_patents
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -300,7 +301,12 @@ def main():
         except Exception as exc:
             news_errors.append(f"{feed_name}: {type(exc).__name__}: {exc}")
     news_items = sorted(news_candidates.values(), key=lambda x: x.get("published_at", ""), reverse=True)[:40]
-    data["items"].extend(paper_items + news_items)
+    patent_items, patent_status = collect_patents(SINCE, TODAY)
+    existing_keys = {str(x.get("dedupe_key", "")) for x in data["items"]}
+    patent_items = [x for x in patent_items if x.get("dedupe_key") not in existing_keys]
+    for item in patent_items:
+        item["updated_at"] = TODAY.isoformat()
+    data["items"].extend(paper_items + news_items + patent_items)
     data["updated_at"] = TODAY.isoformat()
     week_of = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
     data["week_of"] = week_of
@@ -308,10 +314,12 @@ def main():
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     weekly_papers = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("epmc_") and str(x.get("updated_at", "")) >= week_of)
     weekly_news = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("gnews_") and str(x.get("updated_at", "")) >= week_of)
+    weekly_patents = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith(("epo_", "uspto_")) and str(x.get("updated_at", "")) >= week_of)
     paper_ok = succeeded == len(QUERIES)
     news_ok = news_succeeded == len(NEWS_FEEDS)
-    all_ok = paper_ok and news_ok
-    any_ok = succeeded > 0 or news_succeeded > 0
+    patent_ok = patent_status["status"] in ("success", "blocked_missing_credentials")
+    all_ok = paper_ok and news_ok and patent_ok
+    any_ok = succeeded > 0 or news_succeeded > 0 or patent_status.get("configured", False)
     status = {
         "status": "success" if all_ok else ("partial" if any_ok else "failed"),
         "last_run_at": NOW_ISO,
@@ -320,19 +328,22 @@ def main():
         "sources": {
             "europe_pmc": {"status": "success" if paper_ok else ("partial" if succeeded else "failed"), "queries_attempted": len(QUERIES), "queries_succeeded": succeeded, "last_run_new_records": len(paper_items), "weekly_new_records": weekly_papers},
             "google_news_rss": {"status": "success" if news_ok else ("partial" if news_succeeded else "failed"), "feeds_attempted": len(NEWS_FEEDS), "feeds_succeeded": news_succeeded, "last_run_new_records": len(news_items), "weekly_new_records": weekly_news, "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"},
+            "patents": {"status": patent_status["status"], "weekly_new_records": weekly_patents, "sources": patent_status["sources"]},
         },
         "paper_new_candidate_records": weekly_papers,
         "news_new_candidate_records": weekly_news,
-        "new_candidate_records": weekly_papers + weekly_news,
-        "last_run_new_candidate_records": len(paper_items) + len(news_items),
+        "patent_new_candidate_records": weekly_patents,
+        "patent_status": patent_status,
+        "new_candidate_records": weekly_papers + weekly_news + weekly_patents,
+        "last_run_new_candidate_records": len(paper_items) + len(news_items) + len(patent_items),
         "total_records": len(data["items"]),
         "errors": errors + news_errors,
-        "note": "专利：尚未接入需授权/密钥的官方检索API；VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。科研与新闻候选均需人工核验原始来源。",
+        "note": "专利：EPO OPS/USPTO ODP适配器已配置，缺少凭证时显示待接入；WIPO PATENTSCOPE不使用服务器机器人采集。VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。所有候选均需人工核验原始来源。",
     }
     STATUS_PATH.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False))
     if not all_ok:
-        raise RuntimeError(f"Weekly discovery incomplete: Europe PMC {succeeded}/{len(QUERIES)}; Google News RSS {news_succeeded}/{len(NEWS_FEEDS)}.")
+        raise RuntimeError(f"Weekly discovery incomplete: Europe PMC {succeeded}/{len(QUERIES)}; Google News RSS {news_succeeded}/{len(NEWS_FEEDS)}; patent adapters={patent_status['status']}.")
 
 if __name__ == "__main__":
     main()
