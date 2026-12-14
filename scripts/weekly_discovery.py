@@ -137,7 +137,7 @@ def to_news_item(record, feed_name):
     if not link.startswith("https://"):
         return None
     canonical = canonical_news_title(title, publisher)
-            title_key = re.sub(r"[^\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")
+    key = re.sub(r"[^\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")[-100:]
     if not key:
         return None
     description = clean(record.get("description"))
