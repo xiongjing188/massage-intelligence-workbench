@@ -596,6 +596,47 @@
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
       "dedupe_key": "epmc_doi_10_21203_rs_3_rs_11623154_v1"
+    },
+    {
+      "category": "全球竞品研究｜公开新品与行业动态",
+      "title": "CUCKOO Restino全身按摩椅发布",
+      "summary": "Aju News原创报道披露CUCKOO推出Restino全身按摩椅，报道列出自动体型识别、SL Frame、24种按摩模式、脚部滚轮、腰部热敷、安全辅助系统及儿童锁。功能参数按媒体报道口径记录，尚未逐项取得品牌说明书核验。",
+      "source": "Aju News（亚洲经济）原创报道",
+      "published_at": "2026-09-16",
+      "evidence_grade": "B",
+      "verification_status": "已核验Aju News韩文原始报道、作者、发布日期及报道配图；英文Aju Press为AI翻译版。品牌说明书尚未逐项核对。",
+      "source_url": "https://www5.ajunews.com/view/20260916090447419",
+      "evidence_type": "权威媒体原创报道",
+      "image_url": "https://image.ajunews.com/content/image/2026/09/16/20260916091530590870.jpeg",
+      "image_source_url": "https://www5.ajunews.com/view/20260916090447419",
+      "key_data": "报道披露：自动体型识别、SL Frame、24种按摩模式、脚部滚轮、腰部热敷、安全辅助系统、儿童锁。",
+      "rd_relevance": "关注体型识别与轨道覆盖、部位强度/速度分级，以及夹困检测和儿童锁组合。",
+      "limitations": "媒体报道不是产品说明书；具体传感器类型、定位精度、压力值和完整规格待品牌原始资料核验。",
+      "corroborating_source_url": "https://www.ajupress.com/view/20260916091670470",
+      "updated_at": "2026-12-14",
+      "dedupe_key": "cuckoo_restino_aju_original_20260916"
+    },
+    {
+      "category": "全球竞品研究｜公开新品与行业动态",
+      "title": "Ceragem Wellmoa推出W4、W2两款按摩椅",
+      "summary": "Ceragem官方新闻稿确认对Wellmoa进行战略投资并推出W4、W2。W4披露3D按摩球、36个气囊、肩部位置传感器及30种模式；W2披露预热式温热垫、30个气囊及24种模式。Seoul Economic Daily原创报道交叉验证产品定位与功能描述。",
+      "source": "Ceragem官方新闻稿；Seoul Economic Daily原创报道",
+      "published_at": "2026-08-28",
+      "evidence_grade": "A",
+      "verification_status": "已核验Ceragem官方新闻稿、日期、W4/W2产品说明及两张产品图；Seoul Economic Daily原创报道作为独立媒体交叉参考。",
+      "source_url": "https://www.ceragem.co.kr/pr/press-view.asp?seq=895",
+      "evidence_type": "企业官方原始发布＋权威媒体原创报道",
+      "image_url": [
+        "https://www.ceragem.co.kr/upFiles/editor/sbRWoCvMOYzMmDqdNFDF.jpg",
+        "https://www.ceragem.co.kr/upFiles/editor/exANsoqDTRHPmiZON53C.jpg"
+      ],
+      "image_source_url": "https://www.ceragem.co.kr/pr/press-view.asp?seq=895",
+      "key_data": "W4：3D按摩球、36个气囊、肩部位置传感器、30种模式；W2：预热式温热垫、30个气囊、24种模式。",
+      "rd_relevance": "关注肩部位置检测、气囊数量/区域配置、不同价位产品的功能分层。",
+      "limitations": "官方稿件披露的功能尚非独立性能验证；图片为官方新闻稿配图。",
+      "corroborating_source_url": "https://en.sedaily.com/finance/2026/08/28/ceragem-invests-in-wellmoa-expands-massage-chair-lineup",
+      "updated_at": "2026-12-14",
+      "dedupe_key": "ceragem_wellmoa_w4_w2_20260828"
     }
   ]
 }
