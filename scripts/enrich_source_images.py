@@ -106,7 +106,7 @@ def main():
         except Exception as exc:
             item.setdefault("image_check_status", "原始页面图片提取失败：" + type(exc).__name__)
             skipped += 1
-    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"checked_without_image": checked, "images_added": added, "skipped_or_no_image": skipped, "total": len(data.get("items", []))}, ensure_ascii=False))
 
 if __name__ == "__main__":
