@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数据源与自动采集边界｜全球按摩仪行业情报工作台</title>
+<style>
+:root{--ink:#182536;--muted:#64748b;--line:#e2e8f0;--bg:#f3f6fb;--card:#fff;--blue:#2374d8;--green:#16835d;--amber:#a85b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 Inter,"Microsoft YaHei",Arial,sans-serif}.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}a{color:var(--blue)}h1{font-size:26px;margin:0 0 8px}.muted{color:var(--muted)}.intro,.group,.source{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}.group h2{font-size:19px;margin:0 0 12px}.source{margin:10px 0;padding:14px}.top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.tag{font-size:12px;padding:3px 8px;border-radius:20px;background:#e8f1ff;color:#1559b4}.tag.pending{background:#fff2df;color:var(--amber)}.tag.live{background:#e7f5ef;color:var(--green)}.source h3{font-size:16px;margin:0}.source p{margin:6px 0}.back{display:inline-block;margin-bottom:18px;text-decoration:none}
+</style></head><body><main class="wrap">
+<a class="back" href="./">← 返回情报工作台</a>
+<h1>数据源与自动采集边界</h1>
+<p class="muted">本页明确区分已接入自动采集、可检索但尚未自动化、需要平台授权或人工核验的来源。候选记录不会自动升级为已核验结论。</p>
+<div class="intro"><b>当前自动运行</b><p>每周一 09:00（新加坡时间）运行。Europe PMC 用于发现科研论文；Google News RSS 用于发现多语种公开新品与行业动态。Google News RSS 是非官方聚合入口，不能替代品牌官网原文或官方产品数据库。</p></div>
+<section class="group"><h2>已接入自动采集</h2>
+<div class="source"><div class="top"><h3>Europe PMC</h3><span class="tag live">已接入</span></div><p>用途：按摩、软体机器人、气动执行器、触觉传感、康复机器人、生物力学等科研文献候选发现。</p><p>边界：自动提取题录及数据库摘要；全文方法、样本、量化数据、实验限制仍需人工核验。</p><a href="https://europepmc.org/">数据库官网</a></div>
+<div class="source"><div class="top"><h3>Google News RSS（中、英、日、韩检索组）</h3><span class="tag live">已接入</span></div><p>用途：发现公开报道中的按摩仪新品、按摩椅/按摩枪/颈部按摩仪动态及重点品牌消息。</p><p>边界：非官方聚合RSS，可能重复、漏收或误收；RSS链接需回到出版商或品牌官网核对。不能当作官方新品确认，也不能当作用户VOC。</p><a href="https://news.google.com/">Google News</a></div>
+</section>
+<section class="group"><h2>专利情报：检索入口已明确，自动采集待接入</h2>
+<div class="source"><div class="top"><h3>WIPO PATENTSCOPE</h3><span class="tag pending">待接入RSS检索订阅</span></div><p>用途：PCT国际专利申请。WIPO官方说明支持将检索结果生成RSS，专利公布后定期更新。</p><p>接入条件：需先在检索页面建立关键词检索式，并从结果页取得该检索式专属RSS地址；之后才能将真实Feed地址接入每周任务。</p><a href="https://patentscope.wipo.int/search/en/search.jsf">进入PATENTSCOPE检索</a> · <a href="https://www.wipo.int/en/web/patentscope/w/news/2006/news_0002">WIPO关于检索结果RSS的说明</a></div>
+<div class="source"><div class="top"><h3>Espacenet</h3><span class="tag pending">待接入</span></div><p>用途：欧洲专利局全球专利检索与专利族线索。</p><p>边界：目前没有在工作台中配置经过验证的匿名稳定检索接口；需确认可用API/授权方式后接入。</p><a href="https://worldwide.espacenet.com/">Espacenet官网</a></div>
+<div class="source"><div class="top"><h3>USPTO Open Data Portal</h3><span class="tag pending">需要API Key</span></div><p>用途：美国专利申请、审查及相关数据。</p><p>接入条件：官方ODP API需要申请API Key；未配置密钥前不伪装成自动采集成功。</p><a href="https://data.uspto.gov/apis/getting-started">USPTO官方API接入说明</a></div>
+<div class="source"><div class="top"><h3>中国国家知识产权局专利检索</h3><span class="tag pending">待核实接口</span></div><p>用途：中国专利申请及公告检索。</p><p>边界：目前只保留官方检索入口；未验证可稳定、合规调用的公开接口。</p><a href="https://pss-system.cponline.cnipa.gov.cn/">国家知识产权局专利检索系统</a></div>
+<div class="source"><div class="top"><h3>Google Patents</h3><span class="tag pending">辅助检索</span></div><p>用途：跨国家/地区的关键词检索、专利族及原始公开文本线索。</p><p>边界：未发现可依赖的官方公开搜索API；不使用未公开或不稳定内部接口冒充正式数据接口。</p><a href="https://patents.google.com/">Google Patents</a></div>
+</section>
+<section class="group"><h2>用户VOC：保留真实平台来源，不抓取未授权数据</h2>
+<div class="source"><div class="top"><h3>京东商品评价</h3><span class="tag pending">待授权/人工采集</span></div><p>用途：国内按摩椅、颈部按摩仪、腰腹按摩仪、按摩枪等商品评价与追评。</p><p>边界：商品评价与追评常受登录、反爬和平台规则限制；未配置授权接口或用户提供的合法导出文件前，不自动抓取、不生成虚构VOC。</p><a href="https://www.jd.com/">京东</a></div>
+<div class="source"><div class="top"><h3>天猫/淘宝商品评价</h3><span class="tag pending">待授权/人工采集</span></div><p>用途：购买者对力度、舒适度、噪声、耐久性、佩戴/贴合、售后等问题的真实反馈。</p><p>边界：商品评价页面访问及数据使用受平台规则约束；需要合法导出或授权接口。</p><a href="https://www.tmall.com/">天猫</a> · <a href="https://www.taobao.com/">淘宝</a></div>
+<div class="source"><div class="top"><h3>Amazon及海外零售商评价</h3><span class="tag pending">待授权/人工采集</span></div><p>用途：海外市场真实购买评价、差评与长期使用反馈。</p><p>边界：按商品ASIN/型号采集；需遵循各平台访问和数据使用规则，不能把媒体测评代替买家VOC。</p><a href="https://www.amazon.com/">Amazon</a> · <a href="https://www.bestbuy.com/">Best Buy</a></div>
+<div class="source"><div class="top"><h3>品牌官网、售后FAQ与公开论坛</h3><span class="tag pending">待逐源接入</span></div><p>用途：故障公告、使用限制、常见问题、公开讨论与产品迭代线索。</p><p>边界：每个平台单独核对robots、条款、接口及内容来源；不以社交媒体转述替代原始用户发言。</p></div>
+</section>
+<div class="intro"><b>接下来需要完成的接入顺序</b><ol><li>建立WIPO PATENTSCOPE关键词检索式，取得官方RSS地址，再纳入周更任务。</li><li>核实中国、美国、欧洲专利源的稳定接口与密钥要求。</li><li>确定京东、天猫/淘宝、Amazon等VOC数据的合法获取方式；接入后保留商品链接、评价时间、星级、原文和型号对应关系。</li><li>所有自动发现内容先进入候选区，完成原文核验后再纳入正式情报与深度案例。</li></ol></div>
+</main></body></html>
