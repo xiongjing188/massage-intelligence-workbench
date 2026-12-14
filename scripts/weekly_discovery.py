@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Weekly, source-linked literature discovery. New records remain explicitly unverified."""
+import csv
+import hashlib
 import html
 import json
 import re
@@ -16,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "weekly-intel.json"
 STATUS_PATH = ROOT / "weekly-refresh-status.json"
+VOC_IMPORT_PATH = ROOT / "voc-import.csv"
 UTC = timezone.utc
 NOW = datetime.now(UTC)
 TODAY = NOW.date()
@@ -170,6 +173,47 @@ def to_news_item(record, feed_name):
         "dedupe_key": "gnews_" + key,
     }
 
+def load_voc_import():
+    if not VOC_IMPORT_PATH.exists():
+        return []
+    items = []
+    with VOC_IMPORT_PATH.open("r", encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            platform = clean(row.get("platform"))
+            country = clean(row.get("country"))
+            brand = clean(row.get("brand"))
+            model = clean(row.get("model"))
+            product_url = clean(row.get("product_url"))
+            review_url = clean(row.get("review_url"))
+            review_date = clean(row.get("review_date"))
+            review_text = clean(row.get("review_text"))
+            if not platform or not review_text or not (review_url or product_url):
+                continue
+            source_url = review_url or product_url
+            if not source_url.startswith(("https://", "http://")):
+                continue
+            title = clean(row.get("review_title")) or (brand + " " + model).strip() or review_text[:70]
+            digest = hashlib.sha256((platform + "|" + model + "|" + review_date + "|" + review_text).encode("utf-8")).hexdigest()[:24]
+            rating = clean(row.get("rating"))
+            verified = clean(row.get("verified_purchase"))
+            items.append({
+                "category": "全球用户VOC｜平台评价导入候选",
+                "title": title,
+                "source": platform + (("｜" + country) if country else "") + (("｜" + brand + " " + model) if (brand or model) else ""),
+                "published_at": review_date or "未注明",
+                "source_url": source_url,
+                "summary": review_text[:1200],
+                "key_data": "评分：" + (rating or "未提供") + "；已验证购买：" + (verified or "未提供") + "；商品链接：" + (product_url or "未提供"),
+                "evidence_type": "平台授权导出/用户提供的评价记录",
+                "evidence_grade": "C",
+                "verification_status": "CSV导入记录；平台原始页面、SKU对应关系及购买验证状态待核验。",
+                "rd_relevance": "可用于建立产品型号级VOC问题库；需进一步编码问题类型、发生条件、频次及影响程度。",
+                "limitations": "仅处理合法授权导出或用户提供的数据；不自动登录、不绕过验证码或反爬限制，不将媒体测评当作买家VOC。",
+                "updated_at": TODAY.isoformat(),
+                "dedupe_key": "voc_" + digest,
+            })
+    return items
+
 def is_relevant_title(title):
     value = clean(title).lower()
     excluded_terms = (
@@ -302,11 +346,13 @@ def main():
             news_errors.append(f"{feed_name}: {type(exc).__name__}: {exc}")
     news_items = sorted(news_candidates.values(), key=lambda x: x.get("published_at", ""), reverse=True)[:40]
     patent_items, patent_status = collect_patents(SINCE, TODAY)
+    voc_candidates = load_voc_import()
     existing_keys = {str(x.get("dedupe_key", "")) for x in data["items"]}
     patent_items = [x for x in patent_items if x.get("dedupe_key") not in existing_keys]
+    voc_items = [x for x in voc_candidates if x.get("dedupe_key") not in existing_keys]
     for item in patent_items:
         item["updated_at"] = TODAY.isoformat()
-    data["items"].extend(paper_items + news_items + patent_items)
+    data["items"].extend(paper_items + news_items + patent_items + voc_items)
     data["updated_at"] = TODAY.isoformat()
     week_of = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
     data["week_of"] = week_of
@@ -315,6 +361,7 @@ def main():
     weekly_papers = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("epmc_") and str(x.get("updated_at", "")) >= week_of)
     weekly_news = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("gnews_") and str(x.get("updated_at", "")) >= week_of)
     weekly_patents = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith(("epo_", "uspto_")) and str(x.get("updated_at", "")) >= week_of)
+    weekly_voc = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("voc_") and str(x.get("updated_at", "")) >= week_of)
     paper_ok = succeeded == len(QUERIES)
     news_ok = news_succeeded == len(NEWS_FEEDS)
     patent_ok = patent_status["status"] in ("success", "blocked_missing_credentials")
@@ -329,16 +376,18 @@ def main():
             "europe_pmc": {"status": "success" if paper_ok else ("partial" if succeeded else "failed"), "queries_attempted": len(QUERIES), "queries_succeeded": succeeded, "last_run_new_records": len(paper_items), "weekly_new_records": weekly_papers},
             "google_news_rss": {"status": "success" if news_ok else ("partial" if news_succeeded else "failed"), "feeds_attempted": len(NEWS_FEEDS), "feeds_succeeded": news_succeeded, "last_run_new_records": len(news_items), "weekly_new_records": weekly_news, "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"},
             "patents": {"status": patent_status["status"], "weekly_new_records": weekly_patents, "sources": patent_status["sources"]},
+            "voc_import": {"status": "success" if weekly_voc else "awaiting_authorized_export", "weekly_new_records": weekly_voc, "source": "voc-import.csv"},
         },
         "paper_new_candidate_records": weekly_papers,
         "news_new_candidate_records": weekly_news,
         "patent_new_candidate_records": weekly_patents,
+        "voc_new_candidate_records": weekly_voc,
         "patent_status": patent_status,
-        "new_candidate_records": weekly_papers + weekly_news + weekly_patents,
-        "last_run_new_candidate_records": len(paper_items) + len(news_items) + len(patent_items),
+        "new_candidate_records": weekly_papers + weekly_news + weekly_patents + weekly_voc,
+        "last_run_new_candidate_records": len(paper_items) + len(news_items) + len(patent_items) + len(voc_items),
         "total_records": len(data["items"]),
         "errors": errors + news_errors + patent_status.get("errors", []),
-        "note": "专利：EPO OPS/USPTO ODP适配器已配置，缺少凭证时显示待接入；WIPO PATENTSCOPE不使用服务器机器人采集。VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。所有候选均需人工核验原始来源。",
+        "note": "专利：EPO OPS/USPTO ODP适配器已配置，缺少凭证时显示待接入；WIPO PATENTSCOPE不使用服务器机器人采集。VOC：仅通过voc-import.csv接收授权导出/用户提供的真实评价，不自动抓取平台登录态数据。所有候选均需人工核验原始来源。",
     }
     STATUS_PATH.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False))
