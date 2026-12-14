@@ -454,8 +454,11 @@ def main():
     }
     STATUS_PATH.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False))
-    if not all_ok:
-        raise RuntimeError(f"Weekly discovery incomplete: Europe PMC {succeeded}/{len(QUERIES)}; Google News RSS {news_succeeded}/{len(NEWS_FEEDS)}; patent adapters={patent_status['status']}.")
+    # Partial coverage is a valid refresh outcome when at least one source ran.
+    # Preserve per-source partial/blocked states in weekly-refresh-status.json.
+    # Fail only when every discovery channel is unavailable.
+    if not any_ok:
+        raise RuntimeError("All discovery channels failed; see weekly-refresh-status.json for details.")
 
 if __name__ == "__main__":
     main()
