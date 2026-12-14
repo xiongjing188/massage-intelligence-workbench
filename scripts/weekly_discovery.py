@@ -137,7 +137,7 @@ def to_news_item(record, feed_name):
     if not link.startswith("https://"):
         return None
     canonical = canonical_news_title(title, publisher)
-    key = re.sub(r"[^\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")[-100:]
+            title_key = re.sub(r"[^\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")
     if not key:
         return None
     description = clean(record.get("description"))
@@ -256,7 +256,7 @@ def main():
             source_parts = str(existing.get("source", "")).split("｜")
             publisher = source_parts[1] if len(source_parts) > 1 else ""
             canonical = canonical_news_title(existing.get("title", ""), publisher)
-    key = re.sub(r"[^\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")[-100:]
+            title_key = re.sub(r"[^\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")
             if title_key in seen_news_titles:
                 continue
             seen_news_titles.add(title_key)
@@ -296,8 +296,8 @@ def main():
     data["week_of"] = week_of
     data["note"] = "每周自动发现：Europe PMC科研文献候选 + Google News RSS公开新品/行业动态线索。所有自动新增条目均保留来源链接并标记待人工核验；不等于完整行业覆盖。"
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    prior_papers = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("epmc_") and str(x.get("updated_at", "")) >= week_of)
-    prior_news = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("gnews_") and str(x.get("updated_at", "")) >= week_of)
+    weekly_papers = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("epmc_") and str(x.get("updated_at", "")) >= week_of)
+    weekly_news = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("gnews_") and str(x.get("updated_at", "")) >= week_of)
     paper_ok = succeeded == len(QUERIES)
     news_ok = news_succeeded == len(NEWS_FEEDS)
     all_ok = paper_ok and news_ok
@@ -308,12 +308,12 @@ def main():
         "last_success_at": NOW_ISO if all_ok else old_status.get("last_success_at"),
         "week_of": week_of,
         "sources": {
-            "europe_pmc": {"status": "success" if paper_ok else ("partial" if succeeded else "failed"), "queries_attempted": len(QUERIES), "queries_succeeded": succeeded, "last_run_new_records": len(paper_items), "weekly_new_records": prior_papers + len(paper_items)},
-            "google_news_rss": {"status": "success" if news_ok else ("partial" if news_succeeded else "failed"), "feeds_attempted": len(NEWS_FEEDS), "feeds_succeeded": news_succeeded, "last_run_new_records": len(news_items), "weekly_new_records": prior_news + len(news_items), "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"},
+            "europe_pmc": {"status": "success" if paper_ok else ("partial" if succeeded else "failed"), "queries_attempted": len(QUERIES), "queries_succeeded": succeeded, "last_run_new_records": len(paper_items), "weekly_new_records": weekly_papers},
+            "google_news_rss": {"status": "success" if news_ok else ("partial" if news_succeeded else "failed"), "feeds_attempted": len(NEWS_FEEDS), "feeds_succeeded": news_succeeded, "last_run_new_records": len(news_items), "weekly_new_records": weekly_news, "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"},
         },
-        "paper_new_candidate_records": prior_papers + len(paper_items),
-        "news_new_candidate_records": prior_news + len(news_items),
-        "new_candidate_records": prior_papers + prior_news + len(paper_items) + len(news_items),
+        "paper_new_candidate_records": weekly_papers,
+        "news_new_candidate_records": weekly_news,
+        "new_candidate_records": weekly_papers + weekly_news,
         "last_run_new_candidate_records": len(paper_items) + len(news_items),
         "total_records": len(data["items"]),
         "errors": errors + news_errors,
