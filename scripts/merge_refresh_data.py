@@ -66,24 +66,52 @@ def merge_image_metadata(preferred, other):
 def deduplicate_records(items):
     merged = {}
     order = []
+    key_to_identity = {}
+
+    def normalized_title(item):
+        return re.sub(r"[^\\w\\u4e00-\\u9fff]+", "", str(item.get("title", "")).lower())
+
     for item in items:
         identity = source_identity(item)
         if not identity:
             identity = "key:" + str(item.get("dedupe_key", ""))
+        key = str(item.get("dedupe_key", "") or "").strip()
+
+        # Primary match: DOI / PMID / PMCID / canonical URL.
+        if identity in merged:
+            current = merged[identity]
+            if record_score(item) > record_score(current):
+                preferred = dict(item)
+                preferred = merge_image_metadata(preferred, current)
+                merged[identity] = preferred
+            else:
+                merged[identity] = merge_image_metadata(current, item)
+            continue
+
+        # Secondary match: the same stable dedupe key and exact normalized title
+        # can identify a duplicate even when one record uses a PMCID URL and
+        # another uses the publisher DOI URL.
+        if key and key in key_to_identity:
+            prior_identity = key_to_identity[key]
+            current = merged[prior_identity]
+            if normalized_title(item) == normalized_title(current):
+                if record_score(item) > record_score(current):
+                    preferred = dict(item)
+                    preferred = merge_image_metadata(preferred, current)
+                    merged[prior_identity] = preferred
+                else:
+                    merged[prior_identity] = merge_image_metadata(current, item)
+                continue
+
+        # A key collision with a different title is not automatically a duplicate.
+        # Preserve both records; the deterministic suffix below makes the key unique.
         if identity not in merged:
             merged[identity] = item
             order.append(identity)
-            continue
-        current = merged[identity]
-        if record_score(item) > record_score(current):
-            preferred = dict(item)
-            preferred = merge_image_metadata(preferred, current)
-            merged[identity] = preferred
-        else:
-            merged[identity] = merge_image_metadata(current, item)
+            if key and key not in key_to_identity:
+                key_to_identity[key] = identity
+
     result = [merged[key] for key in order]
-    # A slug-based dedupe_key can collide even when two source identities differ.
-    # Keep both distinct records but make their keys deterministic and unique.
     used_keys = set()
     for item in result:
         key = str(item.get("dedupe_key", "") or "").strip()
