@@ -2,7 +2,7 @@
 """Weekly, source-linked literature discovery. New records remain explicitly unverified."""
 import json
 import re
-import sys
+import time
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -29,9 +29,17 @@ QUERIES = [
 ]
 
 def get_json(url):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=35) as response:
-        return json.loads(response.read().decode("utf-8"))
+    last_error = None
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=35) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except Exception as exc:
+            last_error = exc
+            if attempt < 3:
+                time.sleep((2, 5, 10)[attempt])
+    raise last_error
 
 def clean(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
@@ -51,6 +59,15 @@ def europe_pmc(query):
 def to_item(record):
     title = clean(record.get("title"))
     if not title:
+        return None
+    relevance_terms = (
+        "massage", "soft robot", "soft actuator", "pneumatic actuator",
+        "tactile sensor", "tactile interface", "haptic", "skin stretch",
+        "wearable robot", "exoskeleton", "smart textile", "biomechan",
+        "ergonomic", "pressure mapping", "force control", "muscle",
+        "rehabilitation robot", "robotic massage", "soft robotics",
+    )
+    if not any(term in title.lower() for term in relevance_terms):
         return None
     doi = clean(record.get("doi")).lower()
     pmid = clean(record.get("pmid"))
@@ -75,7 +92,11 @@ def to_item(record):
         abstract = abstract[:897] + "..."
     published = clean(record.get("firstPublicationDate") or record.get("journalInfo", {}).get("printPublicationDate") or record.get("journalInfo", {}).get("journalIssueId"))
     return {
-        "category": "前沿科研与论文｜跨行业自动检索",
+        "category": (
+            "前沿科研与论文｜按摩相关研究候选" if "massage" in title.lower()
+            else "前沿科研与论文｜软体机器人与可穿戴候选" if any(t in title.lower() for t in ("soft robot", "actuator", "exoskeleton", "textile", "wearable robot"))
+            else "前沿科研与论文｜触觉传感与生物力学候选"
+        ),
         "title": title,
         "source": source,
         "published_at": published or "未注明",
@@ -123,7 +144,7 @@ def main():
     status = {
         "status": "success" if succeeded == len(QUERIES) else ("partial" if succeeded else "failed"),
         "last_run_at": NOW_ISO,
-        "last_success_at": NOW_ISO if succeeded else old_status.get("last_success_at"),
+        "last_success_at": NOW_ISO if succeeded == len(QUERIES) else old_status.get("last_success_at"),
         "source": "Europe PMC public API",
         "queries_attempted": len(QUERIES),
         "queries_succeeded": succeeded,
