@@ -413,13 +413,13 @@ def main():
     voc_items = [x for x in voc_candidates if x.get("dedupe_key") not in existing_keys]
     for item in patent_items:
         item["updated_at"] = TODAY.isoformat()
-    # Only official scholarly databases/publishers, official patent-office feeds and authorized
-    # platform VOC may enter the public database. Google News RSS stays in candidate CSV only.
+    # Qualified authoritative institutions and verifiable primary sources may enter the public database.
+    # Google News RSS remains discovery-only until the actual publisher is checked.
     data["items"].extend(paper_items + patent_items + voc_items)
     data["updated_at"] = TODAY.isoformat()
     week_of = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
     data["week_of"] = week_of
-    data["note"] = "正式展示准入：官方企业/机构原始页面、官方专利局数据、官方学术出版方/学术数据库记录及授权平台原始VOC。Google News RSS和第三方专利聚合站只进入候选发现文件，不进入正式展示。自动新增的论文/专利仍按题录、全文和法律状态核验等级标注。"
+    data["note"] = "正式展示准入：政府与公共机构、国际组织、权威媒体、科研与学术出版机构、专业协会/研究机构、企业等经核验具备公信力或专业能力的机构均可作为来源。媒体原创报道须标注媒体报道，不得表述为官方确认；聚合RSS仅作发现线索。专利法律事实须回查专利局记录；VOC须来自可追溯用户原始评价。图片仅展示对应原始资料中可确认的一张核心图片，无图或无法确认则不展示。自动新增资料按题录、全文及原始证据核验程度分别标注。"
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     weekly_papers = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("epmc_") and str(x.get("updated_at", "")) >= week_of)
     weekly_news = len(news_items)
@@ -450,7 +450,7 @@ def main():
         "last_run_new_candidate_records": len(paper_items) + len(news_items) + len(patent_items) + len(voc_items),
         "total_records": len(data["items"]),
         "errors": errors + news_errors + patent_status.get("errors", []),
-        "note": "正式展示只接收官方企业/机构页面、官方专利局记录、官方学术出版方/数据库及授权平台原始VOC。Google News RSS只写入candidate-news-discovery.csv，不写入正式情报库。专利：EPO OPS/USPTO ODP适配器缺少凭证时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
+        "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
     }
     STATUS_PATH.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False))
