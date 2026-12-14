@@ -57,7 +57,9 @@ def usable_image(candidate, page_url):
     if p.scheme not in ("http", "https") or not p.netloc:
         return None
     text = (url + " " + candidate.get("alt", "")).lower()
-    if any(x in text for x in ("logo", "favicon", "avatar", "profile", "icon", "sprite", "tracking", "pixel", "校徽", "journal_cover", "cover_issue")):
+    if any(x in text for x in ("logo", "favicon", "avatar", "profile", "icon", "sprite", "tracking", "pixel", "校徽", "journal_cover", "cover_issue", "creative commons", "creativecommons", "license badge", "by-nc-nd", "88x31")):
+        return None
+    if "creativecommons.org" in p.netloc.lower():
         return None
     if re.search(r"\.(?:svg|gif)(?:[?#]|$)", p.path, re.I):
         return None
