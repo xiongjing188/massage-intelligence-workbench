@@ -91,6 +91,18 @@ def company_watch_feeds():
         feeds.append(("company-watch-" + str(start // 6 + 1), query, "CN", "zh-CN"))
     return feeds
 
+def is_company_watch_title(title):
+    path = ROOT / "company-watchlist.csv"
+    if not path.exists():
+        return False
+    value = clean(title)
+    with path.open("r", encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            name = clean(row.get("normalized_company_name") or row.get("company_name_as_shown"))
+            if len(name) >= 4 and name in value:
+                return True
+    return False
+
 def strip_markup(value):
     value = re.sub(r"<[^>]+>", " ", str(value or ""))
     return clean(html.unescape(value))
@@ -161,7 +173,7 @@ def is_relevant_news_title(title):
 def to_news_item(record, feed_name):
     title = clean(record.get("title"))
     publisher = clean(record.get("publisher"))
-    if not title or not is_relevant_news_title(title):
+    if not title or not (is_relevant_news_title(title) or (feed_name.startswith("company-watch-") and is_company_watch_title(title))):
         return None
     link = clean(record.get("link"))
     if not link.startswith("https://"):
