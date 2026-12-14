@@ -137,16 +137,17 @@
       "title": "兼具多种理疗手法和穴位识别能力的多模态交互理疗机器人",
       "summary": "中国团队提出视觉、触觉、力、位置与语言多模态交互框架，集成气动理疗末端执行器；以RTOP-AcuDet进行背部动态穴位识别追踪，采用力/位混合控制。摘要报告平均误差5.52mm、召回率约91.43%、31.5fps。",
       "source": "《机器人》/沈阳工业大学、清华深圳国际研究生院",
-      "published_at": "2025-12-?（页面收录，具体正式出版日期待核）",
+      "published_at": "2026-03",
       "evidence_grade": "B",
-      "verification_status": "已核验出版方HTML页面摘要、机构及量化结果；全文细节待逐项提取",
+      "verification_status": "已核验《机器人》出版方原始页面及2026年第48卷第2期目录；正式刊期为2026年3月，具体上线日未确认。",
       "source_url": "https://robot.sia.cn/article/doi/10.13973/j.cnki.robot.250064",
       "evidence_type": "中文同行评审期刊出版方页面",
       "key_data": "平均误差5.52mm；平均召回率约91.43%；检测效率31.5fps（按摘要）",
       "rd_relevance": "用于拆分人体定位、接触感知与执行控制架构；不是家用按摩器性能验证",
       "limitations": "未核实完整实验对象、传感器型号和长期可靠性；不可将机器人指标外推至消费产品",
       "updated_at": "2026-12-09",
-      "dedupe_key": "robot_sia_cn_250064"
+      "dedupe_key": "robot_sia_cn_250064",
+      "published_at_precision": "month"
     },
     {
       "category": "前沿科研与论文｜康复机器人",
@@ -534,7 +535,7 @@
     },
     {
       "category": "前沿科研与论文｜触觉传感与生物力学候选",
-      "title": "Fast-Response Wearable Triboelectric Tactile Sensor Based on Surface-Modified CaCu&lt;sub&gt;3&lt;/sub&gt;Ti&lt;sub&gt;4&lt;/sub&gt;O&lt;sub&gt;12&lt;/sub&gt;/Graphene/Ecoflex Composites for Human-Machine Interaction and Object Attribute Perception.",
+      "title": "Fast-Response Wearable Triboelectric Tactile Sensor Based on Surface-Modified CaCu₃Ti₄O₁₂/Graphene/Ecoflex Composites for Human-Machine Interaction and Object Attribute Perception.",
       "source": "Europe PMC｜Small (Weinheim an der Bergstrasse, Germany)｜Guo X, Kong X, Li J, Chen R, He X",
       "published_at": "2026-12-09",
       "source_url": "https://doi.org/10.1002/smll.77020",
