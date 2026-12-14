@@ -5,8 +5,10 @@
   "source": "Europe PMC public API",
   "queries_attempted": 6,
   "queries_succeeded": 6,
-  "new_candidate_records": 0,
+  "new_candidate_records": 13,
   "total_records": 35,
   "errors": [],
-  "note": "自动检索只负责发现并附上可追溯数据库/出版来源；候选资料不自动标记为已完成全文核验。"
+  "note": "自动检索只负责发现并附上可追溯数据库/出版来源；候选资料不自动标记为已完成全文核验。",
+  "week_of": "2026-12-14",
+  "last_run_new_candidate_records": 0
 }
