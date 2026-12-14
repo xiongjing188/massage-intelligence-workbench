@@ -5,7 +5,7 @@ on:
     branches: ["main"]
     paths:
       - ".github/workflows/weekly-refresh.yml"
-      - "scripts/weekly_discovery.py"
+      - "scripts/weekly_discovery.py"\n      - "scripts/enrich_source_images.py"
       - "scripts/patent_discovery.py"
       - "voc-import.csv"
       - "company-watchlist.csv"
@@ -36,7 +36,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate discovery script syntax
-        run: python -m py_compile scripts/weekly_discovery.py scripts/patent_discovery.py
+        run: python -m py_compile scripts/weekly_discovery.py scripts/patent_discovery.py scripts/enrich_source_images.py
       - name: Discover official literature and patent records; quarantine RSS leads
         id: discovery
         continue-on-error: true
@@ -45,7 +45,7 @@ jobs:
           EPO_OPS_CONSUMER_SECRET: ${{ secrets.EPO_OPS_CONSUMER_SECRET }}
           USPTO_ODP_API_KEY: ${{ secrets.USPTO_ODP_API_KEY }}
         run: python scripts/weekly_discovery.py
-      - name: Validate accumulated intelligence JSON
+      - name: Extract one image from each original source page where available\n        if: always()\n        run: python scripts/enrich_source_images.py\n      - name: Validate accumulated intelligence JSON
         if: always()
         run: |
           python - <<'PY'
