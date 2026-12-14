@@ -98,25 +98,52 @@ def google_news_items(query, country, language):
         results.append({"title": title, "link": link, "publisher": publisher, "description": description, "published": published, "guid": guid})
     return results
 
+def canonical_news_title(title, publisher=""):
+    value = clean(title)
+    if publisher:
+        value = re.sub(r"\\s*[-–—|｜]\\s*" + re.escape(publisher) + r"$", "", value, flags=re.I)
+    return clean(value)
+
+def is_relevant_news_title(title):
+    value = clean(title).lower()
+    excluded_terms = (
+        "promo code", "promo codes", "coupon", "discount", "sale", "deals",
+        "gift guide", "gifts for", "walmart deals", "best massage", "best of",
+        "massage therapist jobs", "spa hiring", "panic buying",
+        "大促", "优惠", "折扣", "促销", "优惠券", "怎么选", "产品推荐",
+        "按摩椅消费盘点", "热门排行榜", "推荐热门", "특가", "할인", "추천",
+        "퀴즈", "수상", "우수브랜드", "사은품", "ランキング", "おすすめ",
+        "セール", "割引", "クーポン",
+    )
+    if any(term in value for term in excluded_terms):
+        return False
+    product_terms = (
+        "massage gun", "massage chair", "massage device", "neck massager",
+        "neck wrap", "massage wrap", "massage pillow", "massage cushion",
+        "foot massager", "leg massager", "percussion head", "robot massage",
+        "massage sofa", "massager", "안마의자", "마사지기", "마사지건",
+        "マッサージガン", "マッサージチェア", "マッサージ機", "フットマッサージャー",
+        "按摩仪", "按摩椅", "按摩枪", "按摩器", "按摩披肩", "按摩靠垫",
+        "按摩沙发", "按摩座椅", "颈椎按摩", "筋膜枪", "头皮按摩器",
+    )
+    return any(term in value for term in product_terms)
+
 def to_news_item(record, feed_name):
     title = clean(record.get("title"))
-    text = (title + " " + clean(record.get("description"))).lower()
-    positive_terms = ("massage", "massager", "안마", "마사지", "マッサージ", "按摩", "therabody", "hyperice", "breo", "skg", "osim")
-    if not any(term in text for term in positive_terms):
-        return None
-    if any(term in title.lower() for term in ("massage therapy career", "massage therapist jobs", "spa hiring")):
+    publisher = clean(record.get("publisher"))
+    if not title or not is_relevant_news_title(title):
         return None
     link = clean(record.get("link"))
     if not link.startswith("https://"):
         return None
-    key_source = clean(record.get("guid") or link)
-    key = re.sub(r"[^a-z0-9]+", "_", key_source.lower()).strip("_")[-100:]
+    canonical = canonical_news_title(title, publisher)
+    key = re.sub(r"[^\\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")[-100:]
     if not key:
         return None
     description = clean(record.get("description"))
     if len(description) > 700:
         description = description[:697] + "..."
-    publisher = clean(record.get("publisher")) or "Google News RSS聚合索引"
+    publisher = publisher or "Google News RSS聚合索引"
     return {
         "category": "全球竞品研究｜公开新品与行业动态",
         "title": title,
@@ -218,6 +245,23 @@ def main():
         if not str(x.get("dedupe_key", "")).startswith("epmc_")
         or is_relevant_title(x.get("title", ""))
     ]
+    # Remove out-of-scope news and collapse identical headlines syndicated by multiple publishers.
+    cleaned_items = []
+    seen_news_titles = set()
+    for existing in data["items"]:
+        key = str(existing.get("dedupe_key", ""))
+        if key.startswith("gnews_"):
+            if not is_relevant_news_title(existing.get("title", "")):
+                continue
+            source_parts = str(existing.get("source", "")).split("｜")
+            publisher = source_parts[1] if len(source_parts) > 1 else ""
+            canonical = canonical_news_title(existing.get("title", ""), publisher)
+            title_key = re.sub(r"[^\\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")
+            if title_key in seen_news_titles:
+                continue
+            seen_news_titles.add(title_key)
+        cleaned_items.append(existing)
+    data["items"] = cleaned_items
     seen = {x.get("dedupe_key") for x in data["items"]}
     candidates = {}
     succeeded = 0
