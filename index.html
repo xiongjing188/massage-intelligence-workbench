@@ -320,12 +320,12 @@ async function loadWeeklyIntelIntoDomains(){
   };
   const cleanSourceText=value=>{
     if(!value)return '';
-    return String(value).replace(/<title[^>]*>[\\s\\S]*?<\\/title>/gi,'')
-      .replace(/<\\/(p|div|li|h[1-6]|section|article)>/gi,'\\n')
-      .replace(/<br\\s*\\/?\\s*>/gi,'\\n').replace(/<[^>]*>/g,' ')
+    return String(value).replace(/<title[^>]*>[\s\S]*?<\/title>/gi,'')
+      .replace(/<\/(p|div|li|h[1-6]|section|article)>/gi,'\n')
+      .replace(/<br\s*\/?\s*>/gi,'\n').replace(/<[^>]*>/g,' ')
       .replace(/&nbsp;/gi,' ').replace(/&amp;/gi,'&').replace(/&lt;/gi,'<').replace(/&gt;/gi,'>')
       .replace(/&#39;/g,"'").replace(/&quot;/gi,'"')
-      .split('\\n').map(x=>x.replace(/\\s+/g,' ').trim()).filter(Boolean).join('\\n');
+      .split('\n').map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean).join('\n');
   };
   const makeCard=item=>{
     const url=String(item.source_url||'');
@@ -335,7 +335,7 @@ async function loadWeeklyIntelIntoDomains(){
     const pill=[item.evidence_grade?'证据 '+item.evidence_grade:'',item.evidence_type||''].filter(Boolean).join('｜')||'待核验线索';
     const p=(label,value)=>value?'<p><b>'+label+'：</b>'+esc(cleanSourceText(value)).replace(/\\n/g,'<br>')+'</p>':'';
     const rawImage=Array.isArray(item.image_url)?item.image_url[0]:item.image_url;
-    const imageUrl=typeof rawImage==='string'&&/^https?:\\/\\//i.test(rawImage)?rawImage:'';
+    const imageUrl=typeof rawImage==='string'&&/^https?:\/\//i.test(rawImage)?rawImage:'';
     const image=imageUrl?'<figure class="weekly-source-image"><img src="'+esc(imageUrl)+'" alt="'+esc(item.image_alt||('资料原始配图：'+item.title))+'" loading="lazy"><figcaption>'+esc(item.image_credit||'图片来源：对应资料原始发布页面')+'</figcaption></figure>':'';
     return '<article class="item weekly-domain-item">'+
       '<div class="item-head"><b>'+esc(item.title)+'</b><span class="pill">'+esc(pill)+'</span></div>'+
