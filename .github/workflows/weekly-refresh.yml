@@ -67,7 +67,7 @@ jobs:
             echo "No data/status changes to commit."
           fi
       - name: Mark discovery failure
-        if: steps.discovery.outcome != 'success'
+        if: steps.discovery.conclusion != 'success'
         run: |
           echo "Weekly discovery did not complete successfully. Check the Discover new literature step and weekly-refresh-status.json." >&2
           exit 1
