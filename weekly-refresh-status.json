@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_run_at": "2026-12-14T14:50:33+08:00",
-  "last_success_at": "2026-12-14T14:50:33+08:00",
+  "last_run_at": "2026-12-14T14:51:37+08:00",
+  "last_success_at": "2026-12-14T14:51:37+08:00",
   "week_of": "2026-12-14",
   "sources": {
     "europe_pmc": {
@@ -15,8 +15,8 @@
       "status": "success",
       "feeds_attempted": 14,
       "feeds_succeeded": 14,
-      "last_run_new_records": 11,
-      "weekly_new_records": 11,
+      "last_run_new_records": 0,
+      "weekly_new_records": 0,
       "storage": "candidate-news-discovery.csv only",
       "coverage_note": "非官方聚合RSS，仅用于发现；不进入weekly-intel.json，不作为网站正式情报展示。每条必须回查企业/出版商官方原文。"
     },
@@ -41,7 +41,7 @@
     }
   },
   "paper_new_candidate_records": 13,
-  "news_new_candidate_records": 11,
+  "news_new_candidate_records": 0,
   "patent_new_candidate_records": 0,
   "voc_new_candidate_records": 0,
   "patent_status": {
@@ -59,8 +59,8 @@
     },
     "errors": []
   },
-  "new_candidate_records": 24,
-  "last_run_new_candidate_records": 11,
+  "new_candidate_records": 13,
+  "last_run_new_candidate_records": 0,
   "total_records": 37,
   "errors": [],
   "note": "正式展示只接收官方企业/机构页面、官方专利局记录、官方学术出版方/数据库及授权平台原始VOC。Google News RSS只写入candidate-news-discovery.csv，不写入正式情报库。专利：EPO OPS/USPTO ODP适配器缺少凭证时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。"
