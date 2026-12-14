@@ -101,13 +101,13 @@ def google_news_items(query, country, language):
 def canonical_news_title(title, publisher=""):
     value = clean(title)
     if publisher:
-        value = re.sub(r"\\s*[-–—|｜]\\s*" + re.escape(publisher) + r"$", "", value, flags=re.I)
+        value = re.sub(r"\s*[-–—|｜]\s*" + re.escape(publisher) + r"$", "", value, flags=re.I)
     return clean(value)
 
 def is_relevant_news_title(title):
     value = clean(title).lower()
     excluded_terms = (
-        "promo code", "promo codes", "coupon", "discount", "sale", "deals",
+        "promo code", "promo codes", "coupon", "discount", "sale", "deals", "off everywhere", "50% off", "25% off", "off a massage chair",
         "gift guide", "gifts for", "walmart deals", "best massage", "best of",
         "massage therapist jobs", "spa hiring", "panic buying", "top-rated wellness gifts",
         "大促", "优惠", "折扣", "促销", "优惠券", "怎么选", "产品推荐",
@@ -137,7 +137,7 @@ def to_news_item(record, feed_name):
     if not link.startswith("https://"):
         return None
     canonical = canonical_news_title(title, publisher)
-    key = re.sub(r"[^\\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")[-100:]
+    key = re.sub(r"[^\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")[-100:]
     if not key:
         return None
     description = clean(record.get("description"))
@@ -256,7 +256,7 @@ def main():
             source_parts = str(existing.get("source", "")).split("｜")
             publisher = source_parts[1] if len(source_parts) > 1 else ""
             canonical = canonical_news_title(existing.get("title", ""), publisher)
-            title_key = re.sub(r"[^\\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")
+    key = re.sub(r"[^\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")[-100:]
             if title_key in seen_news_titles:
                 continue
             seen_news_titles.add(title_key)
@@ -296,8 +296,8 @@ def main():
     data["week_of"] = week_of
     data["note"] = "每周自动发现：Europe PMC科研文献候选 + Google News RSS公开新品/行业动态线索。所有自动新增条目均保留来源链接并标记待人工核验；不等于完整行业覆盖。"
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    prior_papers = old_status.get("paper_new_candidate_records", old_status.get("new_candidate_records", 0)) if old_status.get("week_of") == week_of else 0
-    prior_news = old_status.get("news_new_candidate_records", 0) if old_status.get("week_of") == week_of else 0
+    prior_papers = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("epmc_") and str(x.get("updated_at", "")) >= week_of)
+    prior_news = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("gnews_") and str(x.get("updated_at", "")) >= week_of)
     paper_ok = succeeded == len(QUERIES)
     news_ok = news_succeeded == len(NEWS_FEEDS)
     all_ok = paper_ok and news_ok
