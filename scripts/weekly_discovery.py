@@ -13,6 +13,7 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from patent_discovery import collect_patents
+from merge_refresh_data import deduplicate_records, source_identity
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -375,8 +376,8 @@ def main():
         if key.startswith("gnews_") or "news.google.com/" in source_url or "patents.google.com/" in source_url:
             continue
         cleaned_items.append(existing)
-    data["items"] = cleaned_items
-    seen = {x.get("dedupe_key") for x in data["items"]}
+    data["items"] = deduplicate_records(cleaned_items)
+    seen = {source_identity(x) for x in data["items"] if source_identity(x)}
     candidates = {}
     succeeded = 0
     errors = []
@@ -384,13 +385,14 @@ def main():
         try:
             for record in europe_pmc(query):
                 item = to_item(record)
-                if item and item["dedupe_key"] not in seen:
-                    candidates[item["dedupe_key"]] = item
+                identity = source_identity(item) if item else ""
+                if item and identity and identity not in seen:
+                    candidates[identity] = item
             succeeded += 1
         except Exception as exc:
             errors.append(f"{query}: {type(exc).__name__}: {exc}")
     paper_items = sorted(candidates.values(), key=lambda x: x.get("published_at", ""), reverse=True)[:30]
-    seen.update(x["dedupe_key"] for x in paper_items)
+    seen.update(source_identity(x) for x in paper_items if source_identity(x))
     news_candidates = {}
     news_succeeded = 0
     news_errors = []
@@ -399,8 +401,9 @@ def main():
         try:
             for record in google_news_items(query, country, language):
                 item = to_news_item(record, feed_name)
-                if item and item["dedupe_key"] not in seen:
-                    news_candidates[item["dedupe_key"]] = item
+                identity = source_identity(item) if item else ""
+                if item and identity and identity not in seen:
+                    news_candidates[identity] = item
             news_succeeded += 1
         except Exception as exc:
             news_errors.append(f"{feed_name}: {type(exc).__name__}: {exc}")
@@ -408,14 +411,15 @@ def main():
     news_items = append_news_candidates(news_items)
     patent_items, patent_status = collect_patents(SINCE, TODAY)
     voc_candidates = load_voc_import()
-    existing_keys = {str(x.get("dedupe_key", "")) for x in data["items"]}
-    patent_items = [x for x in patent_items if x.get("dedupe_key") not in existing_keys]
-    voc_items = [x for x in voc_candidates if x.get("dedupe_key") not in existing_keys]
+    existing_keys = {source_identity(x) for x in data["items"] if source_identity(x)}
+    patent_items = [x for x in patent_items if source_identity(x) not in existing_keys]
+    voc_items = [x for x in voc_candidates if source_identity(x) not in existing_keys]
     for item in patent_items:
         item["updated_at"] = TODAY.isoformat()
     # Qualified authoritative institutions and verifiable primary sources may enter the public database.
     # Google News RSS remains discovery-only until the actual publisher is checked.
     data["items"].extend(paper_items + patent_items + voc_items)
+    data["items"] = deduplicate_records(data["items"])
     data["updated_at"] = TODAY.isoformat()
     week_of = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
     data["week_of"] = week_of
