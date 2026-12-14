@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_run_at": "2026-12-14T12:10:23+08:00",
-  "last_success_at": "2026-12-14T12:10:23+08:00",
+  "last_run_at": "2026-12-14T12:13:40+08:00",
+  "last_success_at": "2026-12-14T12:13:40+08:00",
   "week_of": "2026-12-14",
   "sources": {
     "europe_pmc": {
@@ -16,15 +16,15 @@
       "feeds_attempted": 6,
       "feeds_succeeded": 6,
       "last_run_new_records": 0,
-      "weekly_new_records": 12,
+      "weekly_new_records": 11,
       "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"
     }
   },
   "paper_new_candidate_records": 13,
-  "news_new_candidate_records": 12,
-  "new_candidate_records": 25,
+  "news_new_candidate_records": 11,
+  "new_candidate_records": 24,
   "last_run_new_candidate_records": 0,
-  "total_records": 47,
+  "total_records": 46,
   "errors": [],
   "note": "专利：尚未接入需授权/密钥的官方检索API；VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。科研与新闻候选均需人工核验原始来源。"
 }
