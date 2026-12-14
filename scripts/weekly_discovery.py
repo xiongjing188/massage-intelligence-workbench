@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Weekly, source-linked literature discovery. New records remain explicitly unverified."""
+import html
 import json
 import re
 import time
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -55,6 +58,81 @@ def europe_pmc(query):
     url = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?" + urllib.parse.urlencode(params)
     payload = get_json(url)
     return payload.get("resultList", {}).get("result", [])
+
+# Google News RSS is an unofficial, non-guaranteed discovery feed (not an official API).
+NEWS_FEEDS = [
+    ("en-US", "massage gun OR massage device OR neck massager OR massage chair (launch OR launches OR unveiled OR introduces OR new)", "US", "en"),
+    ("en-GB", "massage device OR massage chair OR massage gun (launch OR launches OR unveiled OR new product)", "GB", "en"),
+    ("zh-CN", "按摩仪 OR 按摩椅 OR 按摩枪 (新品 OR 发布 OR 上市 OR 新款)", "CN", "zh-Hans"),
+    ("ja-JP", "マッサージガン OR マッサージ機 (新製品 OR 発売 OR 発表)", "JP", "ja"),
+    ("ko-KR", "마사지기 OR 안마의자 (신제품 OR 출시 OR 공개)", "KR", "ko"),
+    ("brand-watch", "SKG OR Breo OR Therabody OR Hyperice OR OSIM massage (launch OR new OR product)", "US", "en"),
+]
+
+def strip_markup(value):
+    value = re.sub(r"<[^>]+>", " ", str(value or ""))
+    return clean(html.unescape(value))
+
+def google_news_items(query, country, language):
+    q = urllib.parse.quote(query + " when:7d", safe="")
+    ceid = country + ":" + language
+    url = f"https://news.google.com/rss/search?q={q}&hl={language}&gl={country}&ceid={urllib.parse.quote(ceid, safe=':')}"
+    req = urllib.request.Request(url, headers={**HEADERS, "Accept": "application/rss+xml, application/xml, text/xml"})
+    with urllib.request.urlopen(req, timeout=35) as response:
+        root = ET.fromstring(response.read())
+    results = []
+    for node in root.findall("./channel/item"):
+        title = strip_markup(node.findtext("title"))
+        link = clean(node.findtext("link"))
+        if not title or not link:
+            continue
+        source_node = node.find("source")
+        publisher = clean(source_node.text if source_node is not None else "")
+        description = strip_markup(node.findtext("description"))
+        raw_date = clean(node.findtext("pubDate"))
+        try:
+            published = parsedate_to_datetime(raw_date).date().isoformat()
+        except Exception:
+            published = raw_date or "未注明"
+        guid = clean(node.findtext("guid")) or link
+        results.append({"title": title, "link": link, "publisher": publisher, "description": description, "published": published, "guid": guid})
+    return results
+
+def to_news_item(record, feed_name):
+    title = clean(record.get("title"))
+    text = (title + " " + clean(record.get("description"))).lower()
+    positive_terms = ("massage", "massager", "안마", "마사지", "マッサージ", "按摩", "therabody", "hyperice", "breo", "skg", "osim")
+    if not any(term in text for term in positive_terms):
+        return None
+    if any(term in title.lower() for term in ("massage therapy career", "massage therapist jobs", "spa hiring")):
+        return None
+    link = clean(record.get("link"))
+    if not link.startswith("https://"):
+        return None
+    key_source = clean(record.get("guid") or link)
+    key = re.sub(r"[^a-z0-9]+", "_", key_source.lower()).strip("_")[-100:]
+    if not key:
+        return None
+    description = clean(record.get("description"))
+    if len(description) > 700:
+        description = description[:697] + "..."
+    publisher = clean(record.get("publisher")) or "Google News RSS聚合索引"
+    return {
+        "category": "全球竞品研究｜公开新品与行业动态",
+        "title": title,
+        "source": f"Google News RSS索引｜{publisher}｜检索组：{feed_name}",
+        "published_at": clean(record.get("published")) or "未注明",
+        "source_url": link,
+        "summary": description or "RSS仅返回标题；请打开链接核对出版商原文。",
+        "key_data": "未从新闻标题推断产品参数；参数、发布日期及上市地区需以品牌/出版商原文为准。",
+        "evidence_type": "新闻聚合RSS发现线索（非品牌官方数据库）",
+        "evidence_grade": "C",
+        "verification_status": "已获取RSS标题、日期及来源标识；尚未核对出版商原文，不能视为品牌官方确认。",
+        "rd_relevance": "用于发现竞品新品、功能变化与行业动向；需回到品牌官网或原始报道核验型号、功能、价格和销售地区。",
+        "limitations": "Google News RSS为非官方聚合接口，覆盖和排序不保证完整；可能重复、误收或遗漏。此记录不是用户VOC，也不是专利法律状态记录。",
+        "updated_at": TODAY.isoformat(),
+        "dedupe_key": "gnews_" + key,
+    }
 
 def is_relevant_title(title):
     value = clean(title).lower()
@@ -153,32 +231,54 @@ def main():
             succeeded += 1
         except Exception as exc:
             errors.append(f"{query}: {type(exc).__name__}: {exc}")
-    new_items = sorted(candidates.values(), key=lambda x: x.get("published_at", ""), reverse=True)[:30]
-    data["items"].extend(new_items)
+    paper_items = sorted(candidates.values(), key=lambda x: x.get("published_at", ""), reverse=True)[:30]
+    seen.update(x["dedupe_key"] for x in paper_items)
+    news_candidates = {}
+    news_succeeded = 0
+    news_errors = []
+    for feed_name, query, country, language in NEWS_FEEDS:
+        try:
+            for record in google_news_items(query, country, language):
+                item = to_news_item(record, feed_name)
+                if item and item["dedupe_key"] not in seen:
+                    news_candidates[item["dedupe_key"]] = item
+            news_succeeded += 1
+        except Exception as exc:
+            news_errors.append(f"{feed_name}: {type(exc).__name__}: {exc}")
+    news_items = sorted(news_candidates.values(), key=lambda x: x.get("published_at", ""), reverse=True)[:40]
+    data["items"].extend(paper_items + news_items)
     data["updated_at"] = TODAY.isoformat()
-    data["week_of"] = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
-    data["note"] = (data.get("note", "").rstrip() + "；自动检索候选由Europe PMC公开接口补充，候选条目明确标记为待人工核验。").strip("；")
-    DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     week_of = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
-    prior_week_count = old_status.get("new_candidate_records", 0) if old_status.get("week_of") == week_of else 0
+    data["week_of"] = week_of
+    data["note"] = "每周自动发现：Europe PMC科研文献候选 + Google News RSS公开新品/行业动态线索。所有自动新增条目均保留来源链接并标记待人工核验；不等于完整行业覆盖。"
+    DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    prior_papers = old_status.get("paper_new_candidate_records", 0) if old_status.get("week_of") == week_of else 0
+    prior_news = old_status.get("news_new_candidate_records", 0) if old_status.get("week_of") == week_of else 0
+    paper_ok = succeeded == len(QUERIES)
+    news_ok = news_succeeded == len(NEWS_FEEDS)
+    all_ok = paper_ok and news_ok
+    any_ok = succeeded > 0 or news_succeeded > 0
     status = {
-        "status": "success" if succeeded == len(QUERIES) else ("partial" if succeeded else "failed"),
+        "status": "success" if all_ok else ("partial" if any_ok else "failed"),
         "last_run_at": NOW_ISO,
-        "last_success_at": NOW_ISO if succeeded == len(QUERIES) else old_status.get("last_success_at"),
+        "last_success_at": NOW_ISO if all_ok else old_status.get("last_success_at"),
         "week_of": week_of,
-        "source": "Europe PMC public API",
-        "queries_attempted": len(QUERIES),
-        "queries_succeeded": succeeded,
-        "new_candidate_records": prior_week_count + len(new_items),
-        "last_run_new_candidate_records": len(new_items),
+        "sources": {
+            "europe_pmc": {"status": "success" if paper_ok else ("partial" if succeeded else "failed"), "queries_attempted": len(QUERIES), "queries_succeeded": succeeded, "last_run_new_records": len(paper_items), "weekly_new_records": prior_papers + len(paper_items)},
+            "google_news_rss": {"status": "success" if news_ok else ("partial" if news_succeeded else "failed"), "feeds_attempted": len(NEWS_FEEDS), "feeds_succeeded": news_succeeded, "last_run_new_records": len(news_items), "weekly_new_records": prior_news + len(news_items), "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"},
+        },
+        "paper_new_candidate_records": prior_papers + len(paper_items),
+        "news_new_candidate_records": prior_news + len(news_items),
+        "new_candidate_records": prior_papers + prior_news + len(paper_items) + len(news_items),
+        "last_run_new_candidate_records": len(paper_items) + len(news_items),
         "total_records": len(data["items"]),
-        "errors": errors,
-        "note": "自动检索只负责发现并附上可追溯数据库/出版来源；候选资料不自动标记为已完成全文核验。",
+        "errors": errors + news_errors,
+        "note": "专利：尚未接入需授权/密钥的官方检索API；VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。科研与新闻候选均需人工核验原始来源。",
     }
     STATUS_PATH.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False))
-    if succeeded != len(QUERIES):
-        raise RuntimeError(f"Only {succeeded}/{len(QUERIES)} Europe PMC queries succeeded; weekly refresh is partial or failed.")
+    if not all_ok:
+        raise RuntimeError(f"Weekly discovery incomplete: Europe PMC {succeeded}/{len(QUERIES)}; Google News RSS {news_succeeded}/{len(NEWS_FEEDS)}.")
 
 if __name__ == "__main__":
     main()
