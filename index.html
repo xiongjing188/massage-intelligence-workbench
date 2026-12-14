@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>全球按摩仪行业技术与市场情报网｜V3.5</title>
+<title>全球按摩仪行业技术与市场情报网｜V3.6</title>
 <style>
 :root{--navy:#143766;--blue:#2374d8;--bg:#f3f6fb;--ink:#182536;--muted:#64748b;--line:#e2e8f0;--card:#fff;--green:#16835d;--amber:#b56a13}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"Microsoft YaHei",Arial,sans-serif;color:var(--ink);line-height:1.58}
@@ -22,7 +22,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 .product-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 22px}.product-card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 18px #17365b0d;transition:transform .18s,box-shadow .18s}.product-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #17365b18}.product-card .photo{height:205px;background:linear-gradient(135deg,#f7f9fc,#eaf0f7);display:flex;align-items:center;justify-content:center;overflow:hidden}.product-card img{width:100%;height:100%;object-fit:contain;padding:12px;display:block}.product-card .product-info{padding:13px 14px 15px}.product-card b{display:block;font-size:14px;color:var(--navy);margin-bottom:5px}.product-card p{font-size:12px;color:var(--muted);margin:0 0 9px}.product-card a{font-size:12px;font-weight:700}.product-kicker{font-size:11px;letter-spacing:.06em;color:var(--blue);font-weight:800;margin-bottom:5px}.product-card .photo img.cover{object-fit:cover;padding:0}@media(max-width:1100px){.product-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.product-gallery{grid-template-columns:1fr}.product-card .photo{height:220px}}</style></head>
 <body><div class="shell"><aside><div class="brand">🌐 全球按摩仪<br>行业情报网</div><nav class="nav">
 <button class="active" data-page="dashboard">⌂　首页</button><button data-page="intel">▤　情报资料</button><button data-page="cross-industry">⇄　跨行业技术成果</button></nav></aside>
-<main><header><div><h1>全球按摩仪行业技术与市场情报网</h1><p>全球市场、产品、科研、专利与跨行业技术成果</p></div><div class="header-meta">全球情报研究平台｜V3.5<br>数据基线：多语种原始来源审计版｜自动检索：每周一 09:00（新加坡时间）</div></header>
+<main><header><div><h1>全球按摩仪行业技术与市场情报网</h1><p>全球市场、产品、科研、专利与跨行业技术成果</p></div><div class="header-meta">全球情报研究平台｜V3.6<br>数据基线：多语种原始来源审计版｜自动检索：每周一 09:00（新加坡时间）</div></header>
 <div class="content">
 <section id="dashboard" class="page active">
 <h2>全球行业情报首页</h2>
@@ -322,7 +322,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <p><b>证据边界：</b>当前核验的是日本机器人学会目录和论文题录，目录本身不提供各篇完整实验结果；需逐篇打开PDF后再提取方法和数据。</p>
 <small><a href="https://www.jstage.jst.go.jp/browse/jrsj/42/9/_contents/-char/ja/" target="_blank" rel="noopener">J-STAGE日本机器人学会原始目录 ↗</a></small></div>
 </div>
-</section><footer id="refresh-status">自动检索计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.5。</footer>
+</section><footer id="refresh-status">自动检索计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.6。</footer>
 </div></main></div>
 <script>
 async function loadWeeklyIntelIntoDomains(){
@@ -406,8 +406,12 @@ loadWeeklyIntelIntoDomains();
     const stamp=st.last_run_at||'尚无成功运行记录';
     const result=st.status==='success'?'最近一次自动检索成功':(st.status==='partial'?'最近一次自动检索部分成功':'最近一次自动检索未成功/待检查');
     const count=Number(st.new_candidate_records||0);
-    el.textContent=result+'：'+stamp+'｜本周累计新增科研候选：'+count+'条｜自动采集源：Europe PMC（科研文献候选）｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.5';
-  }catch(e){el.textContent='自动检索计划：每周一 09:00（新加坡时间）；尚未读取到运行状态。｜全球按摩仪行业技术与市场情报网 V3.5';}
+    const src=st.sources||{};
+    const pmc=src.europe_pmc||{};
+    const news=src.google_news_rss||{};
+    const coverage='科研 '+Number(pmc.weekly_new_records||0)+'条｜竞品公开动态 '+Number(news.weekly_new_records||0)+'条';
+    el.textContent=result+'：'+stamp+'｜本周累计新增候选 '+count+'条（'+coverage+'）｜自动源：Europe PMC + 多语种Google News RSS｜专利与平台VOC尚未自动接入｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.6';
+  }catch(e){el.textContent='自动检索计划：每周一 09:00（新加坡时间）；尚未读取到运行状态。｜全球按摩仪行业技术与市场情报网 V3.6';}
 })();
 const buttons=[...document.querySelectorAll('.nav button')];
 buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===b.dataset.page));window.scrollTo({top:0,behavior:'smooth'});}));
