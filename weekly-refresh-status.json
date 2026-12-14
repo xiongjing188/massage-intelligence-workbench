@@ -1,6 +1,6 @@
 {
   "status": "partial",
-  "last_run_at": "2026-12-14T16:59:05+08:00",
+  "last_run_at": "2026-12-14T17:00:49+08:00",
   "last_success_at": "2026-12-14T15:31:17+08:00",
   "week_of": "2026-12-14",
   "sources": {
@@ -8,15 +8,15 @@
       "status": "partial",
       "queries_attempted": 6,
       "queries_succeeded": 5,
-      "last_run_new_records": 3,
+      "last_run_new_records": 0,
       "weekly_new_records": 14
     },
     "google_news_rss": {
-      "status": "success",
+      "status": "partial",
       "feeds_attempted": 12,
-      "feeds_succeeded": 12,
-      "last_run_new_records": 9,
-      "weekly_new_records": 9,
+      "feeds_succeeded": 7,
+      "last_run_new_records": 0,
+      "weekly_new_records": 0,
       "storage": "candidate-news-discovery.csv only",
       "coverage_note": "非官方聚合RSS，仅用于发现；不进入weekly-intel.json，不作为网站正式情报展示。每条必须回查企业/出版商官方原文。"
     },
@@ -41,7 +41,7 @@
     }
   },
   "paper_new_candidate_records": 14,
-  "news_new_candidate_records": 9,
+  "news_new_candidate_records": 0,
   "patent_new_candidate_records": 0,
   "voc_new_candidate_records": 0,
   "patent_status": {
@@ -59,11 +59,17 @@
     },
     "errors": []
   },
-  "new_candidate_records": 23,
-  "last_run_new_candidate_records": 12,
+  "new_candidate_records": 14,
+  "last_run_new_candidate_records": 0,
   "total_records": 69,
   "errors": [
-    "TITLE_ABS:(\"wearable robotics\" OR \"smart textile\"): TimeoutError: The read operation timed out"
+    "TITLE_ABS:(\"soft robotics\" OR \"soft actuator\" OR \"pneumatic actuator\"): TimeoutError: The read operation timed out",
+    "zh-CN: HTTPError: HTTP Error 429: Too Many Requests",
+    "ko-KR: HTTPError: HTTP Error 429: Too Many Requests",
+    "company-watch-4: HTTPError: HTTP Error 429: Too Many Requests",
+    "company-watch-6: HTTPError: HTTP Error 429: Too Many Requests",
+    "company-watch-9: HTTPError: HTTP Error 429: Too Many Requests"
   ],
-  "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。"
+  "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
+  "canonical_source_records": 69
 }
