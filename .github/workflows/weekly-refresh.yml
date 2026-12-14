@@ -32,10 +32,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate discovery script syntax
-        run: python -m py_compile scripts/weekly_discovery.py
+        run: python -m py_compile scripts/weekly_discovery.py scripts/patent_discovery.py
       - name: Discover literature and multilingual competitor news
         id: discovery
         continue-on-error: true
+        env:
+          EPO_OPS_CONSUMER_KEY: ${{ secrets.EPO_OPS_CONSUMER_KEY }}
+          EPO_OPS_CONSUMER_SECRET: ${{ secrets.EPO_OPS_CONSUMER_SECRET }}
+          USPTO_ODP_API_KEY: ${{ secrets.USPTO_ODP_API_KEY }}
         run: python scripts/weekly_discovery.py
       - name: Validate accumulated intelligence JSON
         if: always()
