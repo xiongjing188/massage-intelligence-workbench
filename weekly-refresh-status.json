@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_run_at": "2026-12-14T11:40:50+08:00",
-  "last_success_at": "2026-12-14T11:40:50+08:00",
+  "last_run_at": "2026-12-14T11:41:50+08:00",
+  "last_success_at": "2026-12-14T11:41:50+08:00",
   "source": "Europe PMC public API",
   "queries_attempted": 6,
   "queries_succeeded": 6,
