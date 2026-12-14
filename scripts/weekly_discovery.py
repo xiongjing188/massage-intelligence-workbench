@@ -72,6 +72,24 @@ NEWS_FEEDS = [
     ("ko-KR", "마사지기 OR 안마의자 (신제품 OR 출시 OR 공개)", "KR", "ko"),
     ("brand-watch", "SKG OR Breo OR Therabody OR Hyperice OR OSIM massage (launch OR new OR product)", "US", "en"),
 ]
+def company_watch_feeds():
+    """Build bounded weekly news queries from company-watchlist.csv."""
+    path = ROOT / "company-watchlist.csv"
+    if not path.exists():
+        return []
+    names = []
+    with path.open("r", encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            name = clean(row.get("normalized_company_name") or row.get("company_name_as_shown"))
+            if name and name not in names and len(name) >= 4 and "及其相关生态链" not in name:
+                names.append(name)
+    feeds = []
+    for start in range(0, len(names), 6):
+        batch = names[start:start + 6]
+        terms = " OR ".join(chr(34) + name.replace(chr(34), "") + chr(34) for name in batch)
+        query = "(" + terms + ") (新品 OR 发布 OR 上市 OR 专利 OR 研发 OR 投资 OR 收购 OR 合作 OR 产品)"
+        feeds.append(("company-watch-" + str(start // 6 + 1), query, "CN", "zh-CN"))
+    return feeds
 
 def strip_markup(value):
     value = re.sub(r"<[^>]+>", " ", str(value or ""))
@@ -335,7 +353,8 @@ def main():
     news_candidates = {}
     news_succeeded = 0
     news_errors = []
-    for feed_name, query, country, language in NEWS_FEEDS:
+    all_news_feeds = NEWS_FEEDS + company_watch_feeds()
+    for feed_name, query, country, language in all_news_feeds:
         try:
             for record in google_news_items(query, country, language):
                 item = to_news_item(record, feed_name)
@@ -363,7 +382,7 @@ def main():
     weekly_patents = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith(("epo_", "uspto_")) and str(x.get("updated_at", "")) >= week_of)
     weekly_voc = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("voc_") and str(x.get("updated_at", "")) >= week_of)
     paper_ok = succeeded == len(QUERIES)
-    news_ok = news_succeeded == len(NEWS_FEEDS)
+    news_ok = news_succeeded == len(all_news_feeds)
     patent_ok = patent_status["status"] in ("success", "blocked_missing_credentials")
     all_ok = paper_ok and news_ok and patent_ok
     any_ok = succeeded > 0 or news_succeeded > 0 or patent_status.get("configured", False)
@@ -374,7 +393,7 @@ def main():
         "week_of": week_of,
         "sources": {
             "europe_pmc": {"status": "success" if paper_ok else ("partial" if succeeded else "failed"), "queries_attempted": len(QUERIES), "queries_succeeded": succeeded, "last_run_new_records": len(paper_items), "weekly_new_records": weekly_papers},
-            "google_news_rss": {"status": "success" if news_ok else ("partial" if news_succeeded else "failed"), "feeds_attempted": len(NEWS_FEEDS), "feeds_succeeded": news_succeeded, "last_run_new_records": len(news_items), "weekly_new_records": weekly_news, "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"},
+            "google_news_rss": {"status": "success" if news_ok else ("partial" if news_succeeded else "failed"), "feeds_attempted": len(all_news_feeds), "feeds_succeeded": news_succeeded, "last_run_new_records": len(news_items), "weekly_new_records": weekly_news, "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"},
             "patents": {"status": patent_status["status"], "weekly_new_records": weekly_patents, "sources": patent_status["sources"]},
             "voc_import": {"status": "success" if weekly_voc else "awaiting_authorized_export", "weekly_new_records": weekly_voc, "source": "voc-import.csv"},
         },
