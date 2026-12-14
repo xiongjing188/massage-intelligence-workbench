@@ -57,7 +57,7 @@ def usable_image(candidate, page_url):
     if p.scheme not in ("http", "https") or not p.netloc:
         return None
     text = (url + " " + candidate.get("alt", "")).lower()
-    if any(x in text for x in ("logo", "favicon", "avatar", "profile", "icon", "sprite", "tracking", "pixel")):
+    if any(x in text for x in ("logo", "favicon", "avatar", "profile", "icon", "sprite", "tracking", "pixel", "校徽", "journal_cover", "cover_issue")):
         return None
     if re.search(r"\.(?:svg|gif)(?:[?#]|$)", p.path, re.I):
         return None
@@ -69,6 +69,8 @@ def main():
     checked = 0
     skipped = 0
     for item in data.get("items", []):
+        if item.get("image_verification") == "rejected_non_core_or_brand_asset":
+            continue
         if item.get("image_url"):
             if isinstance(item["image_url"], list):
                 item["image_url"] = item["image_url"][0] if item["image_url"] else ""
@@ -76,6 +78,7 @@ def main():
             continue
         source = item.get("source_url", "")
         if not source.startswith("https://"):
+            item["image_check_status"] = "source_url_missing_or_not_https"
             skipped += 1
             continue
         checked += 1
@@ -85,6 +88,7 @@ def main():
                 page_url = response.geturl()
                 content_type = response.headers.get("Content-Type", "")
                 if "html" not in content_type.lower():
+                    item["image_check_status"] = "source_url_did_not_return_html"
                     skipped += 1
                     continue
                 raw = response.read(5_000_000).decode("utf-8", "replace")
