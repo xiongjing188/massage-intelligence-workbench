@@ -69,7 +69,7 @@ def deduplicate_records(items):
     key_to_identity = {}
 
     def normalized_title(item):
-        return re.sub(r"[^\\w\\u4e00-\\u9fff]+", "", str(item.get("title", "")).lower())
+        return re.sub(r"[^\w\u4e00-\u9fff]+", "", str(item.get("title", "")).lower())
 
     for item in items:
         identity = source_identity(item)
