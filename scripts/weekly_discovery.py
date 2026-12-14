@@ -33,7 +33,7 @@ def get_json(url):
         return json.loads(response.read().decode("utf-8"))
 
 def clean(value):
-    return re.sub(r"\\s+", " ", str(value or "")).strip()
+    return re.sub(r"\s+", " ", str(value or "")).strip()
 
 def europe_pmc(query):
     params = {
