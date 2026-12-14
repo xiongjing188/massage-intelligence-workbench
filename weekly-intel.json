@@ -957,6 +957,44 @@
       "dedupe_key": "fbi_massage_equipment_market_2026_2034",
       "updated_at": "2026-12-14",
       "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+    },
+    {
+      "category": "全球技术研究｜软体气动穿戴按摩",
+      "title": "A Soft Robotic Device for Targeted Massage Therapy of Residual Limbs",
+      "summary": "Sant’Anna高等研究学院团队开发用于截肢残肢术后水肿管理的可穿戴软体按摩/压迫装置：将螺旋缠绕的McKibben气动肌肉嵌入纺织基底，按远端至近端顺序充放气以模拟手法淋巴引流。5/8mm直径、50/100cm长度执行器在1.5bar下应变26%–28%，最大输出力33–60N；残肢仿体验证界面压力上肢5–11kPa、下肢6–13kPa。该系统用于术后水肿治疗，不是普通消费按摩器。",
+      "source": "Advanced Robotics Research / Wiley；Sant’Anna School of Advanced Studies、INAIL Centro Protesi",
+      "published_at": "2026-03-11",
+      "evidence_grade": "A",
+      "verification_status": "已核验Wiley出版方全文、结构、执行器参数、控制序列、台架及残肢仿体验证；不是普通消费按摩产品，压力数据仅适用于该研究场景。",
+      "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adrr.202500161",
+      "evidence_type": "peer_reviewed_research",
+      "key_data": "1.5bar下应变26%–28%；最大输出力33–60N；残肢仿体界面压力上肢5–11kPa、下肢6–13kPa；单执行器配置整机约480g。",
+      "rd_relevance": "与穿戴式气动按摩结构直接相关，可重点研究McKibben执行器嵌入织物、螺旋分布、分区顺序控制、贴合固定和动态压力波传播。",
+      "limitations": "研究对象为截肢残肢术后水肿，界面压力不能直接作为颈肩/腰背按摩阈值；需要重新验证反力路径、衣物影响、不同曲率、长期佩戴和人体安全。",
+      "dedupe_key": "doi_10_1002_adrr_202500161",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "全球技术研究｜按摩手法力传感与学习",
+      "title": "Proposal of a Flexible Sensor with an Inflatable Structure in Learning Pressure Massage Techniques",
+      "summary": "滋贺县立大学与京都科学株式会社团队提出用于按压按摩手法学习的柔性三轴力传感器。传感器采用气动充气结构和非弹性材料，通过内部体积变化测量较大作用力，解决传统刚性传感器或大位移适应性不足的测力问题；系统用于量化按压力与施力角度。该研究直接关联按摩手法采集、力/角度数据化和气动柔性传感。",
+      "source": "Journal of Robotics and Mechatronics / Fuji Technology Press、J-STAGE；University of Shiga Prefecture、Kyoto Kagaku Corporation",
+      "published_at": "2026-08-20",
+      "evidence_grade": "A",
+      "verification_status": "已核验J-STAGE出版方原文、作者机构、摘要、开放获取状态和原文Figure 1；摘要确认三轴柔性传感器结构及测量原理，全文量化精度/量程需继续提取。",
+      "source_url": "https://www.jstage.jst.go.jp/article/jrobomech/38/4/38_1100/_article/-char/en",
+      "evidence_type": "peer_reviewed_research",
+      "key_data": "2026年第38卷第4期，1100–1108页；DOI 10.20965/jrm.2026.p1100；三轴柔性力传感器，气动充气结构，基于体积变化测力。",
+      "rd_relevance": "可直接参考按摩师手法的法向力、切向力与施力角度采集；对按摩动作库、训练数据标注及柔性力传感器设计有直接价值。",
+      "limitations": "该装置用于手法学习支持，不等于可直接安装在消费按摩头内；需进一步核验量程、精度、动态响应、重复性、迟滞、气密性和长期漂移。",
+      "dedupe_key": "doi_10_20965_jrm_2026_p1100",
+      "image_url": "https://www.jstage.jst.go.jp/pub/jrobomech/38/4/38_1100/figure/38_1100.jpg",
+      "image_alt": "J-STAGE原文Figure 1：气动三轴柔性力传感器及按压按摩手法学习系统示意",
+      "image_credit": "图片来源：Journal of Robotics and Mechatronics / J-STAGE原文Figure 1",
+      "image_source_url": "https://www.jstage.jst.go.jp/article/jrobomech/38/4/38_1100/_article/-char/en",
+      "image_verification": "manually_verified_original_publisher_figure",
+      "image_check_status": "已核验：图片链接来自J-STAGE该论文原始页面的Figure 1，展示传感器及手法学习系统；非搜索图库图片。",
+      "updated_at": "2026-12-14"
     }
   ]
 }
