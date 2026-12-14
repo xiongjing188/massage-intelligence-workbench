@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_run_at": "2026-12-14T12:13:40+08:00",
-  "last_success_at": "2026-12-14T12:13:40+08:00",
+  "last_run_at": "2026-12-14T12:16:12+08:00",
+  "last_success_at": "2026-12-14T12:16:12+08:00",
   "week_of": "2026-12-14",
   "sources": {
     "europe_pmc": {
@@ -18,13 +18,43 @@
       "last_run_new_records": 0,
       "weekly_new_records": 11,
       "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"
+    },
+    "patents": {
+      "status": "blocked_missing_credentials",
+      "weekly_new_records": 0,
+      "sources": {
+        "epo_ops": {
+          "status": "blocked_missing_credentials",
+          "records": 0
+        },
+        "uspto_odp": {
+          "status": "blocked_missing_credentials",
+          "records": 0
+        }
+      }
     }
   },
   "paper_new_candidate_records": 13,
   "news_new_candidate_records": 11,
+  "patent_new_candidate_records": 0,
+  "patent_status": {
+    "status": "blocked_missing_credentials",
+    "configured": false,
+    "sources": {
+      "epo_ops": {
+        "status": "blocked_missing_credentials",
+        "records": 0
+      },
+      "uspto_odp": {
+        "status": "blocked_missing_credentials",
+        "records": 0
+      }
+    },
+    "errors": []
+  },
   "new_candidate_records": 24,
   "last_run_new_candidate_records": 0,
   "total_records": 46,
   "errors": [],
-  "note": "专利：尚未接入需授权/密钥的官方检索API；VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。科研与新闻候选均需人工核验原始来源。"
+  "note": "专利：EPO OPS/USPTO ODP适配器已配置，缺少凭证时显示待接入；WIPO PATENTSCOPE不使用服务器机器人采集。VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。所有候选均需人工核验原始来源。"
 }
