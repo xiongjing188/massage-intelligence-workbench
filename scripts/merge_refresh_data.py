@@ -97,6 +97,13 @@ def merge_intelligence(base):
     result.update({k: v for k, v in local.items() if k != "items"})
     result["items"] = combined
     local_path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Keep public refresh totals aligned with the canonical merged data count.
+    status_path = ROOT / "weekly-refresh-status.json"
+    if status_path.exists():
+        status = json.loads(status_path.read_text(encoding="utf-8"))
+        status["total_records"] = len(combined)
+        status["canonical_source_records"] = len(combined)
+        status_path.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Merged {len(local.get('items', []))} run records with {len(remote.get('items', []))} latest-main records; canonical final={len(result['items'])}.")
 
 
