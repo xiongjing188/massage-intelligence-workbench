@@ -56,18 +56,30 @@ def europe_pmc(query):
     payload = get_json(url)
     return payload.get("resultList", {}).get("result", [])
 
-def to_item(record):
-    title = clean(record.get("title"))
-    if not title:
-        return None
-    relevance_terms = (
+def is_relevant_title(title):
+    value = clean(title).lower()
+    excluded_terms = (
+        "economic positioning", "program evaluation", "professional practice",
+        "patient-centered medical home", "therapist-observed outcomes",
+        "vitrectomy", "corneal", "haptic fixation", "arterial wall",
+        "smooth muscle cells", "mandibular", "construction site", "moss ",
+        "sickle cell", "intraocular", "dental", "operating room",
+    )
+    if any(term in value for term in excluded_terms):
+        return False
+    relevant_terms = (
         "massage", "soft robot", "soft actuator", "pneumatic actuator",
         "tactile sensor", "tactile interface", "haptic", "skin stretch",
-        "wearable robot", "exoskeleton", "smart textile", "biomechan",
-        "ergonomic", "pressure mapping", "force control", "muscle",
-        "rehabilitation robot", "robotic massage", "soft robotics",
+        "wearable robot", "exoskeleton", "smart textile", "pressure mapping",
+        "force control", "rehabilitation robot", "rehabilitation glove",
+        "robotic massage", "massage device", "massage gun", "percussive massage",
+        "wearable triboelectric", "directional shear", "soft robotics",
     )
-    if not any(term in title.lower() for term in relevance_terms):
+    return any(term in value for term in relevant_terms)
+
+def to_item(record):
+    title = clean(record.get("title"))
+    if not title or not is_relevant_title(title):
         return None
     doi = clean(record.get("doi")).lower()
     pmid = clean(record.get("pmid"))
@@ -122,6 +134,12 @@ def main():
             old_status = json.loads(STATUS_PATH.read_text(encoding="utf-8"))
         except Exception:
             old_status = {}
+    # Purge only auto-discovered records that fail the tightened title relevance gate.
+    data["items"] = [
+        x for x in data["items"]
+        if not str(x.get("dedupe_key", "")).startswith("epmc_")
+        or is_relevant_title(x.get("title", ""))
+    ]
     seen = {x.get("dedupe_key") for x in data["items"]}
     candidates = {}
     succeeded = 0
