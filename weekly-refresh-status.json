@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_run_at": "2026-12-14T12:01:01+08:00",
-  "last_success_at": "2026-12-14T12:01:01+08:00",
+  "last_run_at": "2026-12-14T12:03:00+08:00",
+  "last_success_at": "2026-12-14T12:03:00+08:00",
   "week_of": "2026-12-14",
   "sources": {
     "europe_pmc": {
@@ -16,13 +16,13 @@
       "feeds_attempted": 6,
       "feeds_succeeded": 6,
       "last_run_new_records": 2,
-      "weekly_new_records": 37,
+      "weekly_new_records": 39,
       "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"
     }
   },
   "paper_new_candidate_records": 13,
-  "news_new_candidate_records": 37,
-  "new_candidate_records": 50,
+  "news_new_candidate_records": 39,
+  "new_candidate_records": 52,
   "last_run_new_candidate_records": 2,
   "total_records": 40,
   "errors": [],
