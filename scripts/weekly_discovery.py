@@ -310,7 +310,7 @@ def main():
     data["updated_at"] = TODAY.isoformat()
     week_of = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
     data["week_of"] = week_of
-    data["note"] = "每周自动发现：Europe PMC科研文献候选 + Google News RSS公开新品/行业动态线索。所有自动新增条目均保留来源链接并标记待人工核验；不等于完整行业覆盖。"
+    data["note"] = "每周自动发现：Europe PMC科研文献候选 + Google News RSS公开新品/行业动态线索 + 已配置凭证时的EPO OPS/USPTO ODP专利题录。所有自动新增条目均保留来源链接并标记待人工核验；不等于完整行业覆盖。"
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     weekly_papers = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("epmc_") and str(x.get("updated_at", "")) >= week_of)
     weekly_news = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("gnews_") and str(x.get("updated_at", "")) >= week_of)
@@ -337,7 +337,7 @@ def main():
         "new_candidate_records": weekly_papers + weekly_news + weekly_patents,
         "last_run_new_candidate_records": len(paper_items) + len(news_items) + len(patent_items),
         "total_records": len(data["items"]),
-        "errors": errors + news_errors,
+        "errors": errors + news_errors + patent_status.get("errors", []),
         "note": "专利：EPO OPS/USPTO ODP适配器已配置，缺少凭证时显示待接入；WIPO PATENTSCOPE不使用服务器机器人采集。VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。所有候选均需人工核验原始来源。",
     }
     STATUS_PATH.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
