@@ -7,6 +7,7 @@ on:
       - ".github/workflows/weekly-refresh.yml"
       - "scripts/weekly_discovery.py"
       - "scripts/enrich_source_images.py"
+      - "scripts/merge_refresh_data.py"
       - "scripts/patent_discovery.py"
       - "voc-import.csv"
       - "company-watchlist.csv"
@@ -37,7 +38,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate discovery script syntax
-        run: python -m py_compile scripts/weekly_discovery.py scripts/patent_discovery.py scripts/enrich_source_images.py
+        run: python -m py_compile scripts/weekly_discovery.py scripts/patent_discovery.py scripts/enrich_source_images.py scripts/merge_refresh_data.py
       - name: Discover official literature and patent records; quarantine RSS leads
         id: discovery
         continue-on-error: true
@@ -75,11 +76,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Merge generated data with the latest main before committing.
+          git fetch origin main
+          python scripts/merge_refresh_data.py origin/main
+          git reset --mixed origin/main
           git add weekly-intel.json weekly-refresh-status.json candidate-news-discovery.csv
           if ! git diff --cached --quiet; then
             git commit -m "Weekly intelligence discovery and refresh status"
-            git pull --rebase origin main
-            git push
+            git push origin HEAD:main
           else
             echo "No data/status changes to commit."
           fi
