@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全球用户VOC｜按摩仪行业情报工作台</title>
+<style>
+:root{--ink:#182536;--muted:#64748b;--line:#e2e8f0;--bg:#f3f6fb;--card:#fff;--blue:#2374d8;--amber:#a85b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 Inter,"Microsoft YaHei",Arial,sans-serif}.wrap{max-width:1100px;margin:0 auto;padding:28px 20px 60px}a{color:var(--blue)}h1{font-size:26px;margin:0 0 8px}.muted{color:var(--muted)}.intro,.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}.meta{font-size:13px;color:var(--muted)}.tag{display:inline-block;font-size:12px;padding:3px 8px;border-radius:20px;background:#fff2df;color:var(--amber)}.item h3{font-size:17px;margin:8px 0}.item p{white-space:pre-wrap}.back{display:inline-block;margin-bottom:18px;text-decoration:none}
+</style></head><body><main class="wrap">
+<a class="back" href="./">← 返回情报工作台</a>
+<h1>全球用户VOC</h1>
+<p class="muted">只展示来自合法平台导出或用户提供的真实评价记录。媒体报道、品牌宣传和未经核验的社交转述不会冒充买家VOC。</p>
+<div class="intro"><b>数据接入方式</b><p>京东、天猫/淘宝、Amazon等平台评价须通过平台允许的导出方式或授权接口取得。将记录按模板列整理后放入仓库根目录 <code>voc-import.csv</code>，每周任务会去重并导入。</p><p><a href="./voc-import.csv">查看CSV导入模板</a> · <a href="./source-register.html">查看平台数据来源与边界</a></p><div id="count" class="meta">正在读取VOC记录…</div></div>
+<div id="records"></div>
+</main><script>
+(async()=>{
+ const count=document.getElementById('count'),root=document.getElementById('records');
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ try{
+  const res=await fetch('./weekly-intel.json?ts='+Date.now(),{cache:'no-store'});
+  if(!res.ok)throw new Error('HTTP '+res.status);
+  const data=await res.json();
+  const items=(Array.isArray(data.items)?data.items:[]).filter(x=>String(x.category||'').startsWith('全球用户VOC')).sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
+  count.textContent='当前累计 '+items.length+' 条VOC导入记录。'+(items.length?'':'尚未导入真实平台评价；当前没有虚构或占位VOC。');
+  root.innerHTML=items.map(x=>'<article class="item"><div class="meta">'+esc(x.source)+'｜'+esc(x.published_at)+'｜'+esc(x.key_data)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.summary)+'</p><div class="meta"><span class="tag">待核验</span> '+esc(x.verification_status)+'</div><p class="meta">'+esc(x.rd_relevance)+'</p><a href="'+esc(x.source_url)+'" target="_blank" rel="noopener">打开原始评价/商品来源 ↗</a></article>').join('');
+ }catch(e){count.textContent='暂时无法读取VOC数据：'+e.message;}
+})();
+</script></body></html>
