@@ -108,7 +108,7 @@ def merge_candidates(base):
     if not remote_text:
         return
     # Strip all accumulated UTF-8 BOMs before parsing; normalize duplicate headers.
-    local_text = path.read_text(encoding="utf-8-sig").lstrip("\\ufeff")
+    local_text = path.read_text(encoding="utf-8-sig").lstrip("\ufeff")
     remote_text = remote_text.lstrip("\\ufeff")
     local_reader = csv.DictReader(io.StringIO(local_text))
     remote_reader = csv.DictReader(io.StringIO(remote_text))
