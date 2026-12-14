@@ -1,9 +1,11 @@
-"""Merge workflow-generated refresh data with the latest main branch without losing manual edits."""
+"""Merge workflow-generated refresh data with latest main, deduplicating by canonical source identity."""
 import csv
 import io
 import json
+import re
 import subprocess
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -15,6 +17,72 @@ def git_show(base, path):
         return None
 
 
+def source_identity(item):
+    """Prefer DOI/PMID/PMCID identity over differing database and publisher URLs."""
+    url = str(item.get("source_url", "") or "").strip()
+    doi = str(item.get("doi", "") or "").strip()
+    if not doi:
+        match = re.search(r"(10\.\d{4,9}/[^?#\s]+)", url, re.I)
+        if match:
+            doi = unquote(match.group(1)).lower().rstrip(".,;)")
+    if doi:
+        return "doi:" + doi.lower().rstrip(".,;)")
+    match = re.search(r"(?:pubmed\.ncbi\.nlm\.nih\.gov/|europepmc\.org/article/MED/)(\d+)", url, re.I)
+    if match:
+        return "pmid:" + match.group(1)
+    match = re.search(r"(?:PMC|pmc)(\d+)", url)
+    if match:
+        return "pmc:PMC" + match.group(1)
+    if url:
+        parsed = urlparse(url)
+        return "url:" + (parsed.netloc.lower() + parsed.path.rstrip("/").lower())
+    key = str(item.get("dedupe_key", "") or "").strip()
+    return "key:" + key if key else ""
+
+
+def record_score(item):
+    grade = {"A": 3, "B": 2, "C": 1}.get(str(item.get("evidence_grade", "")).upper(), 0)
+    url = str(item.get("source_url", "") or "").lower()
+    source_bonus = 2 if any(host in url for host in (
+        "pubs.acs.org", "science.org", "nature.com", "onlinelibrary.wiley.com",
+        "advanced.onlinelibrary.wiley.com", "sciencedirect.com", "iopscience.iop.org",
+        "jstage.jst.go.jp", "ijtmb.org", "pubmed.ncbi.nlm.nih.gov",
+    )) else (0 if "doi.org/" in url else -1 if "europepmc.org/" in url else 0)
+    verification = str(item.get("verification_status", "")).lower()
+    verified_bonus = 1 if "已核验" in verification and "待人工核验" not in verification else 0
+    return grade * 10 + source_bonus + verified_bonus
+
+
+def merge_image_metadata(preferred, other):
+    if preferred.get("image_verification") == "rejected_non_core_or_brand_asset":
+        return preferred
+    for field in ("image_url", "image_alt", "image_credit", "image_source_url", "image_verification", "image_check_status"):
+        if not preferred.get(field) and other.get(field):
+            preferred[field] = other[field]
+    return preferred
+
+
+def deduplicate_records(items):
+    merged = {}
+    order = []
+    for item in items:
+        identity = source_identity(item)
+        if not identity:
+            identity = "key:" + str(item.get("dedupe_key", ""))
+        if identity not in merged:
+            merged[identity] = item
+            order.append(identity)
+            continue
+        current = merged[identity]
+        if record_score(item) > record_score(current):
+            preferred = dict(item)
+            preferred = merge_image_metadata(preferred, current)
+            merged[identity] = preferred
+        else:
+            merged[identity] = merge_image_metadata(current, item)
+    return [merged[key] for key in order]
+
+
 def merge_intelligence(base):
     local_path = ROOT / "weekly-intel.json"
     local = json.loads(local_path.read_text(encoding="utf-8"))
@@ -22,34 +90,14 @@ def merge_intelligence(base):
     if not remote_text:
         return
     remote = json.loads(remote_text)
-    merged = {}
-    order = []
-    for item in remote.get("items", []):
-        key = str(item.get("dedupe_key", ""))
-        if key and key not in merged:
-            merged[key] = item
-            order.append(key)
-    for item in local.get("items", []):
-        key = str(item.get("dedupe_key", ""))
-        if not key:
-            continue
-        if key not in merged:
-            merged[key] = item
-            order.append(key)
-            continue
-        current = merged[key]
-        # Keep the latest main-branch/manual record as canonical. Add only missing
-        # image metadata from this run, unless the record was explicitly rejected.
-        if current.get("image_verification") != "rejected_non_core_or_brand_asset":
-            for field in ("image_url", "image_alt", "image_credit", "image_source_url", "image_verification", "image_check_status"):
-                if not current.get(field) and item.get(field):
-                    current[field] = item[field]
-        merged[key] = current
+    # Main-branch records are first; canonical identity collapses alternate
+    # Europe PMC / DOI resolver / publisher URLs for the same research article.
+    combined = deduplicate_records(remote.get("items", []) + local.get("items", []))
     result = dict(remote)
     result.update({k: v for k, v in local.items() if k != "items"})
-    result["items"] = [merged[k] for k in order]
+    result["items"] = combined
     local_path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Merged {len(local.get('items', []))} run records with {len(remote.get('items', []))} latest-main records; final={len(result['items'])}.")
+    print(f"Merged {len(local.get('items', []))} run records with {len(remote.get('items', []))} latest-main records; canonical final={len(result['items'])}.")
 
 
 def merge_candidates(base):
