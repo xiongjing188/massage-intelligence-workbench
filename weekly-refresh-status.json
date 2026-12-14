@@ -1,0 +1,12 @@
+{
+  "status": "not_run",
+  "last_run_at": null,
+  "last_success_at": null,
+  "source": "Europe PMC public API",
+  "queries_attempted": 0,
+  "queries_succeeded": 0,
+  "new_candidate_records": 0,
+  "total_records": 22,
+  "errors": [],
+  "note": "自动检索尚未首次运行；运行成功后将写入时间与结果。"
+}
