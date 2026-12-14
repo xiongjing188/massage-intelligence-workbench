@@ -252,7 +252,7 @@ def main():
     data["week_of"] = week_of
     data["note"] = "每周自动发现：Europe PMC科研文献候选 + Google News RSS公开新品/行业动态线索。所有自动新增条目均保留来源链接并标记待人工核验；不等于完整行业覆盖。"
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    prior_papers = old_status.get("paper_new_candidate_records", 0) if old_status.get("week_of") == week_of else 0
+    prior_papers = old_status.get("paper_new_candidate_records", old_status.get("new_candidate_records", 0)) if old_status.get("week_of") == week_of else 0
     prior_news = old_status.get("news_new_candidate_records", 0) if old_status.get("week_of") == week_of else 0
     paper_ok = succeeded == len(QUERIES)
     news_ok = news_succeeded == len(NEWS_FEEDS)
