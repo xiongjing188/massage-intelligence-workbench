@@ -100,9 +100,17 @@ def google_news_items(query, country, language):
 
 def canonical_news_title(title, publisher=""):
     value = clean(title)
-    if publisher:
-        value = re.sub(r"\s*[-–—|｜]\s*" + re.escape(publisher) + r"$", "", value, flags=re.I)
+    # Google News appends the publisher after the final " - " in the title.
+    if " - " in value:
+        value = value.rsplit(" - ", 1)[0]
     return clean(value)
+
+def news_category(title):
+    value = clean(title).lower()
+    market_terms = ("market", "costco ceo", "消费盘点", "市场展望", "市场预测", "消费趋势", "销量")
+    if any(term in value for term in market_terms):
+        return "全球市场研究｜按摩仪市场与消费动态"
+    return "全球竞品研究｜公开新品与行业动态"
 
 def is_relevant_news_title(title):
     value = clean(title).lower()
@@ -111,7 +119,7 @@ def is_relevant_news_title(title):
         "gift guide", "gifts for", "walmart deals", "best massage", "best of",
         "massage therapist jobs", "spa hiring", "panic buying", "top-rated wellness gifts",
         "大促", "优惠", "折扣", "促销", "优惠券", "怎么选", "产品推荐",
-        "按摩椅消费盘点", "热门排行榜", "推荐热门", "特价", "优惠活动",
+        "按摩椅消费盘点", "热门排行榜", "推荐热门", "特价", "优惠活动", "抽奖", "giveaway", "raffle", "콧볼", "복코", "鼻翼缩小",
         "특가", "할인", "추천", "퀴즈", "수상", "우수브랜드", "사은품",
         "ランキング", "おすすめ", "セール", "割引", "クーポン",
     )
@@ -145,7 +153,7 @@ def to_news_item(record, feed_name):
         description = description[:697] + "..."
     publisher = publisher or "Google News RSS聚合索引"
     return {
-        "category": "全球竞品研究｜公开新品与行业动态",
+        "category": news_category(title),
         "title": title,
         "source": f"Google News RSS索引｜{publisher}｜检索组：{feed_name}",
         "published_at": clean(record.get("published")) or "未注明",
@@ -260,6 +268,8 @@ def main():
             if title_key in seen_news_titles:
                 continue
             seen_news_titles.add(title_key)
+            existing["dedupe_key"] = "gnews_" + title_key[-100:]
+            existing["category"] = news_category(existing.get("title", ""))
         cleaned_items.append(existing)
     data["items"] = cleaned_items
     seen = {x.get("dedupe_key") for x in data["items"]}
