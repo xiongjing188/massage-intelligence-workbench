@@ -109,11 +109,11 @@ def is_relevant_news_title(title):
     excluded_terms = (
         "promo code", "promo codes", "coupon", "discount", "sale", "deals",
         "gift guide", "gifts for", "walmart deals", "best massage", "best of",
-        "massage therapist jobs", "spa hiring", "panic buying",
+        "massage therapist jobs", "spa hiring", "panic buying", "top-rated wellness gifts",
         "大促", "优惠", "折扣", "促销", "优惠券", "怎么选", "产品推荐",
-        "按摩椅消费盘点", "热门排行榜", "推荐热门", "특가", "할인", "추천",
-        "퀴즈", "수상", "우수브랜드", "사은품", "ランキング", "おすすめ",
-        "セール", "割引", "クーポン",
+        "按摩椅消费盘点", "热门排行榜", "推荐热门", "特价", "优惠活动",
+        "특가", "할인", "추천", "퀴즈", "수상", "우수브랜드", "사은품",
+        "ランキング", "おすすめ", "セール", "割引", "クーポン",
     )
     if any(term in value for term in excluded_terms):
         return False
@@ -245,7 +245,7 @@ def main():
         if not str(x.get("dedupe_key", "")).startswith("epmc_")
         or is_relevant_title(x.get("title", ""))
     ]
-    # Remove out-of-scope news and collapse identical headlines syndicated by multiple publishers.
+    # Remove out-of-scope news and collapse syndicated copies of the same headline.
     cleaned_items = []
     seen_news_titles = set()
     for existing in data["items"]:
