@@ -9,6 +9,7 @@ on:
       - "scripts/patent_discovery.py"
       - "voc-import.csv"
       - "company-watchlist.csv"
+      - "official-source-policy.md"
   schedule:
     # 09:00 every Monday in Singapore (UTC+8) = 01:00 UTC Monday.
     - cron: "0 1 * * 1"
@@ -36,7 +37,7 @@ jobs:
           python-version: "3.12"
       - name: Validate discovery script syntax
         run: python -m py_compile scripts/weekly_discovery.py scripts/patent_discovery.py
-      - name: Discover literature and multilingual competitor news
+      - name: Discover official literature and patent records; quarantine RSS leads
         id: discovery
         continue-on-error: true
         env:
@@ -59,6 +60,8 @@ jobs:
               assert fields.issubset(x), f"item {i} missing {fields-set(x)}"
               assert x["evidence_grade"] in {"A","B","C","D"}
               assert x["source_url"].startswith(("https://","http://"))
+              assert "news.google.com/" not in x["source_url"], "aggregator URL cannot enter public intelligence"
+              assert "patents.google.com/" not in x["source_url"], "third-party patent index cannot enter public intelligence"
               assert x["dedupe_key"] and x["dedupe_key"] not in seen
               seen.add(x["dedupe_key"])
           print(f"Validated {len(d['items'])} cumulative records.")
@@ -68,7 +71,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add weekly-intel.json weekly-refresh-status.json
+          git add weekly-intel.json weekly-refresh-status.json candidate-news-discovery.csv
           if ! git diff --cached --quiet; then
             git commit -m "Weekly intelligence discovery and refresh status"
             git pull --rebase origin main
