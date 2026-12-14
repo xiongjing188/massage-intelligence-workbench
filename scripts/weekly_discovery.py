@@ -86,8 +86,8 @@ def company_watch_feeds():
             if name and name not in names and len(name) >= 4 and "及其相关生态链" not in name:
                 names.append(name)
     feeds = []
-    for start in range(0, len(names), 6):
-        batch = names[start:start + 6]
+    for start in range(0, len(names), 10):
+        batch = names[start:start + 10]
         terms = " OR ".join(chr(34) + name.replace(chr(34), "") + chr(34) for name in batch)
         query = "(" + terms + ") (新品 OR 发布 OR 上市 OR 专利 OR 研发 OR 投资 OR 收购 OR 合作 OR 产品)"
         feeds.append(("company-watch-" + str(start // 6 + 1), query, "CN", "zh-CN"))
