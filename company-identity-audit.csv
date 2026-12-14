@@ -12,3 +12,11 @@ image_item,verified_legal_entity,brand_or_relationship,official_website,authorit
 49,华为终端有限公司,HUAWEI,https://consumer.huawei.com/cn/,https://consumer.huawei.com/cn/about-us/,华为终端有限公司;华为技术有限公司;华为终端（东莞）有限公司,brand_and_business_verified,官网确认终端业务及产品范围；专利申请人应按每条专利公开文本核实
 50,荣耀终端股份有限公司,HONOR,https://www.honor.com/cn/,https://www.honor.com/cn/news/honor-name-change/,荣耀终端有限公司;荣耀终端股份有限公司;北京荣耀终端有限公司,official_name_change_verified,官方公告确认2024-12-28由有限公司整体变更为股份有限公司；历史专利需同时检索变更前后名称
 51,欧姆龙健康医疗（中国）有限公司,OMRON Healthcare,https://www.omronhealthcare.com.cn/,https://www.omronhealthcare.com.cn/,欧姆龙健康医疗（中国）有限公司;オムロンヘルスケア株式会社;OMRON HEALTHCARE CO., LTD.,brand_verified_legal_mapping_pending,中国销售主体与日本母公司应分别检索；本轮未取得足以确认所有专利申请人归属的公司登记证据
+4,佛山市凉介智能科技有限公司,凉介 USKI,待补充官方官网,https://m.zhipin.com/companys/64129fb4be2facd71HV42di-EFI~.html;https://tm.aliyun.com/detail/4199_74792569_18,佛山市凉介智能科技有限公司,secondary_source_verified,招聘页披露旗下品牌凉介及按摩个护业务；商标申请记录指向该主体；商标类别并非按摩器械，仍需以企业官方资料和国家知识产权局记录核验
+7,深圳市益美生物科技有限公司,益美；官网线索 miaojie888.com,https://www.miaojie888.com/,https://shuidi.cn/company-ac70a91ec481d6cc8b39c1208666a0d1.html,深圳市益美生物科技有限公司,secondary_business_scope_verified,第三方企业资料显示经营范围含保健按摩器材研发与销售；官网链接尚未完成访问核验，专利主体需回官方数据库确认
+16,深圳市大头人实业有限公司,PGG,https://pgg.cn/,https://pgg.cn/brand.html,深圳市大头人实业有限公司,official_brand_site_verified,PGG官网明确为该公司旗下专注按摩仪品牌；官网称有研发及制造基地，具体规模数据未独立审计
+43,深圳市大象机器人科技有限公司,Elephant Robotics,https://www.elephantrobotics.com/,https://www.elephantrobotics.com/,深圳市大象机器人科技有限公司;SHENZHEN ELEPHANT ROBOTICS TECHNOLOGY COMPANY LIMITED,official_site_verified,官网公司介绍确认完整主体；监测类别为机器人及智能制造技术，不应误归为按摩器具企业
+44,杭州简墨科技有限公司,Cupboo 咘咘智能宠物机器人,https://www.cupboo.com/index.jsp,https://www.cupboo.com/index.jsp,杭州简墨科技有限公司,official_site_verified,官网About页面直接列出公司名称；产品为智能宠物机器人/陪伴设备，属于跨行业技术观察对象
+46,杭州由莱科技有限公司,品牌/业务归属待确认,待补充官方官网,https://pdf.dfcfw.com/pdf/H3_AP202506111688946965_1.pdf?1749670456000.pdf,杭州由莱科技有限公司,secondary_identity_only,本轮仅找到第三方转载资料中的企业信息，尚无足够官方来源确认其与按摩产品的直接关系；保留观察，不作按摩竞品定性
+3,温州追觅科技有限责任公司,疑似名称误录；与苏州追觅科技有限公司分开核实,待核验,待核验,温州追觅科技有限责任公司;苏州追觅科技有限公司,name_conflict_unverified,未找到足够可靠证据确认图片名称对应的追觅主体；不得自动替换为苏州追觅科技有限公司，先保留原始名称并标记待核
+45,苏州追觅科技有限公司,DREAME 追觅,https://www.dreametech.com/,https://www.dreametech.com/,苏州追觅科技有限公司;追觅创新科技（苏州）有限公司,brand_entity_mapping_pending,作为独立企业监测；专利申请人及关联主体需根据专利原文逐件核对
