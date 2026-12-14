@@ -119,11 +119,8 @@
       "limitations": "康复手套场景；肌电不等于疼痛/疲劳识别或按摩需求；完整性能需全文核验",
       "updated_at": "2026-12-09",
       "dedupe_key": "hfut_2024_03_001",
-      "image_url": "https://xbzzs.hfut.edu.cn/images/校徽.png",
-      "image_alt": "合肥工业大学校徽",
-      "image_credit": "图片取自该条资料原始发布页面：https://xbzzs.hfut.edu.cn/xbzk/default/manuscript.html?id=482",
-      "image_source_url": "https://xbzzs.hfut.edu.cn/xbzk/default/manuscript.html?id=482",
-      "image_verification": "source_page_html_extracted"
+      "image_verification": "rejected_non_core_or_brand_asset",
+      "image_check_status": "已核验自动提取图为校徽/期刊封面等非资料核心图片，不展示"
     },
     {
       "category": "前沿科研与论文｜中国多模态触觉",
@@ -140,11 +137,8 @@
       "limitations": "指尖康复装置而非按摩器；电刺激人体安全及适用部位不能直接外推",
       "updated_at": "2026-12-09",
       "dedupe_key": "xjtuxb_2024_01017",
-      "image_url": "https://founder-rc-product.oss-cn-zhangjiakou.aliyuncs.com/upload/2026-08-13/502DJC1PIPQWO0914213.png?response-content-type=image%2Fjpeg",
-      "image_alt": "原始资料配图：压觉-滑觉-粗糙度多模态指尖触觉刺激装置研究",
-      "image_credit": "图片取自该条资料原始发布页面：https://zkxb.xjtu.edu.cn/zh/article/doi/10.7652/xjtuxb202401017/",
-      "image_source_url": "https://zkxb.xjtu.edu.cn/zh/article/doi/10.7652/xjtuxb202401017/",
-      "image_verification": "source_page_html_extracted"
+      "image_verification": "rejected_non_core_or_brand_asset",
+      "image_check_status": "已核验自动提取图为校徽/期刊封面等非资料核心图片，不展示"
     },
     {
       "category": "全球技术研究｜中国按摩执行器",
@@ -412,11 +406,8 @@
       "limitations": "大型协作机器人架构不能直接缩小为消费级产品；若按摩设备没有主动法向位移执行机构，仅修改固件无法实现完整导纳力闭环。",
       "updated_at": "2026-12-09",
       "dedupe_key": "doi_org_10_17979_ja_cea_2025_46_12150",
-      "image_url": "https://revistas.udc.es/public/journals/23/cover_issue_550_es_ES.jpg",
-      "image_alt": "Cartel Jornadas de Automática 2025",
-      "image_credit": "图片取自该条资料原始发布页面：https://revistas.udc.es/index.php/JA_CEA/article/view/12150",
-      "image_source_url": "https://revistas.udc.es/index.php/JA_CEA/article/view/12150",
-      "image_verification": "source_page_html_extracted"
+      "image_verification": "rejected_non_core_or_brand_asset",
+      "image_check_status": "已核验自动提取图为校徽/期刊封面等非资料核心图片，不展示"
     },
     {
       "category": "全球技术研究｜机器人视觉与触觉融合",
@@ -622,11 +613,8 @@
       "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "updated_at": "2026-12-14",
       "dedupe_key": "epmc_doi_10_1088_1741_2552_aecba9",
-      "image_url": "https://cms.iopscience.org/1a4440b3-ec1f-11e5-b0b6-759f86a2008e/journal_cover?guest=true",
-      "image_alt": "原始资料配图：Age-related EEG modulation by visual and haptic feedback during interactive hand rehabilitation: A comparison of younger and older adults.",
-      "image_credit": "图片取自该条资料原始发布页面：https://iopscience.iop.org/article/10.1088/1741-2552/aecba9",
-      "image_source_url": "https://iopscience.iop.org/article/10.1088/1741-2552/aecba9",
-      "image_verification": "source_page_html_extracted"
+      "image_verification": "rejected_non_core_or_brand_asset",
+      "image_check_status": "已核验自动提取图为校徽/期刊封面等非资料核心图片，不展示"
     },
     {
       "category": "前沿科研与论文｜软体机器人与可穿戴候选",
