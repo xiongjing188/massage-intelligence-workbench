@@ -713,7 +713,7 @@
       "image_check_status": "existing_image_preserved"
     },
     {
-      "category": "全球技术研究｜可穿戴气动按摩",
+      "category": "前沿科研与论文｜可穿戴气动按摩",
       "title": "Wearable Pneumatic Soft Physiotherapy Device for Shoulder and Neck Acupoint Massage",
       "summary": "中国科大与中科院力学所团队开发肩颈可穿戴软气动理疗装置，集成4个柔性按摩执行器、4个薄膜应力传感器和2个微型气源；采用前馈逆模型补偿与PID反馈控制。出版方报告人体肩颈穴位输出强度范围为0–3.45N。该研究直接涉及穿戴贴合、气动执行器与感知控制一体化；3.45N为该研究装置的实验结果，不是通用舒适或安全阈值。",
       "source": "Advanced Intelligent Systems / Wiley；中国科学技术大学、中国科学院力学研究所",
