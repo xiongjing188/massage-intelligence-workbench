@@ -38,15 +38,15 @@ QUERIES = [
 
 def get_json(url):
     last_error = None
-    for attempt in range(4):
+    for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=35) as response:
+            with urllib.request.urlopen(req, timeout=18) as response:
                 return json.loads(response.read().decode("utf-8"))
         except Exception as exc:
             last_error = exc
             if attempt < 3:
-                time.sleep((2, 5, 10)[attempt])
+                time.sleep(2)
     raise last_error
 
 def clean(value):
@@ -113,7 +113,7 @@ def google_news_items(query, country, language):
     ceid = country + ":" + language
     url = f"https://news.google.com/rss/search?q={q}&hl={language}&gl={country}&ceid={urllib.parse.quote(ceid, safe=':')}"
     req = urllib.request.Request(url, headers={**HEADERS, "Accept": "application/rss+xml, application/xml, text/xml"})
-    with urllib.request.urlopen(req, timeout=35) as response:
+    with urllib.request.urlopen(req, timeout=18) as response:
         root = ET.fromstring(response.read())
     results = []
     for node in root.findall("./channel/item"):
