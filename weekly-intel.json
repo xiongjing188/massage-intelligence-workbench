@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "week_of": "2026-12-14",
   "updated_at": "2026-12-14",
-  "note": "每周自动发现：Europe PMC科研文献候选 + Google News RSS公开新品/行业动态线索。所有自动新增条目均保留来源链接并标记待人工核验；不等于完整行业覆盖。",
+  "note": "每周自动发现：Europe PMC科研文献候选 + Google News RSS公开新品/行业动态线索 + 已配置凭证时的EPO OPS/USPTO ODP专利题录。所有自动新增条目均保留来源链接并标记待人工核验；不等于完整行业覆盖。",
   "items": [
     {
       "category": "前沿科研与论文｜日本触觉工程",

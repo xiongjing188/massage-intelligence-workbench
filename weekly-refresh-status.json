@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_run_at": "2026-12-14T12:16:12+08:00",
-  "last_success_at": "2026-12-14T12:16:12+08:00",
+  "last_run_at": "2026-12-14T12:17:47+08:00",
+  "last_success_at": "2026-12-14T12:17:47+08:00",
   "week_of": "2026-12-14",
   "sources": {
     "europe_pmc": {
@@ -32,11 +32,17 @@
           "records": 0
         }
       }
+    },
+    "voc_import": {
+      "status": "awaiting_authorized_export",
+      "weekly_new_records": 0,
+      "source": "voc-import.csv"
     }
   },
   "paper_new_candidate_records": 13,
   "news_new_candidate_records": 11,
   "patent_new_candidate_records": 0,
+  "voc_new_candidate_records": 0,
   "patent_status": {
     "status": "blocked_missing_credentials",
     "configured": false,
@@ -56,5 +62,5 @@
   "last_run_new_candidate_records": 0,
   "total_records": 46,
   "errors": [],
-  "note": "专利：EPO OPS/USPTO ODP适配器已配置，缺少凭证时显示待接入；WIPO PATENTSCOPE不使用服务器机器人采集。VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。所有候选均需人工核验原始来源。"
+  "note": "专利：EPO OPS/USPTO ODP适配器已配置，缺少凭证时显示待接入；WIPO PATENTSCOPE不使用服务器机器人采集。VOC：仅通过voc-import.csv接收授权导出/用户提供的真实评价，不自动抓取平台登录态数据。所有候选均需人工核验原始来源。"
 }
