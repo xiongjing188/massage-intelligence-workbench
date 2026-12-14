@@ -101,9 +101,14 @@ def epo_collect(since, today):
         pub_number = country + number + kind
         if not pub_number:
             pub_number = first_text(doc, "doc-number")
+        # Link to the official EPO Espacenet record, not a third-party patent aggregator.
+        url = ""
+        if country and number and kind:
+            url = "https://worldwide.espacenet.com/publicationDetails/biblio?" + urllib.parse.urlencode(
+                {"CC": country, "NR": number, "KC": kind}
+            )
         link_id = re.sub(r"[^A-Za-z0-9]", "", pub_number)
-        url = "https://patents.google.com/patent/" + link_id + "/en" if link_id else ""
-        item = make_item(title, applicant, pub_number, date, abstract, "European Patent Office｜Open Patent Services (OPS)", url, "epo_" + (link_id or "unknown"))
+        item = make_item(title, applicant, pub_number, date, abstract, "European Patent Office｜Open Patent Services (OPS)；官方记录链接：Espacenet", url, "epo_" + (link_id or "unknown"))
         if item:
             items.append(item)
     return items, {"status": "success", "records": len(items)}
@@ -142,11 +147,11 @@ def uspto_collect(since, today):
         pub_date = clean(meta.get("earliestPublicationDate") or meta.get("filingDate"))
         app_no = clean(record.get("applicationNumberText"))
         link_id = re.sub(r"[^A-Za-z0-9]", "", pub_number)
-        if link_id:
-            url = "https://patents.google.com/patent/" + link_id + "/en"
-        else:
-            url = "https://patents.google.com/?q=" + urllib.parse.quote(title)
-        item = make_item(title, applicant, pub_number, pub_date, "", "United States Patent and Trademark Office｜Open Data Portal (ODP)", url, "uspto_" + (app_no or link_id or "unknown"))
+        # Patent Center is the USPTO's official application record. If no application
+        # number is returned, do not publish a generic or third-party fallback link.
+        app_digits = re.sub(r"[^0-9]", "", app_no)
+        url = "https://patentcenter.uspto.gov/applications/" + app_digits if app_digits else ""
+        item = make_item(title, applicant, pub_number, pub_date, "", "United States Patent and Trademark Office｜Open Data Portal (ODP)；官方记录链接：Patent Center", url, "uspto_" + (app_no or link_id or "unknown"))
         if item:
             items.append(item)
     return items, {"status": "success", "records": len(items)}
