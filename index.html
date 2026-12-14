@@ -404,8 +404,9 @@ loadWeeklyIntelIntoDomains();
     if(!r.ok)throw new Error('status unavailable');
     const st=await r.json();
     const stamp=st.last_run_at||'尚无成功运行记录';
-    const result=st.status==='success'?'最近一次自动检索成功':'最近一次自动检索未成功/待检查';
-    el.textContent=result+'：'+stamp+'｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.5';
+    const result=st.status==='success'?'最近一次自动检索成功':(st.status==='partial'?'最近一次自动检索部分成功':'最近一次自动检索未成功/待检查');
+    const count=Number(st.new_candidate_records||0);
+    el.textContent=result+'：'+stamp+'｜本周累计新增科研候选：'+count+'条｜自动采集源：Europe PMC（科研文献候选）｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.5';
   }catch(e){el.textContent='自动检索计划：每周一 09:00（新加坡时间）；尚未读取到运行状态。｜全球按摩仪行业技术与市场情报网 V3.5';}
 })();
 const buttons=[...document.querySelectorAll('.nav button')];
