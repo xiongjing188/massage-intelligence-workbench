@@ -1,14 +1,30 @@
 {
   "status": "success",
-  "last_run_at": "2026-12-14T11:42:46+08:00",
-  "last_success_at": "2026-12-14T11:42:46+08:00",
+  "last_run_at": "2026-12-14T11:54:22+08:00",
+  "last_success_at": "2026-12-14T11:54:22+08:00",
   "week_of": "2026-12-14",
-  "source": "Europe PMC public API",
-  "queries_attempted": 6,
-  "queries_succeeded": 6,
-  "new_candidate_records": 13,
-  "last_run_new_candidate_records": 0,
-  "total_records": 35,
+  "sources": {
+    "europe_pmc": {
+      "status": "success",
+      "queries_attempted": 6,
+      "queries_succeeded": 6,
+      "last_run_new_records": 0,
+      "weekly_new_records": 13
+    },
+    "google_news_rss": {
+      "status": "success",
+      "feeds_attempted": 6,
+      "feeds_succeeded": 6,
+      "last_run_new_records": 35,
+      "weekly_new_records": 35,
+      "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"
+    }
+  },
+  "paper_new_candidate_records": 13,
+  "news_new_candidate_records": 35,
+  "new_candidate_records": 48,
+  "last_run_new_candidate_records": 35,
+  "total_records": 70,
   "errors": [],
-  "note": "自动检索只负责发现并附上可追溯数据库/出版来源；候选资料不自动标记为已完成全文核验。"
+  "note": "专利：尚未接入需授权/密钥的官方检索API；VOC：不抓取登录态或无授权评论数据，待接入平台授权接口。科研与新闻候选均需人工核验原始来源。"
 }
