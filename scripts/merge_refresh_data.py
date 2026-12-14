@@ -107,15 +107,21 @@ def merge_candidates(base):
     remote_text = git_show(base, "candidate-news-discovery.csv")
     if not remote_text:
         return
-    local_text = path.read_text(encoding="utf-8-sig")
-    local_rows = list(csv.DictReader(io.StringIO(local_text)))
-    remote_rows = list(csv.DictReader(io.StringIO(remote_text)))
-    fields = list(dict.fromkeys((list(csv.DictReader(io.StringIO(remote_text)).fieldnames or []) + list(csv.DictReader(io.StringIO(local_text)).fieldnames or []))))
+    # Strip all accumulated UTF-8 BOMs before parsing; normalize duplicate headers.
+    local_text = path.read_text(encoding="utf-8-sig").lstrip("\\ufeff")
+    remote_text = remote_text.lstrip("\\ufeff")
+    local_reader = csv.DictReader(io.StringIO(local_text))
+    remote_reader = csv.DictReader(io.StringIO(remote_text))
+    local_rows = list(local_reader)
+    remote_rows = list(remote_reader)
+    raw_fields = list(remote_reader.fieldnames or []) + list(local_reader.fieldnames or [])
+    fields = list(dict.fromkeys(str(name).lstrip("\\ufeff") for name in raw_fields if name))
     if not fields:
         return
     rows = []
     seen = set()
-    for row in remote_rows + local_rows:
+    for raw_row in remote_rows + local_rows:
+        row = {str(k).lstrip("\\ufeff"): v for k, v in raw_row.items() if k}
         identity = row.get("dedupe_key") or row.get("guid") or row.get("url") or row.get("link") or json.dumps(row, sort_keys=True, ensure_ascii=False)
         if identity not in seen:
             seen.add(identity)
