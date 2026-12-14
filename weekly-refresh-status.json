@@ -1,12 +1,16 @@
 {
-  "status": "not_run",
-  "last_run_at": null,
-  "last_success_at": null,
+  "status": "partial",
+  "last_run_at": "2026-12-14T11:29:20+08:00",
+  "last_success_at": "2026-12-14T11:29:20+08:00",
   "source": "Europe PMC public API",
-  "queries_attempted": 0,
-  "queries_succeeded": 0,
-  "new_candidate_records": 0,
-  "total_records": 22,
-  "errors": [],
-  "note": "自动检索尚未首次运行；运行成功后将写入时间与结果。"
+  "queries_attempted": 6,
+  "queries_succeeded": 3,
+  "new_candidate_records": 30,
+  "total_records": 52,
+  "errors": [
+    "TITLE_ABS:(\"rehabilitation robot\" OR exoskeleton): HTTPError: HTTP Error 503: Service Temporarily Unavailable",
+    "TITLE_ABS:(ergonomics OR biomechanics OR \"pressure mapping\"): HTTPError: HTTP Error 503: Service Temporarily Unavailable",
+    "TITLE_ABS:(\"wearable robotics\" OR \"smart textile\"): HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+  ],
+  "note": "自动检索只负责发现并附上可追溯数据库/出版来源；候选资料不自动标记为已完成全文核验。"
 }
