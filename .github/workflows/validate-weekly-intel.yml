@@ -32,15 +32,15 @@ jobs:
               url = str(item.get("source_url", "") or "").strip()
               doi = str(item.get("doi", "") or "").strip()
               if not doi:
-                  match = re.search(r"(10\\.\\d{4,9}/[^?#\\s]+)", url, re.I)
+                  match = re.search(r"(10\.\d{4,9}/[^?#\s]+)", url, re.I)
                   if match:
                       doi = unquote(match.group(1)).lower().rstrip(".,;)")
               if doi:
                   return "doi:" + doi.lower().rstrip(".,;)")
-              match = re.search(r"(?:pubmed\\.ncbi\\.nlm\\.nih\\.gov/|europepmc\\.org/article/MED/)(\\d+)", url, re.I)
+              match = re.search(r"(?:pubmed\.ncbi\.nlm\.nih\.gov/|europepmc\.org/article/MED/)(\d+)", url, re.I)
               if match:
                   return "pmid:" + match.group(1)
-              match = re.search(r"(?:PMC|pmc)(\\d+)", url)
+              match = re.search(r"(?:PMC|pmc)(\d+)", url)
               if match:
                   return "pmc:PMC" + match.group(1)
               parsed = urlsplit(url)
