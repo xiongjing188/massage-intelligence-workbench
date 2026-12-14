@@ -412,7 +412,9 @@ loadWeeklyIntelIntoDomains();
     const patents=src.patents||{};
     const pStatus=patents.status||'blocked_missing_credentials';
     const patentLabel=pStatus==='blocked_missing_credentials'?'专利API待凭证':('专利候选 '+Number(patents.weekly_new_records||0)+'条');
-    const coverage='科研 '+Number(pmc.weekly_new_records||0)+'条｜竞品公开动态 '+Number(news.weekly_new_records||0)+'条｜'+patentLabel;
+    const voc=src.voc_import||{};
+    const vocLabel=Number(voc.weekly_new_records||0)>0?'VOC '+Number(voc.weekly_new_records||0)+'条':'VOC待授权导入';
+    const coverage='科研 '+Number(pmc.weekly_new_records||0)+'条｜竞品公开动态 '+Number(news.weekly_new_records||0)+'条｜'+patentLabel+'｜'+vocLabel;
     el.textContent=result+'：'+stamp+'｜本周累计新增候选 '+count+'条（'+coverage+'）｜自动源：Europe PMC + 多语种Google News RSS；专利API适配器已就绪，待凭证｜平台VOC待授权数据源｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.7';
   }catch(e){el.textContent='自动检索计划：每周一 09:00（新加坡时间）；尚未读取到运行状态。｜全球按摩仪行业技术与市场情报网 V3.7';}
 })();
