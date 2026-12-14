@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "week_of": "2026-12-14",
   "updated_at": "2026-12-14",
-  "note": "正式展示按权威来源准入与证据等级规则维护；官方/原始来源优先，学术出版方、权威数据库、专业研究机构及主流权威媒体原创报道均可按单条证据核验后收录。候选线索与正式结论分级展示；市场估算标明机构口径；专利法律状态须回查官方登记簿；VOC只接受真实、合法来源的用户原始评价。",
+  "note": "正式展示准入：政府与公共机构、国际组织、权威媒体、科研与学术出版机构、专业协会/研究机构、企业等经核验具备公信力或专业能力的机构均可作为来源。媒体原创报道须标注媒体报道，不得表述为官方确认；聚合RSS仅作发现线索。专利法律事实须回查专利局记录；VOC须来自可追溯用户原始评价。图片仅展示对应原始资料中可确认的一张核心图片，无图或无法确认则不展示。自动新增资料按题录、全文及原始证据核验程度分别标注。",
   "items": [
     {
       "category": "全球竞品研究｜公开新品与行业动态",
@@ -1109,7 +1109,8 @@
       "rd_relevance": "可用于验证按摩枪行程、频率、冲击感与用户主观感受之间的关系；不能仅用空载频率或行程值代表按摩效果。",
       "limitations": "单条匿名评论；行程参数未独立核验；用户体型、使用部位、档位和按压力未知。",
       "dedupe_key": "reddit_voc_xiaomi_massage_gun_mini2_20260930",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球用户VOC｜海外社区反馈",
@@ -1125,7 +1126,8 @@
       "rd_relevance": "可转化为结构耐久与噪声验证项目：螺钉预紧、销钉配合、弹性件摩擦、偏载、循环寿命及装配一致性。",
       "limitations": "单一社区个案；用户自行拆装后的结果不等于正式维修方案，无法确认批次普遍性。",
       "dedupe_key": "reddit_voc_chirp_contour_squeaking_20261025",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球用户VOC｜海外社区反馈",
@@ -1141,7 +1143,8 @@
       "rd_relevance": "补充高客单价按摩椅的非功能VOC：物流时效、入户安装、分件组装、售后响应和维修预约应纳入产品体验闭环。",
       "limitations": "单一评论者自述，未验证订单、地区、具体型号版本和服务合同；不能推断OSIM整体售后水平。",
       "dedupe_key": "reddit_voc_osim_udream_ai_service_20260826",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球用户VOC｜海外社区反馈",
@@ -1157,7 +1160,8 @@
       "rd_relevance": "支持把强度调节、接触压力上限、渐进启动和用户主动减力/停止设计纳入颈部按摩器验证。",
       "limitations": "单个匿名用户反馈；未测量实际接触力、使用时间和部位，不构成医疗安全结论。",
       "dedupe_key": "reddit_voc_therapexa_neck_intensity_20261206",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球用户VOC｜海外社区反馈",
@@ -1173,7 +1177,8 @@
       "rd_relevance": "可用于验证绑带是否真正限制按摩头压入量、强度档位的最小输出、短时停止机制及热敷/按摩组合偏好。",
       "limitations": "品牌和型号不明；评论者健康背景与耐受度不同，不能推导通用安全时长或医疗建议。",
       "dedupe_key": "reddit_voc_shiatsu_neck_massager_tolerance_20261209",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球用户VOC｜海外社区反馈",
@@ -1189,7 +1194,8 @@
       "rd_relevance": "按摩枪验证不应只测最高推力：应同时测最低档输出、负载下频率/振幅、噪声、长期耐久及不同附件对体感的影响。",
       "limitations": "社区自述存在品牌、代际和使用工况差异；10年寿命及低价产品故障均为个案，不能作为统计结论。",
       "dedupe_key": "reddit_voc_massage_gun_intensity_durability_20251224",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     },
     {
       "category": "全球用户VOC｜海外社区反馈",
@@ -1205,7 +1211,59 @@
       "rd_relevance": "可用于提醒产品定义同时考虑占地、颈肩覆盖、最低档输出和个体化力度下限。",
       "limitations": "二手转述且无型号，不能归因于特定品牌或产品；不能用于量化市场满意度。",
       "dedupe_key": "reddit_voc_massage_chair_space_min_intensity_20261128",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+    },
+    {
+      "category": "前沿科研与论文｜按摩相关研究候选",
+      "title": "Impact of Adjunct Pediatric Massage on Spasticity in Cerebral Palsy: Effect-Modification Analysis of a Randomized Trial: Identifying Which Children Benefit Most from Adjunct Massage Therapy",
+      "source": "Europe PMC｜International journal of therapeutic massage & bodywork｜Mahmood Q",
+      "published_at": "2026-12-13",
+      "source_url": "https://europepmc.org/articles/PMC13862881",
+      "summary": "数据库记录未提供摘要；请打开原始出版页面核验全文。",
+      "key_data": "自动采集仅提取书目信息/摘要；未从全文核验量化实验数据。",
+      "evidence_type": "Europe PMC公开文献数据库记录",
+      "evidence_grade": "C",
+      "verification_status": "已核验Europe PMC书目信息与原始记录链接；全文方法、实验数据及适用边界待人工核验。",
+      "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
+      "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "updated_at": "2026-12-14",
+      "dedupe_key": "epmc_pmcid_pmc13862881",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+    },
+    {
+      "category": "前沿科研与论文｜按摩相关研究候选",
+      "title": "The Effects of Percussive Massage Treatment on Focal Hyperalgesia Related to Myofascial Trigger Points: An Exploratory Study",
+      "source": "Europe PMC｜International journal of therapeutic massage & bodywork｜Jo E, Higuera D, Ison C, Jung J, Kim K",
+      "published_at": "2026-12-13",
+      "source_url": "https://europepmc.org/articles/PMC13862880",
+      "summary": "数据库记录未提供摘要；请打开原始出版页面核验全文。",
+      "key_data": "自动采集仅提取书目信息/摘要；未从全文核验量化实验数据。",
+      "evidence_type": "Europe PMC公开文献数据库记录",
+      "evidence_grade": "C",
+      "verification_status": "已核验Europe PMC书目信息与原始记录链接；全文方法、实验数据及适用边界待人工核验。",
+      "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
+      "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "updated_at": "2026-12-14",
+      "dedupe_key": "epmc_pmcid_pmc13862880",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+    },
+    {
+      "category": "前沿科研与论文｜按摩相关研究候选",
+      "title": "Pain and Immobility After Breast Cancer Surgery: A Randomized Controlled Trial Comparing Myofascial Massage and Light Touch",
+      "source": "Europe PMC｜International journal of therapeutic massage & bodywork｜Dolata J, Ackim L, Adams K, Albert J, Beltran J",
+      "published_at": "2026-12-13",
+      "source_url": "https://europepmc.org/articles/PMC13862885",
+      "summary": "数据库记录未提供摘要；请打开原始出版页面核验全文。",
+      "key_data": "自动采集仅提取书目信息/摘要；未从全文核验量化实验数据。",
+      "evidence_type": "Europe PMC公开文献数据库记录",
+      "evidence_grade": "C",
+      "verification_status": "已核验Europe PMC书目信息与原始记录链接；全文方法、实验数据及适用边界待人工核验。",
+      "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
+      "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "updated_at": "2026-12-14",
+      "dedupe_key": "epmc_pmcid_pmc13862885",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     }
   ]
 }
