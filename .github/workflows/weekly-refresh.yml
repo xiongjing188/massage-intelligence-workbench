@@ -1,6 +1,11 @@
 name: Weekly intelligence refresh
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - ".github/workflows/weekly-refresh.yml"
+      - "scripts/weekly_discovery.py"
   schedule:
     # 09:00 every Monday in Singapore (UTC+8) = 01:00 UTC Monday.
     - cron: "0 1 * * 1"
