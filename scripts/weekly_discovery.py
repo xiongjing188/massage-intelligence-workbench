@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "weekly-intel.json"
 STATUS_PATH = ROOT / "weekly-refresh-status.json"
+NEWS_CANDIDATE_PATH = ROOT / "candidate-news-discovery.csv"
 VOC_IMPORT_PATH = ROOT / "voc-import.csv"
 UTC = timezone.utc
 NOW = datetime.now(UTC)
@@ -203,6 +204,42 @@ def to_news_item(record, feed_name):
         "dedupe_key": "gnews_" + key,
     }
 
+
+def append_news_candidates(items):
+    """Persist RSS results as unverified discovery leads; never promote them to public intelligence."""
+    fields = ["discovery_date", "title", "publisher", "feed_name", "published_at", "rss_url",
+              "summary", "verification_status", "dedupe_key"]
+    existing = {}
+    if NEWS_CANDIDATE_PATH.exists():
+        with NEWS_CANDIDATE_PATH.open("r", encoding="utf-8-sig", newline="") as handle:
+            for row in csv.DictReader(handle):
+                if row.get("dedupe_key"):
+                    existing[row["dedupe_key"]] = row
+    added = []
+    for item in items:
+        key = item.get("dedupe_key", "")
+        if not key or key in existing:
+            continue
+        parts = str(item.get("source", "")).split("｜")
+        row = {
+            "discovery_date": TODAY.isoformat(),
+            "title": item.get("title", ""),
+            "publisher": parts[1] if len(parts) > 1 else "Unknown",
+            "feed_name": parts[2].replace("检索组：", "") if len(parts) > 2 else "",
+            "published_at": item.get("published_at", ""),
+            "rss_url": item.get("source_url", ""),
+            "summary": item.get("summary", ""),
+            "verification_status": "待回查出版商/品牌官方原文；不得进入正式展示",
+            "dedupe_key": key,
+        }
+        existing[key] = row
+        added.append(row)
+    with NEWS_CANDIDATE_PATH.open("w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(sorted(existing.values(), key=lambda x: (x.get("published_at", ""), x.get("title", "")), reverse=True))
+    return added
+
 def load_voc_import():
     if not VOC_IMPORT_PATH.exists():
         return []
@@ -333,18 +370,10 @@ def main():
     seen_news_titles = set()
     for existing in data["items"]:
         key = str(existing.get("dedupe_key", ""))
-        if key.startswith("gnews_"):
-            if not is_relevant_news_title(existing.get("title", "")):
-                continue
-            source_parts = str(existing.get("source", "")).split("｜")
-            publisher = source_parts[1] if len(source_parts) > 1 else ""
-            canonical = canonical_news_title(existing.get("title", ""), publisher)
-            title_key = re.sub(r"[^\w]+", "_", canonical.lower(), flags=re.UNICODE).strip("_")
-            if title_key in seen_news_titles:
-                continue
-            seen_news_titles.add(title_key)
-            existing["dedupe_key"] = "gnews_" + title_key[-100:]
-            existing["category"] = news_category(existing.get("title", ""))
+        source_url = str(existing.get("source_url", ""))
+        # Non-primary aggregators are discovery-only and are excluded from public intelligence.
+        if key.startswith("gnews_") or "news.google.com/" in source_url or "patents.google.com/" in source_url:
+            continue
         cleaned_items.append(existing)
     data["items"] = cleaned_items
     seen = {x.get("dedupe_key") for x in data["items"]}
@@ -376,6 +405,7 @@ def main():
         except Exception as exc:
             news_errors.append(f"{feed_name}: {type(exc).__name__}: {exc}")
     news_items = sorted(news_candidates.values(), key=lambda x: x.get("published_at", ""), reverse=True)[:40]
+    news_items = append_news_candidates(news_items)
     patent_items, patent_status = collect_patents(SINCE, TODAY)
     voc_candidates = load_voc_import()
     existing_keys = {str(x.get("dedupe_key", "")) for x in data["items"]}
@@ -383,14 +413,16 @@ def main():
     voc_items = [x for x in voc_candidates if x.get("dedupe_key") not in existing_keys]
     for item in patent_items:
         item["updated_at"] = TODAY.isoformat()
-    data["items"].extend(paper_items + news_items + patent_items + voc_items)
+    # Only official scholarly databases/publishers, official patent-office feeds and authorized
+    # platform VOC may enter the public database. Google News RSS stays in candidate CSV only.
+    data["items"].extend(paper_items + patent_items + voc_items)
     data["updated_at"] = TODAY.isoformat()
     week_of = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
     data["week_of"] = week_of
-    data["note"] = "每周自动发现：Europe PMC科研文献候选 + Google News RSS公开新品/行业动态线索 + 已配置凭证时的EPO OPS/USPTO ODP专利题录。所有自动新增条目均保留来源链接并标记待人工核验；不等于完整行业覆盖。"
+    data["note"] = "正式展示准入：官方企业/机构原始页面、官方专利局数据、官方学术出版方/学术数据库记录及授权平台原始VOC。Google News RSS和第三方专利聚合站只进入候选发现文件，不进入正式展示。自动新增的论文/专利仍按题录、全文和法律状态核验等级标注。"
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     weekly_papers = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("epmc_") and str(x.get("updated_at", "")) >= week_of)
-    weekly_news = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("gnews_") and str(x.get("updated_at", "")) >= week_of)
+    weekly_news = len(news_items)
     weekly_patents = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith(("epo_", "uspto_")) and str(x.get("updated_at", "")) >= week_of)
     weekly_voc = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("voc_") and str(x.get("updated_at", "")) >= week_of)
     paper_ok = succeeded == len(QUERIES)
@@ -405,7 +437,7 @@ def main():
         "week_of": week_of,
         "sources": {
             "europe_pmc": {"status": "success" if paper_ok else ("partial" if succeeded else "failed"), "queries_attempted": len(QUERIES), "queries_succeeded": succeeded, "last_run_new_records": len(paper_items), "weekly_new_records": weekly_papers},
-            "google_news_rss": {"status": "success" if news_ok else ("partial" if news_succeeded else "failed"), "feeds_attempted": len(all_news_feeds), "feeds_succeeded": news_succeeded, "last_run_new_records": len(news_items), "weekly_new_records": weekly_news, "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"},
+            "google_news_rss": {"status": "success" if news_ok else ("partial" if news_succeeded else "failed"), "feeds_attempted": len(all_news_feeds), "feeds_succeeded": news_succeeded, "last_run_new_records": len(news_items), "weekly_new_records": weekly_news, "storage": "candidate-news-discovery.csv only", "coverage_note": "非官方聚合RSS，仅用于发现；不进入weekly-intel.json，不作为网站正式情报展示。每条必须回查企业/出版商官方原文。"},
             "patents": {"status": patent_status["status"], "weekly_new_records": weekly_patents, "sources": patent_status["sources"]},
             "voc_import": {"status": "success" if weekly_voc else "awaiting_authorized_export", "weekly_new_records": weekly_voc, "source": "voc-import.csv"},
         },
@@ -418,7 +450,7 @@ def main():
         "last_run_new_candidate_records": len(paper_items) + len(news_items) + len(patent_items) + len(voc_items),
         "total_records": len(data["items"]),
         "errors": errors + news_errors + patent_status.get("errors", []),
-        "note": "专利：EPO OPS/USPTO ODP适配器已配置，缺少凭证时显示待接入；WIPO PATENTSCOPE不使用服务器机器人采集。VOC：仅通过voc-import.csv接收授权导出/用户提供的真实评价，不自动抓取平台登录态数据。所有候选均需人工核验原始来源。",
+        "note": "正式展示只接收官方企业/机构页面、官方专利局记录、官方学术出版方/数据库及授权平台原始VOC。Google News RSS只写入candidate-news-discovery.csv，不写入正式情报库。专利：EPO OPS/USPTO ODP适配器缺少凭证时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
     }
     STATUS_PATH.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False))
