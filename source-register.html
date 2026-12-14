@@ -8,10 +8,9 @@
 <a class="back" href="./">← 返回情报工作台</a>
 <h1>数据源与自动采集边界</h1>
 <p class="muted">本页按官方来源准入规则维护。正式展示只接受企业/机构原始页面、官方专利局记录、官方学术出版方/数据库及授权平台原始VOC。<a href="./official-source-policy.md">查看强制来源准入与核验规则</a>。</p>
-<div class="intro"><b>当前自动运行</b><p>每周一 09:00（新加坡时间）运行。Europe PMC作为官方学术文献数据库用于论文题录发现；Google News RSS仅用于内部发现线索，结果写入候选文件，不进入正式情报展示。所有竞品/专利线索必须反查官方原始来源。</p></div>
+<div class="intro"><b>当前自动运行</b><p>每周一 09:00（新加坡时间）运行。Europe PMC作为官方学术文献数据库用于论文题录发现；非官方新闻聚合只在后台用于线索发现，结果不进入正式展示。所有竞品/专利线索必须反查官方原始来源。</p></div>
 <section class="group"><h2>已接入自动采集</h2>
 <div class="source"><div class="top"><h3>Europe PMC</h3><span class="tag live">已接入</span></div><p>用途：按摩、软体机器人、气动执行器、触觉传感、康复机器人、生物力学等科研文献候选发现。</p><p>边界：自动提取题录及数据库摘要；全文方法、样本、量化数据、实验限制仍需人工核验。</p><a href="https://europepmc.org/">数据库官网</a></div>
-<div class="source"><div class="top"><h3>Google News RSS（中、英、日、韩检索组）</h3><span class="tag pending">仅内部候选发现，不进正式展示</span></div><p>用途：帮助发现可能相关的报道或新品线索。</p><p>边界：非官方聚合源，不能作为正式资料证据；自动结果只写入candidate-news-discovery.csv。必须回查品牌/出版商官方原文，核实后另建正式记录。</p><a href="https://news.google.com/">Google News（仅发现工具）</a></div>
 </section>
 <section class="group"><h2>专利情报：检索入口已明确，自动采集待接入</h2>
 <div class="source"><div class="top"><h3>WIPO PATENTSCOPE</h3><span class="tag pending">不用于服务器机器人采集</span></div><p>用途：PCT国际专利申请。可用关键词、IPC及多语言检索；WIPO支持将保存的非私有检索式生成RSS订阅。</p><p>重要限制：WIPO用户指南要求登录账号、保存非私有检索式后才能取得RSS；WIPO官方FAQ明确说明禁止自动机器人。工作台不会用GitHub Actions抓取PATENTSCOPE RSS。它保留为人工检索/订阅与原文核验来源。</p><a href="https://patentscope.wipo.int/search/en/search.jsf">进入PATENTSCOPE检索</a> · <a href="https://patentscope.wipo.int/search/help/en/users_guide.pdf">WIPO用户指南</a> · <a href="https://www.wipo.int/en/web/patentscope/faqs_patentscope">WIPO官方FAQ（自动机器人限制）</a></div>
