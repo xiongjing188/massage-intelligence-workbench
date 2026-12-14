@@ -1,7 +1,7 @@
 {
-  "status": "partial",
-  "last_run_at": "2026-12-14T13:48:06+08:00",
-  "last_success_at": "2026-12-14T12:20:16+08:00",
+  "status": "success",
+  "last_run_at": "2026-12-14T13:50:24+08:00",
+  "last_success_at": "2026-12-14T13:50:24+08:00",
   "week_of": "2026-12-14",
   "sources": {
     "europe_pmc": {
@@ -12,11 +12,11 @@
       "weekly_new_records": 13
     },
     "google_news_rss": {
-      "status": "partial",
+      "status": "success",
       "feeds_attempted": 14,
-      "feeds_succeeded": 13,
-      "last_run_new_records": 0,
-      "weekly_new_records": 11,
+      "feeds_succeeded": 14,
+      "last_run_new_records": 1,
+      "weekly_new_records": 12,
       "coverage_note": "非官方聚合RSS；只作公开新品/行业动态发现，不作品牌官方确认。"
     },
     "patents": {
@@ -40,7 +40,7 @@
     }
   },
   "paper_new_candidate_records": 13,
-  "news_new_candidate_records": 11,
+  "news_new_candidate_records": 12,
   "patent_new_candidate_records": 0,
   "voc_new_candidate_records": 0,
   "patent_status": {
@@ -58,11 +58,9 @@
     },
     "errors": []
   },
-  "new_candidate_records": 24,
-  "last_run_new_candidate_records": 0,
-  "total_records": 46,
-  "errors": [
-    "company-watch-5: HTTPError: HTTP Error 429: Too Many Requests"
-  ],
+  "new_candidate_records": 25,
+  "last_run_new_candidate_records": 1,
+  "total_records": 47,
+  "errors": [],
   "note": "专利：EPO OPS/USPTO ODP适配器已配置，缺少凭证时显示待接入；WIPO PATENTSCOPE不使用服务器机器人采集。VOC：仅通过voc-import.csv接收授权导出/用户提供的真实评价，不自动抓取平台登录态数据。所有候选均需人工核验原始来源。"
 }

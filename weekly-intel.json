@@ -739,6 +739,22 @@
       "limitations": "Google News RSS为非官方聚合接口，覆盖和排序不保证完整；可能重复、误收或遗漏。此记录不是用户VOC，也不是专利法律状态记录。",
       "updated_at": "2026-12-14",
       "dedupe_key": "gnews_フジ医療器が12個のエアーバッグと足裏ローラーでひざ下全体をパワフルに揉みほぐす新型フットマッサージャー_モミーナ_を発売"
+    },
+    {
+      "category": "全球竞品研究｜公开新品与行业动态",
+      "title": "【12315投诉公示】消费者投诉北京荣耀终端有限公司其他售后服务问题_曝光台_财经 - 证券之星",
+      "source": "Google News RSS索引｜证券之星｜检索组：company-watch-8",
+      "published_at": "2026-12-09",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wODVkSmJWRTEza1ZTYXh0dW9URDI3TkU3MjJqVEFybmIwUzNaS0EzQkVUV1hmVExpUWxYZ2U3bm9NRk85LXdzZXJ2NnVHLWJrLTNYRDkxQ1k0VFIyWDN2Yw?oc=5",
+      "summary": "【12315投诉公示】消费者投诉北京荣耀终端有限公司其他售后服务问题_曝光台_财经 证券之星",
+      "key_data": "未从新闻标题推断产品参数；参数、发布日期及上市地区需以品牌/出版商原文为准。",
+      "evidence_type": "新闻聚合RSS发现线索（非品牌官方数据库）",
+      "evidence_grade": "C",
+      "verification_status": "已获取RSS标题、日期及来源标识；尚未核对出版商原文，不能视为品牌官方确认。",
+      "rd_relevance": "用于发现竞品新品、功能变化与行业动向；需回到品牌官网或原始报道核验型号、功能、价格和销售地区。",
+      "limitations": "Google News RSS为非官方聚合接口，覆盖和排序不保证完整；可能重复、误收或遗漏。此记录不是用户VOC，也不是专利法律状态记录。",
+      "updated_at": "2026-12-14",
+      "dedupe_key": "gnews_12315投诉公示_消费者投诉北京荣耀终端有限公司其他售后服务问题_曝光台_财经"
     }
   ]
 }
