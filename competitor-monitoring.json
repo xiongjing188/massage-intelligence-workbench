@@ -697,41 +697,99 @@
       "original_id": "42",
       "name": "上海宝尊电子商务有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "企业官网业务定位已核验；属于品牌电商服务商，未发现自有按摩设备产品线（2026-12-15）",
+      "category": "D｜渠道与商业化生态关联（品牌电商代运营、全渠道运营、供应链）；非按摩产品直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.baozun.com/cn/about-baozun.html",
+      "evidence_sources": [
+        "https://www.baozun.com/baozun-introduction?lang=zh_CN",
+        "https://baozun.cn/cn/service.html"
+      ],
+      "verified_product_examples": [
+        "品牌店站运营、数字营销、IT解决方案、仓储配送、客户服务等电商服务能力",
+        "全渠道零售运营与品牌数字化解决方案"
+      ],
+      "verification_note": "宝尊官网将上海宝尊电子商务有限公司定位为品牌电商服务伙伴，业务包括店站运营、数字营销、IT解决方案、仓储配送及客户服务；服务对象是品牌方，属于渠道运营和商业化服务商，不是按摩设备品牌或制造商。当前未发现其自有消费级按摩产品线。可作为研究按摩品牌线上渠道、用户触点、商品运营和售后反馈采集的D类生态对象，不纳入直接竞品数量。"
     },
     {
       "original_id": "43",
       "name": "深圳大象机器人",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "企业官网与机器人产品线已核验；未发现按摩/康复按摩产品（2026-12-15）",
+      "category": "C｜技术对标（协作机械臂、机器人控制、执行器与人机交互）；非按摩产品直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.elephantrobotics.com/",
+      "evidence_sources": [
+        "https://www.elephantrobotics.com/introduction",
+        "https://www.worldrobotconference.com/uploads/admin/202308/64df048353dd0.pdf"
+      ],
+      "verified_product_examples": [
+        "myCobot系列桌面协作机械臂",
+        "myPalletizer系列码垛机械臂",
+        "mechArm六轴机械臂",
+        "MarsCat仿生陪伴机器人"
+      ],
+      "verification_note": "大象机器人官网将主体列为深圳市大象机器人科技有限公司，业务为机器人研发生产、平台软件和智能制造，产品包括桌面/专业协作机械臂、仿生及陪伴机器人等；世界机器人大会展商资料亦可交叉印证其机器人业务。当前未发现按摩或康复按摩设备产品线，因此不列A类直接竞品；可作为C类技术对标，重点关注多自由度执行器、运动控制、力控/柔顺交互及机器人系统集成。需注意不要与名称相近的“大象安泰”等其他企业混同。"
     },
     {
       "original_id": "44",
       "name": "杭州简墨科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "企业官网与Cupboo智能宠物机器人产品已核验；未发现按摩设备产品线（2026-12-15）",
+      "category": "C｜技术对标（消费机器人、舵机运动、陪伴交互与情感化产品体验）；非按摩产品直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.cupboo.com/index.jsp",
+      "evidence_sources": [
+        "https://www.cupboo.com/col.jsp?id=101",
+        "https://www.cupboo.com/sys-vr/"
+      ],
+      "verified_product_examples": [
+        "Cupboo 咘咘AI智能宠物机器人"
+      ],
+      "verification_note": "杭州简墨科技官网明确企业主体，并说明其专注智能宠物机器人研发与推广；Cupboo官网介绍咘咘智能宠物机器人，强调舵机驱动动作、芯片控制及陪伴交互。当前未发现按摩仪、按摩器或康复设备产品线，不列直接竞品；可作为消费机器人运动机构、动作表达、拟人化交互和长期陪伴体验的C类技术对标。"
     },
     {
       "original_id": "45",
       "name": "苏州追觅科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "追觅官方Recovery & Massage产品目录已核验；按摩枪、腰部及眼部按摩设备产品线成立（2026-12-15）",
+      "category": "A｜直接竞品（按摩枪/腰部按摩器/眼部按摩器）；中国新型号销售证据可继续补充",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.dreametech.com/collections/recovery-massage",
+      "evidence_sources": [
+        "https://www.ithome.com/0/930/124.htm"
+      ],
+      "verified_product_examples": [
+        "T60 Massage Gun（筋膜/按摩枪）",
+        "W30 Lumbar Massager（腰部按摩器）",
+        "E30 Eye Massager（眼部按摩器）",
+        "中国市场报道型号：腰部按摩仪W30、膝盖按摩仪K30"
+      ],
+      "verification_note": "追觅海外官方Recovery & Massage目录展示T60按摩枪、W30腰部按摩器和E30眼部按摩器，并提供产品定位、功能和价格信息；IT之家2026-03-18报道追觅在中国推出W30腰部按摩仪和K30膝盖按摩仪。官方目录足以确认追觅品牌具有消费级按摩设备产品线，列A类直接竞品。海外目录型号与中国市场型号/销售版本需分地区核对；新闻报道的功能参数属于媒体转述/厂商信息，后续应回查产品说明书和官方中国销售页。"
     },
     {
       "original_id": "46",
       "name": "杭州由莱科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方品牌产品目录已核验；当前主营家用脱毛及美容个护设备，未发现按摩仪产品线（2026-12-15）",
+      "category": "B｜关联企业（家用美容/个人护理设备）；非按摩产品直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://ulikebeauty.com/",
+      "evidence_sources": [
+        "https://ulikebeauty.com/public/about.html",
+        "https://ulikebeauty.com/public/"
+      ],
+      "verified_product_examples": [
+        "Ulike Pro 10S家用脱毛仪",
+        "Ulike Air 4系列脱毛仪",
+        "Ulike ME系列脱毛仪"
+      ],
+      "verification_note": "Ulike官网明确杭州由莱科技有限公司与Ulike品牌关系，公开产品集中于家用冰点脱毛仪和光学美肤设备，未发现消费级按摩器/按摩仪产品目录。归入B类个人护理与家用美容设备关联企业，而非A类按摩设备直接竞品。可跟踪其皮肤接触安全、热管理、光电能量控制、人体工学和家用设备体验设计；商标/专利数据库出现按摩器械类别文字不能替代实际量产产品证据。"
     },
     {
       "original_id": "47",
