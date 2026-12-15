@@ -75,22 +75,37 @@ NEWS_FEEDS = [
     ("brand-watch", "SKG OR Breo OR Therabody OR Hyperice OR OSIM massage (launch OR new OR product)", "US", "en"),
 ]
 def company_watch_feeds():
-    """Build bounded weekly news queries from company-watchlist.csv."""
+    """Build country/language-specific weekly discovery feeds for the domestic source list and overseas watchlist."""
     path = ROOT / "company-watchlist.csv"
     if not path.exists():
         return []
-    names = []
+    groups = {}
     with path.open("r", encoding="utf-8-sig", newline="") as handle:
         for row in csv.DictReader(handle):
             name = clean(row.get("normalized_company_name") or row.get("company_name_as_shown"))
-            if name and name not in names and len(name) >= 4 and "及其相关生态链" not in name:
-                names.append(name)
+            country = clean(row.get("feed_country")) or "CN"
+            language = clean(row.get("feed_language")) or "zh-CN"
+            if name and len(name) >= 4 and "及其相关生态链" not in name:
+                group = groups.setdefault((country, language), [])
+                if name not in group:
+                    group.append(name)
+    keyword_sets = {
+        "zh-CN": "新品 OR 发布 OR 上市 OR 专利 OR 研发 OR 投资 OR 收购 OR 合作 OR 产品",
+        "ja": "新製品 OR 発売 OR 発表 OR 特許 OR 開発 OR 提携 OR 製品",
+        "ko": "신제품 OR 출시 OR 발표 OR 특허 OR 개발 OR 협력 OR 제품",
+        "de": "Massagegerät OR Massageprodukte OR Markteinführung OR Patent OR Entwicklung",
+        "fr": "appareil de massage OR lancement OR brevet OR développement",
+        "en": "new product OR launch OR patent OR development OR partnership OR release",
+    }
     feeds = []
-    for start in range(0, len(names), 10):
-        batch = names[start:start + 10]
-        terms = " OR ".join(chr(34) + name.replace(chr(34), "") + chr(34) for name in batch)
-        query = "(" + terms + ") (新品 OR 发布 OR 上市 OR 专利 OR 研发 OR 投资 OR 收购 OR 合作 OR 产品)"
-        feeds.append(("company-watch-" + str(start // 6 + 1), query, "CN", "zh-CN"))
+    for (country, language), names in sorted(groups.items()):
+        keywords = keyword_sets.get(language, keyword_sets["en"])
+        for start in range(0, len(names), 6):
+            batch = names[start:start + 6]
+            terms = " OR ".join(chr(34) + name.replace(chr(34), "") + chr(34) for name in batch)
+            query = "(" + terms + ") (" + keywords + ")"
+            feed_name = "company-watch-" + country.lower() + "-" + language + "-" + str(start // 6 + 1)
+            feeds.append((feed_name, query, country, language))
     return feeds
 
 def is_company_watch_title(title):
@@ -162,7 +177,7 @@ def is_relevant_news_title(title):
     if any(term in value for term in excluded_terms):
         return False
     product_terms = (
-        "massage gun", "massage chair", "massage device", "neck massager",
+        "massage gun", "massage chair", "massage device", "neck massager", "massagegerät", "massageprodukte", "appareil de massage", "masajeador", "massageadores", "alat pijat",
         "neck wrap", "massage wrap", "massage pillow", "massage cushion",
         "foot massager", "leg massager", "percussion head", "robot massage",
         "massage sofa", "massager", "안마의자", "마사지기", "마사지건",
