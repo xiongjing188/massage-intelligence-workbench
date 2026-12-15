@@ -57,9 +57,20 @@
       "original_id": "6",
       "name": "深圳市攀高电子有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官网产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.pan-go.com/",
+      "verified_product_examples": [
+        "PG-4029",
+        "PG-2658",
+        "PG-2616",
+        "Waist M5",
+        "Waist S5",
+        "Waist 8"
+      ],
+      "verification_note": "攀高官网以颈椎/颈部按摩仪为核心定位，产品中心可见PG系列及Waist系列按摩产品；官网新闻同时使用“深圳攀高医疗电子有限公司”名称。该证据支持其消费按摩设备直接竞品属性，具体产品功能、医疗认证范围及法律主体对应关系仍需逐型号/证书核验。"
     },
     {
       "original_id": "7",
@@ -177,9 +188,20 @@
       "original_id": "18",
       "name": "傲胜（中国）商业有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方旗舰店产品目录初筛（2026-12-15）；官网主体关系待核",
+      "category": "A｜直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://mall.jd.com/view_search-421350-21749475-1-1-24-1.html",
+      "verified_product_examples": [
+        "OS-8211P 按摩沙发椅",
+        "OS-393 足疗机",
+        "OS-160 uBrush 2头部按摩器",
+        "OS-8231 按摩沙发椅",
+        "OS-2233 按摩靠垫",
+        "OS-888 四手天王椅"
+      ],
+      "verification_note": "傲胜官方旗舰店页面展示按摩椅、按摩沙发、肩颈、腰背、腿足、头部及眼部按摩产品，商品型号可作为产品线初筛证据。该页面不足以单独证明“傲胜（中国）商业有限公司”与各商品品牌/运营主体的法律关系，需补充企业官方披露或商标/工商材料后再确认主体。"
     },
     {
       "original_id": "19",
@@ -728,6 +750,6 @@
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
     ],
-    "classification_progress": "7/52 domestic original records have official product-line screening evidence (including the first 3); remaining records remain pending. Product-line screening is not a full legal-entity, model, technical, patent, or market audit."
+    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence (including 7 with official company product catalog evidence); remaining records remain pending. Official-store evidence is explicitly distinguished from official corporate website evidence."
   }
 }
