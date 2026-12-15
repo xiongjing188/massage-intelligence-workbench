@@ -1,0 +1,643 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-15",
+  "domestic_original_records": [
+    {
+      "original_id": "1",
+      "name": "深圳市倍轻松科技股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "2",
+      "name": "小熊电器股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "3",
+      "name": "温州适宜科技有限责任公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "4",
+      "name": "佛山市凉介智能科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "5",
+      "name": "广东德尔玛科技股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "6",
+      "name": "深圳市攀高电子有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "7",
+      "name": "深圳市益美生物科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "与另一编号名称重复；保留原始记录"
+    },
+    {
+      "original_id": "8",
+      "name": "松下电器（中国）有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "9",
+      "name": "小米通讯技术有限公司、深圳市米家电子有限公司及其相关生态链公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "10",
+      "name": "浙江苏泊尔股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "11",
+      "name": "奥克斯集团有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "12",
+      "name": "广东摩法电子商务有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "13",
+      "name": "深圳博浦科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "14",
+      "name": "大东电机工业株式会社",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "15",
+      "name": "奥佳华智能健康科技集团股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "16",
+      "name": "深圳市大头人实业有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "17",
+      "name": "深圳市科普菲健康科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "与另一编号名称重复；保留原始记录"
+    },
+    {
+      "original_id": "18",
+      "name": "傲胜（中国）商业有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "19",
+      "name": "上海荣泰健康科技股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "20",
+      "name": "艾力斯特健康科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "21",
+      "name": "广东林氏家居股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "22",
+      "name": "上海本博电子科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "23",
+      "name": "深圳市爱都科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "24",
+      "name": "厦门小白鲸科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "25",
+      "name": "佛山市象术科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "26",
+      "name": "四川千里倍益康医疗科技股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "27",
+      "name": "深圳市科普菲健康科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "与另一编号名称重复；保留原始记录"
+    },
+    {
+      "original_id": "28",
+      "name": "上海喜健健身器材有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "29",
+      "name": "敏华控股有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "30",
+      "name": "顾家家居股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "31",
+      "name": "慕思健康睡眠股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "32",
+      "name": "上海亚朵商业管理股份有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "33",
+      "name": "杭州康浩一家家居科技有限公司（Sidanda）",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "34",
+      "name": "上海躺岛科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "35",
+      "name": "柒西科技有限公司（7C）",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "36",
+      "name": "上海可韵健康科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "37",
+      "name": "OPPO广东移动通信有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "38",
+      "name": "北京济安堂健康管理有限公司（安颈）",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "39",
+      "name": "星卫士",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "40",
+      "name": "日本稻田",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "41",
+      "name": "飞利浦（中国）投资有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "42",
+      "name": "上海宝尊电子商务有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "43",
+      "name": "深圳大象机器人",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "44",
+      "name": "杭州简墨科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "45",
+      "name": "苏州追觅科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "46",
+      "name": "杭州由莱科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "47",
+      "name": "深圳/浙江妙界健康科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "48A",
+      "name": "深圳市益美生物科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "与另一编号名称重复；保留原始记录"
+    },
+    {
+      "original_id": "48B",
+      "name": "华为终端有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "截图中编号48重复出现；原样保留"
+    },
+    {
+      "original_id": "49",
+      "name": "荣耀终端有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "50",
+      "name": "欧姆龙健康医疗（中国）有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    },
+    {
+      "original_id": "51",
+      "name": "厦门乐范健康科技有限公司",
+      "region": "中国/截图原始名单",
+      "status": "原始名单保留；逐家核验中",
+      "category": "待评估",
+      "note": "原始截图名称，不代表法律主体已核实"
+    }
+  ],
+  "overseas_discovery_candidates": [
+    {
+      "name": "FUJIIRYOKI",
+      "region": "日本",
+      "scope": "按摩椅、按摩器",
+      "url": "https://fujiiryokiglobal.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "官网产品目录可见按摩椅及HM190筋膜枪；品牌权属另见官方全球网络页。"
+    },
+    {
+      "name": "Family Inada",
+      "region": "日本",
+      "scope": "按摩椅",
+      "url": "https://family-inada.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "海外品牌候选；需逐型号核验产品和法律主体。"
+    },
+    {
+      "name": "Human Touch",
+      "region": "美国",
+      "scope": "按摩椅、零重力座椅",
+      "url": "https://www.humantouch.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "官网展示Super Novo、ROVE等按摩椅系列。"
+    },
+    {
+      "name": "LURACO",
+      "region": "美国",
+      "scope": "按摩椅",
+      "url": "https://luracochairs.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "候选品牌；需继续核对产品型号、公司主体及技术资料。"
+    },
+    {
+      "name": "Osaki",
+      "region": "美国市场",
+      "scope": "按摩椅",
+      "url": "https://osakimassagechair.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "候选品牌；区分品牌、零售运营主体和制造商。"
+    },
+    {
+      "name": "Infinity Massage Chairs",
+      "region": "美国",
+      "scope": "按摩椅",
+      "url": "https://infinitymassagechairs.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "候选品牌；需逐型号核验。"
+    },
+    {
+      "name": "Kahuna",
+      "region": "美国市场",
+      "scope": "按摩椅",
+      "url": "https://kahunachair.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "候选品牌；法律主体及制造关系待核验。"
+    },
+    {
+      "name": "Titan",
+      "region": "美国市场",
+      "scope": "按摩椅",
+      "url": "https://www.titanchair.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "候选品牌；需核对品牌与渠道主体。"
+    },
+    {
+      "name": "Cozzia",
+      "region": "美国",
+      "scope": "按摩椅、按摩设备",
+      "url": "https://www.cozzia.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "候选品牌；需核对具体产品线和集团关系。"
+    },
+    {
+      "name": "BODYFRIEND",
+      "region": "韩国",
+      "scope": "按摩椅、按摩机器人",
+      "url": "https://www.bodyfriend.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "重点跟踪按摩机器人、机械执行机构及AI相关产品。"
+    },
+    {
+      "name": "CERAGEM",
+      "region": "韩国",
+      "scope": "温热理疗床、按摩及健康设备",
+      "url": "https://www.ceragem.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "重点跟踪热疗结构、床式设备及健康产品。"
+    },
+    {
+      "name": "COWAY",
+      "region": "韩国",
+      "scope": "健康家电、功能家具及按摩产品",
+      "url": "https://www.coway.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "需核对具体按摩产品线，避免将全集团产品均归为按摩竞品。"
+    },
+    {
+      "name": "CUCKOO",
+      "region": "韩国",
+      "scope": "按摩椅及健康家电",
+      "url": "https://www.cuckoo.co.kr/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "品牌候选；具体产品及专利主体待逐项核验。"
+    },
+    {
+      "name": "Therabody / Theragun",
+      "region": "美国",
+      "scope": "筋膜枪、可穿戴按摩及恢复设备",
+      "url": "https://www.therabody.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "官网有Theragun及Therm系列；重点跟踪多模态与穿戴式按摩。"
+    },
+    {
+      "name": "Hyperice",
+      "region": "美国",
+      "scope": "筋膜枪、冷热疗及运动恢复",
+      "url": "https://hyperice.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "官网产品覆盖Hypervolt等恢复设备。"
+    },
+    {
+      "name": "HoMedics",
+      "region": "美国",
+      "scope": "家用按摩及个人健康设备",
+      "url": "https://www.homedics.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "候选品牌；需核对各区域产品线。"
+    },
+    {
+      "name": "Beurer",
+      "region": "德国",
+      "scope": "家用健康设备、按摩及热疗",
+      "url": "https://www.beurer.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "候选品牌；需核对按摩产品型号。"
+    },
+    {
+      "name": "medisana",
+      "region": "德国",
+      "scope": "按摩及健康监测设备",
+      "url": "https://www.medisana.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "候选品牌；需区分品牌和集团归属。"
+    },
+    {
+      "name": "BLACKROLL",
+      "region": "德国",
+      "scope": "筋膜放松、运动恢复工具",
+      "url": "https://blackroll.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "关联/技术对标，不直接等同电动按摩仪竞品。"
+    },
+    {
+      "name": "Compex",
+      "region": "瑞士/美国市场",
+      "scope": "肌肉刺激及运动恢复",
+      "url": "https://www.compex.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "技术对标；电刺激产品须与机械按摩品类分开。"
+    },
+    {
+      "name": "Ekrin Athletics",
+      "region": "美国",
+      "scope": "筋膜枪",
+      "url": "https://ekrinathletics.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "消费级筋膜枪候选；可比较人体工学、重量和噪声。"
+    },
+    {
+      "name": "RENPHO",
+      "region": "美国市场",
+      "scope": "筋膜枪、眼部及足部按摩",
+      "url": "https://renpho.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "品牌候选；需核对不同地区经营主体。"
+    },
+    {
+      "name": "HYDRAGUN",
+      "region": "新加坡",
+      "scope": "筋膜枪及运动恢复",
+      "url": "https://www.hydragun.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "区域品牌候选；核验实际产品和运营主体。"
+    }
+  ],
+  "governance": {
+    "domestic_source": "用户提供的原始截图；按原文保留",
+    "count_note": "截图可见52条记录，含重复名称及重复编号；不静默去重或改写。正式企业实体数量须经主体核验后确定。",
+    "overseas_note": "海外名单为主动发现候选池，不能把候选状态等同于逐家核验完成。分类为初步标签，须以官方产品和企业资料逐项确认。",
+    "rules": [
+      "原始名称与标准法律主体分开记录",
+      "企业、品牌、集团、渠道商和制造商分开识别",
+      "A直接竞品、B关联企业、C技术对标、D渠道及应用场景分类可多选但需证据",
+      "低相关或排除必须保留原因和审核记录",
+      "每周主动发现名单外新企业，不以本名单为封闭边界"
+    ]
+  }
+}
