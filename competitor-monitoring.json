@@ -270,7 +270,6 @@
       ],
       "evidence_sources": [
         "https://www.pgg.cn/",
-        "https://www.pgg.cn/brand.html",
         "https://www.cqn.com.cn/ms/content/2023-09/08/content_8977945.htm"
       ],
       "verification_note": "PGG官网明确说明品牌隶属深圳市大头人实业有限公司，产品导航及推荐产品覆盖护膝、揉腹、腰颈、眼部、肩颈、腰部等按摩仪；官网披露仿生指压震动、十指揉捏、气囊及TENS/EMS等技术名称，均属于厂商自述，结构与性能需拆机/实验验证。中国质量新闻网转载的广州市市场监管抽查结果列出深圳市大头人实业有限公司生产的PGG折叠便携式颈椎按摩仪D18A；另一国家监督抽查结果列出M1智能揉捏按摩仪。产品线及企业关联证据充分，具体型号参数与当前在售状态仍需逐型号核对。"
@@ -446,26 +445,9 @@
       "original_id": "27",
       "name": "深圳市科普菲健康科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "行业展会产品目录与招聘平台产品线线索已找到；企业官网/官方店铺关系待核（2026-12-15）",
+      "status": "与原始编号17为同一标准化企业主体；完整证据与产品型号见ID17，本条保留原始编号、不重复存储证据（2026-12-15）",
       "category": "A｜直接竞品候选（护膝/肩周/腰带/空气波按摩）；官方主体与渠道证据待补",
-      "note": "与原始编号17同名；保留原始记录，共用同一标准化主体核验结论",
-      "verification_date": "2026-12-15",
-      "evidence_sources": [
-        "https://m.zhipin.com/companys/ab6f43e70347ffe503J609S5ElU~.html",
-        "https://www.silverindustry.cn/exhibitor/1126",
-        "https://www.silverindustry.cn/exhibition/product/5087",
-        "https://www.silverindustry.cn/exhibition/product/5088",
-        "https://www.silverindustry.cn/exhibition/product/5086",
-        "https://www.silverindustry.cn/exhibition/product/5089"
-      ],
-      "verified_product_examples": [
-        "科普菲4.0膝盖按摩仪（招聘平台产品介绍）",
-        "热灸支撑护腕、智能护膝仪K09/K13、热灸肩周仪S01（展会目录）",
-        "热灸按摩腰带W14S/W15S（展会目录）",
-        "空气波腿部按摩器Leg12（展会目录）",
-        "空气波压力治疗仪（展会目录）"
-      ],
-      "verification_note": "BOSS直聘企业招聘页将科普菲品牌及膝部按摩仪、腕部热灸产品、热灸护腰带、热灸肩周仪和空气波理疗仪与该公司关联；中国老博会展商页以深圳市科普菲健康科技有限公司为展商，列出K09/K13、S01、W14S/W15S、Leg12及空气波压力治疗仪等产品。上述属于第三方招聘/展会平台记录，能够支持其为按摩产品竞品候选，但尚未找到企业官网产品目录或可确认法律运营主体的官方旗舰店页面；参数和产品量产/在售状态仍需原厂资料核验。原始编号17与27为同名重复记录，保留两条并共用同一主体核验结论，不重复计数。"
+      "note": "与原始编号17同名重复；保留原始记录，引用ID17核验结果"
     },
     {
       "original_id": "28",
@@ -490,7 +472,6 @@
       "verification_date": "2026-12-15",
       "official_product_source": "https://www.manwahholdings.com/",
       "evidence_sources": [
-        "https://www.manwahholdings.com/",
         "https://www.cheersofa.com/",
         "https://www.unboxnow.cn/brand/lyre5q"
       ],
@@ -529,7 +510,6 @@
       "verification_date": "2026-12-15",
       "official_product_source": "https://www.derucci.com/sleep",
       "evidence_sources": [
-        "https://www.derucci.com/sleep",
         "https://www.derucci.com/news/info.html?id=674"
       ],
       "verified_product_examples": [
