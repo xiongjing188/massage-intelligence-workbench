@@ -39,17 +39,43 @@
       "original_id": "3",
       "name": "温州适宜科技有限责任公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "品牌官网入口与公开产品目录线索已找到；官方主体/型号关系待进一步核验（2026-12-15）",
+      "category": "A｜直接竞品（颈部/腰部按摩设备）；证据等级待补强",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.jeeback.com/",
+      "evidence_sources": [
+        "https://www.jd.com/brand/73742cdc189fdf1bc79.html",
+        "https://www.maigoo.com/company/691098.html"
+      ],
+      "verified_product_examples": [
+        "脊安适 Jeeback 颈部按摩器（G20、K1/K1 PRO、G6系列等公开渠道型号）",
+        "脊安适腰部按摩器/按摩靠垫",
+        "脊安适筋膜枪、腿部按摩器、眼部按摩器"
+      ],
+      "verification_note": "企业信息目录将jeeback.com列为温州适宜科技官网，并将脊安适Jeeback列为旗下品牌；京东品牌商品目录可见颈部、腰部、腿部及眼部按摩产品和G20、K1/K1 PRO、G6等型号。但本轮未成功直接读取官网产品目录，京东品牌聚合页不等同于官方旗舰店证明；型号在售状态、产品制造主体和官网页面对应关系仍需进一步核实。"
     },
     {
       "original_id": "4",
       "name": "佛山市凉介智能科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "第三方品牌目录发现产品线证据；官方来源待核（2026-12-15）",
+      "category": "A｜直接竞品（肩颈/腰部按摩器）；暂定",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "evidence_sources": [
+        "https://mip.chinapp.com/pinpai/364182.html",
+        "https://www.fs0757.com/home/article/view/id/200877.html",
+        "https://m.zhipin.com/companys/64129fb4be2facd71HV42di-EFI~.html"
+      ],
+      "verified_product_examples": [
+        "凉介 CVIKOD 仿生揉捏颈椎按摩枕",
+        "斜方肌肩颈按摩仪",
+        "腰部热敷按摩靠垫",
+        "头部/头皮按摩器",
+        "便携车载按摩枕"
+      ],
+      "verification_note": "品牌网第三方品牌页将凉介CVIKOD关联至佛山市凉介智能科技有限公司，并列出上述按摩产品；佛山本地企业信息页及招聘平台资料显示其经营范围含按摩仪器/家用电器研发制造。但目前未找到企业官网产品目录或可确认的官方旗舰店页面，第三方品牌介绍中的仿生按摩结构、专利支撑与性能描述均未独立核验；暂按直接竞品候选，不将宣传技术描述作为事实。"
     },
     {
       "original_id": "5",
@@ -127,25 +153,59 @@
       "original_id": "10",
       "name": "浙江苏泊尔股份有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "京东品牌个人护理旗舰店产品目录初筛（2026-12-15）；法律主体关系待核",
+      "category": "A｜直接竞品（肩颈/腰部按摩器、足疗设备）",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://mall.jd.com/index-15968166.html",
+      "verified_product_examples": [
+        "苏泊尔肩颈按摩仪（16D软胶按摩头/仿人手揉捏款）",
+        "苏泊尔腰部按摩仪/按摩靠垫",
+        "苏泊尔电动经络刷/揉腹按摩仪",
+        "苏泊尔按摩足浴桶"
+      ],
+      "verification_note": "京东“苏泊尔个人护理旗舰店”页面展示肩颈按摩仪、腰部按摩仪、新型按摩仪等分类及具体商品；可作为苏泊尔品牌按摩产品线和渠道上架证据。页面未展示清晰的型号编码，且店铺运营主体与浙江苏泊尔股份有限公司的法律关系尚未从企业官方披露核实，故不据此认定全部商品由该上市公司制造。"
     },
     {
       "original_id": "11",
       "name": "奥克斯集团有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "京东奥克斯健康按摩仪/按摩椅旗舰店产品目录初筛（2026-12-15）；法律主体关系待核",
+      "category": "A｜直接竞品（按摩椅及多品类按摩器）",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://mall.jd.com/view_search-2429385-0-99-1-24-1.html",
+      "evidence_sources": [
+        "https://mall.jd.com/view_search-1823360-18921860-99-1-20-1.html",
+        "https://mall.jd.com/index-11138716.html"
+      ],
+      "verified_product_examples": [
+        "颈椎按摩器：807、967、909、989、SP02、DZ69系列",
+        "全身按摩坐躺垫：12D-4628、12D-5638、GL-36等",
+        "筋膜枪：P10B系列",
+        "按摩椅：1701、17L、Q6、4416B等商品系列",
+        "腿足/膝部/手部/眼部按摩设备"
+      ],
+      "verification_note": "京东奥克斯健康按摩仪旗舰店和奥克斯按摩椅京东自营旗舰店页面展示颈椎按摩、按摩坐躺垫、筋膜枪、按摩椅及腿足等品类，并列出部分商品型号。证据支持奥克斯品牌渠道存在广泛按摩产品；京东店铺页面并不能单独证明奥克斯集团有限公司是制造商或店铺法律运营主体，型号名称也需后续说明书/产品页核验。"
     },
     {
       "original_id": "12",
       "name": "广东摩法电子商务有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "公司业务资料与按摩腰带专利公开文本已找到；量产产品目录待核（2026-12-15）",
+      "category": "A｜直接竞品候选（按摩腰带/按摩椅）；待商业产品证据补齐",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "evidence_sources": [
+        "https://job.zhku.edu.cn/web/index/company-info?id=61825",
+        "https://patents.google.com/patent/CN115903570A/zh",
+        "https://patentimages.storage.googleapis.com/3b/2f/58/4ec5916bb84d94/CN115903570A.pdf"
+      ],
+      "verified_product_examples": [
+        "专利公开：按摩腰带控制方法、装置及按摩腰带（CN115903570A；申请人为广东摩法电子商务有限公司）",
+        "企业招聘资料称其运营Westinghouse与NOFA按摩椅、颈部按摩仪等品类（非官方企业声明）"
+      ],
+      "verification_note": "仲恺农业工程学院就业平台企业介绍称广东摩法电子商务有限公司运营Westinghouse和NOFA品牌，主营按摩椅、颈部按摩仪；另有CN115903570A公开文本，申请人为该公司，涉及气囊、加热片和马达等按摩腰带部件的控制方法。专利公开证明其有相关专利申请活动，不等同于专利法律状态或产品量产验证；公司产品线描述来自高校就业信息页而非企业官网，仍需官网/官方店铺及专利局案卷复核。"
     },
     {
       "original_id": "13",
