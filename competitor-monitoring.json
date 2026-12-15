@@ -62,9 +62,16 @@
       "original_id": "8",
       "name": "松下电器（中国）有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "official_product_source": "https://consumer.panasonic.cn/product/beauty-health/massager/massager-chair_2/",
+      "verified_product_examples": [
+        "EP-MA06",
+        "EP-MA70",
+        "EP-MA100K492"
+      ],
+      "verification_note": "松下中国官方产品目录列出多款按摩椅，包含振动按摩机芯、4D温感机芯、智能体型检测等功能描述；仅确认产品线存在，具体型号参数仍需说明书逐项核验。"
     },
     {
       "original_id": "9",
@@ -110,17 +117,34 @@
       "original_id": "14",
       "name": "大东电机工业株式会社",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "official_product_source": "https://daito-thrive.co.jp/products/",
+      "verified_product_examples": [
+        "CHD-9300",
+        "CHD-9308",
+        "MD-8686",
+        "MD-520"
+      ],
+      "verification_note": "大东电机THRIVE官方产品目录包含按摩椅、按摩座垫、足部及手持按摩器等具体型号；公司主体与品牌关系仍需结合公司官方资料核实。"
     },
     {
       "original_id": "15",
       "name": "奥佳华智能健康科技集团股份有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "official_product_source": "https://www.ogawa.com.cn/product.html",
+      "verified_product_examples": [
+        "御手温感大师椅",
+        "摩行者升级版",
+        "ZY-B300按摩坐垫",
+        "ZY-J300按摩披肩",
+        "ZY-E200眼部按摩器"
+      ],
+      "verification_note": "奥佳华官网产品阵营列出按摩椅、按摩坐垫、按摩披肩、眼部及足部按摩器等多个品类；部分型号与功能已在官网展示。具体参数仍需对应说明书核验。"
     },
     {
       "original_id": "16",
@@ -665,6 +689,7 @@
       "A直接竞品、B关联企业、C技术对标、D渠道及应用场景分类可多选但需证据",
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
-    ]
+    ],
+    "classification_progress": "3/52 domestic original records have verified direct-competitor product-line evidence; remaining 49 remain pending. This is not a full legal-entity audit."
   }
 }
