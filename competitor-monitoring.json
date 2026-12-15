@@ -91,9 +91,12 @@
       "verified_product_examples": [
         "EP-MA06",
         "EP-MA70",
-        "EP-MA100K492"
+        "EP-MA100K492",
+        "北美官方目录：Real Pro Ultra系列（EP-MAJ7等）",
+        "北美官方保修型号清单：EP-MA70、EP-MA73、EP30007、EP30005",
+        "2026年官方新品信息：EP-MAN2-C/H/K（REALPRO AI）"
       ],
-      "verification_note": "松下中国官方产品目录列出多款按摩椅，包含振动按摩机芯、4D温感机芯、智能体型检测等功能描述；仅确认产品线存在，具体型号参数仍需说明书逐项核验。"
+      "verification_note": "松下中国官方产品目录列出多款按摩椅，包含振动按摩机芯、4D温感机芯、智能体型检测等功能描述；仅确认产品线存在，具体型号参数仍需说明书逐项核验。 补充核对北美官方按摩椅目录、保修型号清单及2026年EP-MAN2产品信息；不同地区型号不能直接视为中国市场在售型号。EP-MAN2官方介绍称其可感知身体形态与僵硬区域并调整按摩压力，属于厂商功能描述，尚非独立性能验证。"
     },
     {
       "original_id": "9",
@@ -767,9 +770,23 @@
       "region": "美国",
       "scope": "家用按摩及个人健康设备",
       "url": "https://www.homedics.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "候选品牌；需核对各区域产品线。"
+      "status": "官方按摩产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "候选品牌；需核对各区域产品线。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.homedics.com/collections/massagers",
+      "verified_product_examples": [
+        "Ultra Slim Shiatsu Massage Cushion with Heat",
+        "Pro Therapy Vibration Neck Massager with Soothing Heat",
+        "Shiatsu Elite II Massage Cushion",
+        "ModMassage Shiatsu + Air Foot Massager",
+        "Total Recline Shiatsu Massage Cushion",
+        "Deluxe Foot & Calf Massager with Heat",
+        "Shiatsu Air 2.0 Foot Massager with Heat",
+        "Therapist Select Prime Percussion Massager",
+        "Deep Rhythmic Neck Massager"
+      ],
+      "verification_note": "HoMedics官方按摩产品集合页列出46项按摩及热冷疗商品，覆盖颈部、背部、足部、按摩坐垫、手持冲击及运动恢复；其按摩分类页另列具体商品。目录中存在售罄商品，不能将目录出现等同于当前可购买；本记录确认产品线，法律运营主体及各型号参数仍需逐项核实。"
     },
     {
       "name": "Beurer",
@@ -926,6 +943,6 @@
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
     ],
-    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence. Overseas candidates with official product-line evidence: 13/27, including three additional brands verified on 2026-12-15 (Beurer, medisana, RENPHO). Product-line screening is not full legal-entity, technology, patent, market, or A/B/C/D classification verification."
+    "classification_progress": "Domestic: 9/52 original records have official product-line or official-store screening evidence; Panasonic ID8 has additional region-specific model evidence. Overseas: 14/27 candidates have official product-line evidence after HoMedics was verified. Product-line screening is not full legal-entity, technology, patent, market, or A/B/C/D classification verification."
   }
 }
