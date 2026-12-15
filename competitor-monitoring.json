@@ -607,41 +607,96 @@
       "original_id": "37",
       "name": "OPPO广东移动通信有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方智能生态目录已核验；未发现按摩设备产品线（2026-12-15）",
+      "category": "C｜技术对标（智能穿戴、运动健康与终端生态）；非按摩产品直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.oppo.com/cn/intelligent-ecosystem/",
+      "evidence_sources": [
+        "https://www.oppo.com/cn/intelligent-ecosystem/"
+      ],
+      "verified_product_examples": [
+        "OPPO Watch系列智能手表（运动记录、健康与通知功能）",
+        "OPPO手机、平板及耳机生态产品"
+      ],
+      "verification_note": "OPPO官方智能生态页面展示手机、平板、智能手表、耳机及运动健康场景，当前页面未发现消费级按摩设备产品线。因此不列A类直接竞品，归入C类技术对标，后续可跟踪其可穿戴传感、健康数据、运动状态感知及多设备交互能力。该结论仅表示本轮官方生态目录未发现按摩产品，不代表OPPO全部业务绝对不存在相关合作或未公开项目。法律主体与OPPO品牌的运营关系仍应以企业登记/官方披露核验。"
     },
     {
       "original_id": "38",
       "name": "北京济安堂健康管理有限公司（安颈）",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "本轮未找到可归属该法律主体的可靠品牌/按摩产品证据（2026-12-15）",
+      "category": "待评估｜主体与品牌关系未证实",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "verification_note": "以“北京济安堂健康管理有限公司”“安颈”及按摩仪/按摩器/颈部按摩等组合检索，未获得可回查的企业官网、官方产品目录、官方旗舰店或可确认的具体型号证据。暂不把其他同名“安颈”商品或商标归入该公司；保留原始记录，需补充统一社会信用代码、品牌官网或产品包装/说明书等主体线索后再核验。"
     },
     {
       "original_id": "39",
       "name": "星卫士",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "品牌官网与应用分发信息已核验；未发现按摩设备产品线（2026-12-15）",
+      "category": "C｜技术对标（可穿戴健康监测、健康数据分析与风险提醒）；非按摩产品直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.fuyunhealth.com/",
+      "evidence_sources": [
+        "https://www.fuyunhealth.com/",
+        "https://www.fuyunhealth.com/detail_side.html?color=black&type=side",
+        "https://app.mi.com/details?id=com.fuyunhealth.guard",
+        "https://www.bbtnews.com.cn/2021/1111/418718.shtml"
+      ],
+      "verified_product_examples": [
+        "星卫士智能健康监测手表（心率、血压、血氧、体温等监测与提醒服务）",
+        "星卫士健康管理APP"
+      ],
+      "verification_note": "星卫士官网称其为复星旗下全资子公司产品，展示智能健康监测手表与连续监测提醒服务；小米应用商店页面列明星卫士APP开发者为上海时晖信息科技有限公司。公开报道曾记载上海复云健康科技有限公司与上海时晖信息科技有限公司在星卫士业务中的运营/开发角色。当前证据指向可穿戴健康监测与健康管理服务，未发现按摩设备产品线，故归C类技术对标而非A类直接竞品。复星旗下关联公司、品牌、APP开发者之间的完整权属/运营关系仍需以工商及正式授权文件进一步核验。"
     },
     {
       "original_id": "40",
       "name": "日本稻田",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "日本官方公司资料及中国全资销售子公司产品目录已核验；与海外候选池Family Inada为同一主体（2026-12-15）",
+      "category": "A｜直接竞品（按摩椅）；与海外候选Family Inada交叉关联，不重复计数",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.inadachina.com.cn/",
+      "evidence_sources": [
+        "https://family-inada.com/company/",
+        "https://www.inadachina.com.cn/",
+        "https://www.inadachina.com.cn/h-col-101.html",
+        "https://www.inadachina.com.cn/h-col-102.html"
+      ],
+      "verified_product_examples": [
+        "FAMILY INADA 梦幻机器人 HCP-LPN30000D",
+        "FAMILY INADA 蔚榻 HCP-VT200D"
+      ],
+      "cross_reference": "overseas_discovery_candidates: Family Inada（同一品牌/日本主体，不新增企业计数）",
+      "verification_note": "Family Inada日本公司官方资料明确公司名称为ファミリーイナダ株式会社，业务为按摩椅制造销售；中国官网上海稻纳田贸易有限公司自述为FAMILY INADA稻田公司的全资子公司，专业销售稻田按摩椅，并展示梦幻机器人HCP-LPN30000D、蔚榻HCP-VT200D等产品。国内原始名单ID40与海外候选Family Inada属于同一品牌/日本主体，保留国内原始编号并建立交叉关联，不作为新增独立竞品主体重复计数。中国销售子公司与日本制造主体的股权关系目前依据其官网自述，仍可进一步用工商档案核验。"
     },
     {
       "original_id": "41",
       "name": "飞利浦（中国）投资有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "飞利浦中国官方个人按摩器产品目录已核验；名单所列中国投资公司与各产品制造/运营主体关系待核（2026-12-15）",
+      "category": "A｜直接竞品（飞利浦品牌多品类按摩设备）；中国法律主体/制造关系待核",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.philips.com.cn/c-m-hs/fitness-and-massager/personal-massagers/all",
+      "evidence_sources": [
+        "https://www.philips.com.cn/c-m-hs/fitness-and-massager/personal-massagers/all",
+        "https://philipsamq.jd.com/"
+      ],
+      "verified_product_examples": [
+        "按摩腰带 PPM3214BPP/93",
+        "颈部按摩器 PPM3107NDG/93、PPM3107NGN/93",
+        "眼部按摩器 PPM5204ERD/93、PPM7105EDG/93",
+        "足部SPA按摩器 PPM3218FWT/93、PPM3222FWT/93",
+        "按摩枪 PPM3602GPP/93",
+        "腰背按摩仪 PPM5704BLY/93",
+        "足部按摩器 PPM5504FLY/93"
+      ],
+      "verification_note": "飞利浦中国官网“个人按摩器”目录显示109项结果，当前可见产品覆盖按摩腰带、颈部按摩器、眼部按摩器、足部SPA按摩器、按摩枪、腰背按摩仪等；飞利浦健康按摩仪京东自营旗舰店目录另列肩颈、腰部、筋膜枪、膝部及全身多部位按摩产品。足以确认飞利浦品牌在中国市场具有多品类消费级按摩设备产品线，列A类直接竞品。官网品牌产品目录与京东店铺不能单独证明所有产品均由“飞利浦（中国）投资有限公司”制造或运营，制造商、进口商、品牌授权及店铺法律主体仍需逐型号核验。"
     },
     {
       "original_id": "42",
