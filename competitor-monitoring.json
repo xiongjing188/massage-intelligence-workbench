@@ -526,18 +526,42 @@
       "region": "日本",
       "scope": "按摩椅",
       "url": "https://family-inada.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "海外品牌候选；需逐型号核验产品和法律主体。"
+      "status": "官网产品目录与具体型号页已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "海外品牌候选；需逐型号核验产品和法律主体。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.inada.com.hk/en/product/",
+      "verified_product_examples": [
+        "D.CORE 2 DC-200HK",
+        "THERAPINA ROBO HCP-LPN30000D HK",
+        "I-FIT PRO HCP-3206D HK",
+        "I-FIT HCP-6208D HK",
+        "CALABO HCP-AIC100D",
+        "VITA HCP-VT200D"
+      ],
+      "verification_note": "FAMILY INADA官网产品目录列出六个按摩椅系列/型号；D.CORE 2具体型号页披露10按摩手、SL长轨、体型感知定位、气囊等产品结构与规格。当前核验基于香港官方品牌网站，产品在售地区与日本制造主体的法律关系仍需进一步核对。"
     },
     {
       "name": "Human Touch",
       "region": "美国",
       "scope": "按摩椅、零重力座椅",
       "url": "https://www.humantouch.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "官网展示Super Novo、ROVE等按摩椅系列。"
+      "status": "官网产品目录与官方支持型号清单已核验（2026-12-15）",
+      "category": "A｜直接竞品；C｜零重力座椅与人体工学技术对标",
+      "note": "官网展示Super Novo、ROVE等按摩椅系列。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.humantouch.com/collections/massage-chairs",
+      "verified_product_examples": [
+        "Super Novo X",
+        "Super Novo 3.0",
+        "Super Novo 2.0",
+        "Novo Flex",
+        "WholeBody ROVE",
+        "WholeBody 7.1",
+        "WholeBody 8.0",
+        "WholeBody 5.1"
+      ],
+      "verification_note": "Human Touch官网按摩椅目录列出当前产品及系列，官方使用维护手册页另列Ascent、WholeBody、iJOY等大量型号；产品页披露HT Flex S/L Track、足小腿按摩、零重力及程序控制等特征。型号清单与在售目录分开处理，未将历史型号一律视为当前在售。"
     },
     {
       "name": "LURACO",
@@ -813,6 +837,6 @@
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
     ],
-    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence (including 8 with official company/brand product catalog evidence and 1 with official-store evidence; Xiaomi brand evidence does not establish all screenshot legal entities). Overseas candidates with official product-line evidence: 4/27. Official-store evidence is explicitly distinguished from official corporate/brand website evidence."
+    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence (including 8 with official company/brand product catalog evidence and 1 with official-store evidence; Xiaomi brand evidence does not establish all screenshot legal entities). Overseas candidates with official product-line evidence: 6/27. Official-store evidence is explicitly distinguished from official corporate/brand website evidence."
   }
 }
