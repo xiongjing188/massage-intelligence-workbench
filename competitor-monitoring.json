@@ -606,9 +606,19 @@
       "region": "美国市场",
       "scope": "按摩椅",
       "url": "https://osakimassagechair.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "候选品牌；区分品牌、零售运营主体和制造商。"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "官方目录已见按摩椅、按摩枪及便携按摩器；品牌、零售运营主体和制造商不混为一体。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://osakimassagechair.com/collections/all",
+      "verified_product_examples": [
+        "OS-Pro DuoMax SE 4D+4D",
+        "AmaMedic Hilux 4D",
+        "AmaMedic Otamic Massage Wave Gun V",
+        "AmaMedic Q7",
+        "AmaMedic Neck Tens Massager"
+      ],
+      "verification_note": "Osaki官方商城目录列出按摩椅及AmaMedic按摩产品；具体商品页/集合页披露4D按摩机构、SL导轨、全身气囊压缩、按摩枪等产品。目录同时存在售罄商品，已售罄型号不等同当前在售。网站品牌目录还并列Osaki、Titan及AmaMedic等品牌，需将品牌、零售运营主体与制造商关系分开核实。"
     },
     {
       "name": "Infinity Massage Chairs",
@@ -662,18 +672,47 @@
       "region": "美国市场",
       "scope": "按摩椅",
       "url": "https://www.titanchair.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "候选品牌；需核对品牌与渠道主体。"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "官网将Titan与Osaki、AmaMedic品牌并列，必须拆分品牌归属和运营主体。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://titanchair.com/collections/portable-massagers",
+      "verified_product_examples": [
+        "Osaki KneeMedic Pad",
+        "AmaMedic AM-8503 Gua Sha Scraping Massager",
+        "AM 50181 Sonic Vibration Foot Massager",
+        "OS303 Eye Massager",
+        "AM-206 4 head Massage Gun",
+        "Osaki ATOM Mini Massage Gun"
+      ],
+      "verification_note": "Titan官方商城便携按摩产品集合页列出膝部按摩垫、刮痧按摩器、足部振动按摩器、眼部按摩器和按摩枪等产品。页面标题同时标注Osaki、Titan及AmaMedic品牌；本轮仅确认其官方销售目录存在相关产品，未据此认定Titan为产品制造商或所有品牌的法律主体。"
     },
     {
       "name": "Cozzia",
       "region": "美国",
       "scope": "按摩椅、按摩设备",
       "url": "https://www.cozzia.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "候选品牌；需核对具体产品线和集团关系。"
+      "status": "官方产品目录与型号比较页已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "优先关注压力传感器闭环、体型扫描、气囊布局和按摩机构结构，厂商宣传功能需独立验证。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://cozzia.com/pages/compare",
+      "verified_product_examples": [
+        "Quantum CZ-800",
+        "Qi XE Pro Duo CZ-718",
+        "Qi XE Pro CZ-716",
+        "Qi SE Duo CZ-712",
+        "Qi SE CZ-711",
+        "Zen 3D Pro CZ-681",
+        "Zen Duo CZ-650",
+        "Zen 2 CZ-645",
+        "Fusion Pro CZ-390",
+        "Bliss ProFlex CZ-335",
+        "CZ-331",
+        "CZ-330",
+        "CZ-105"
+      ],
+      "verification_note": "Cozzia官方比较页列出按摩椅产品与型号，并披露部分机型的按摩机构、体型扫描、气囊、热疗及脚部滚轮等信息。Quantum CZ-800官方产品页宣称采用27个压力传感器实时监测和调整按摩压力、73个气囊及Chair Doctor生物传感器功能；这些均为厂商描述，不能视为独立性能验证。官方手册页同时包含历史型号，需区分当前产品与历史型号。"
     },
     {
       "name": "BODYFRIEND",
@@ -702,9 +741,16 @@
       "region": "韩国",
       "scope": "温热理疗床、按摩及健康设备",
       "url": "https://www.ceragem.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "重点跟踪热疗结构、床式设备及健康产品。"
+      "status": "官方产品资料已核验（2026-12-15）",
+      "category": "A｜直接竞品（热疗/按摩床式设备）；B｜健康与康复场景关联",
+      "note": "关注床式热疗、身体曲线适配、区域化按摩及气囊辅助结构；产品用途与合规范围逐型号确认。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://malaysia.ceragem.com/M2",
+      "verified_product_examples": [
+        "PAUSE M2",
+        "CGM MCB-1201 Automatic Thermal Massager"
+      ],
+      "verification_note": "CERAGEM官方区域产品页介绍PAUSE M2，披露SL框架、加热/振动、揉捏/敲击及腰骨盆气囊功能；官方说明书披露CGM MCB-1201自动热按摩器的规格、身体感知身高范围及制造商CERAGEM CO., LTD.。产品定位和用途按具体型号分别记录，不将热疗床等同普通按摩椅。"
     },
     {
       "name": "COWAY",
