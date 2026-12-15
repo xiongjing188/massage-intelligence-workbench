@@ -813,6 +813,6 @@
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
     ],
-    "classification_progress": "10/52 domestic original records have official product-line or official-store screening evidence (including 8 with official company/brand product catalog evidence; Xiaomi product brand evidence does not establish all screenshot legal entities). Overseas candidates with official product-line evidence: 4/27. Official-store evidence is explicitly distinguished from official corporate website evidence."
+    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence (including 8 with official company/brand product catalog evidence and 1 with official-store evidence; Xiaomi brand evidence does not establish all screenshot legal entities). Overseas candidates with official product-line evidence: 4/27. Official-store evidence is explicitly distinguished from official corporate/brand website evidence."
   }
 }
