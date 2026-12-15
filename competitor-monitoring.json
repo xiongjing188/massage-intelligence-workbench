@@ -626,6 +626,33 @@
       "status": "海外主动发现候选｜逐家核验中",
       "category": "A直接竞品/ B关联企业（暂定）",
       "note": "区域品牌候选；核验实际产品和运营主体。"
+    },
+    {
+      "name": "AGARO",
+      "region": "印度",
+      "scope": "按摩枪及个人护理设备",
+      "url": "https://agarolifestyle.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品（暂定）",
+      "note": "印度市场候选；需核对具体按摩型号、品牌运营主体及制造关系。"
+    },
+    {
+      "name": "beatXP",
+      "region": "印度",
+      "scope": "按摩枪、健身及恢复产品",
+      "url": "https://www.beatxp.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "印度市场候选；需核对具体按摩产品线及产品证据。"
+    },
+    {
+      "name": "Caresmith",
+      "region": "印度",
+      "scope": "按摩及个人健康设备",
+      "url": "https://caresmith.com/",
+      "status": "海外主动发现候选｜逐家核验中",
+      "category": "A直接竞品/ B关联企业（暂定）",
+      "note": "印度市场候选；需逐型号核验按摩产品和运营主体。"
     }
   ],
   "governance": {
