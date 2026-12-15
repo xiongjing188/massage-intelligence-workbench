@@ -11,6 +11,8 @@ on:
       - "scripts/patent_discovery.py"
       - "voc-import.csv"
       - "company-watchlist.csv"
+      - "competitor-monitoring.json"
+      - "Agent任务说明书_V1.0_国内外全覆盖修订版.md"
       - "official-source-policy.md"
   schedule:
     # 09:00 every Monday in Singapore (UTC+8) = 01:00 UTC Monday.
