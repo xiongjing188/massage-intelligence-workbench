@@ -18,10 +18,11 @@ main{min-width:0}header{background:linear-gradient(105deg,#143766,#285d9e);color
 .searchbar{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:14px;margin:8px 0 14px}
 footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 @media(max-width:1100px){.stats{grid-template-columns:repeat(4,1fr)}}
+#competitor-stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0}#competitor-filters{margin:10px 0}#competitor-filters button{border:0;cursor:pointer;padding:7px 12px}@media(max-width:760px){#competitor-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.shell{display:block}aside{position:relative;height:auto;padding:10px;border:0}.brand{padding:5px 8px 10px}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;width:auto}header{padding:20px;display:block}.header-meta{text-align:left;margin-top:8px}.stats{grid-template-columns:repeat(2,1fr)}.metric-grid,.two-col{grid-template-columns:1fr}.content{padding:14px}}
 </style></head>
 <body><div class="shell"><aside><div class="brand">🌐 全球按摩仪<br>行业情报网</div><nav class="nav">
-<button class="active" data-page="dashboard">⌂　首页</button><button data-page="intel">▤　情报资料</button><button data-page="cross-industry">⇄　跨行业技术成果</button></nav></aside>
+<button class="active" data-page="dashboard">⌂　首页</button><button data-page="intel">▤　情报资料</button><button data-page="cross-industry">⇄　跨行业技术成果</button><button data-page="competitors">◎　全球竞品监测</button><button data-page="standard">▣　执行标准</button></nav></aside>
 <main><header><div><h1>全球按摩仪行业技术与市场情报网</h1><p>全球市场、产品、科研、专利与跨行业技术成果</p></div><div class="header-meta">全球情报研究平台｜V3.8<br>数据基线：多语种原始来源审计版｜自动检索：每周一 09:00（新加坡时间）</div></header>
 <div class="content">
 <section id="dashboard" class="page active">
@@ -266,7 +267,25 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <p><b>证据边界：</b>当前核验的是日本机器人学会目录和论文题录，目录本身不提供各篇完整实验结果；需逐篇打开PDF后再提取方法和数据。</p>
 <small><a href="https://www.jstage.jst.go.jp/browse/jrsj/42/9/_contents/-char/ja/" target="_blank" rel="noopener">J-STAGE日本机器人学会原始目录 ↗</a></small></div>
 </div>
-</section><footer id="refresh-status">自动检索计划：每周一 09:00（新加坡时间）｜<a href="./source-register.html" style="color:inherit;text-decoration:underline">查看数据源与采集边界 ↗</a>｜<a href="./voc.html" style="color:inherit;text-decoration:underline">用户VOC独立页 ↗</a>｜全球按摩仪行业技术与市场情报网 V3.7。</footer>
+</section><section id="competitors" class="page">
+<h2>全球竞品监测｜国内原始名单 + 海外主动发现</h2>
+<p class="muted">国内截图名单逐条保留；海外名单由平台主动发现并持续扩充。候选不等于核验完成，企业主体、品牌、渠道与制造商分别识别。</p>
+<div class="stats" id="competitor-stats"></div>
+<div class="panel"><div class="item-head"><b>企业检索与筛选</b><span class="pill">动态数据</span></div>
+<input class="searchbar" id="competitor-search" placeholder="搜索企业、品牌、国家/地区、产品或技术方向…">
+<div class="tags" id="competitor-filters"><button class="pill" data-filter="all">全部</button><button class="pill" data-filter="中国/截图原始名单">国内原始名单</button><button class="pill" data-filter="海外主动发现候选">海外候选</button></div>
+<div id="competitor-list"><p class="muted">正在读取企业监测名单…</p></div></div>
+<div class="section-note">分类口径：A直接竞品；B关联企业；C技术对标；D渠道及应用场景。分类必须有产品或技术证据。原始名称不等同于工商核验主体；重复记录保留并关联，不重复计数。</div>
+</section>
+<section id="standard" class="page">
+<h2>Agent执行标准｜V1.0（已确认）</h2>
+<div class="panel"><h3>平台任务闭环</h3><p><b>全球市场与用户需求 → 痛点 → 竞品 → 技术发现 → 原理研究 → 跨行业迁移 → 工程验证 → 研发机会。</b></p><p>研究范围不限于按摩仪；中国和海外必须同时覆盖。每周一09:00（新加坡时间）扫描七大方向。</p></div>
+<div class="panel"><h3>七大研究方向</h3><div class="tags"><span>全球市场</span><span>全球竞品</span><span>全球VOC</span><span>全球前沿技术</span><span>前沿科研与论文</span><span>全球专利</span><span>研发机会</span></div><p>每个方向同时覆盖国内外来源，记录实际扫描渠道、访问条件、成功/失败状态和核验深度。</p></div>
+<div class="panel"><h3>数据质量底线</h3><p>已核实事实、分析判断、工程假设、待核验线索分开。真实来源、原始链接、日期、核验状态必须可追溯；不编造数据、VOC、专利、论文或图片。</p></div>
+<div class="panel"><h3>研究方法与权限</h3><p>继续执行V3.0六层研究架构和七类数据库。日常搜集核验可直接执行；新增维度/字段/流程先提出方案；项目定位、架构、历史库迁移删除及核心规则变更必须确认。</p><p><a href="./Agent任务说明书_V1.0_国内外全覆盖修订版.md" target="_blank" rel="noopener">打开完整Agent任务说明书 V1.0 ↗</a>　<a href="./V3.0-研究架构与执行标准.md" target="_blank" rel="noopener">打开V3.0研究架构 ↗</a></p></div>
+<div class="panel"><h3>自动刷新状态</h3><p>计划：每周一09:00（Asia/Singapore）。自动化运行成功不等于数据采集完整；论文、专利、VOC等来源受限时必须披露原因。</p><p><a href="./weekly-refresh-status.json" target="_blank" rel="noopener">查看机器可读刷新状态 ↗</a></p></div>
+</section>
+<footer id="refresh-status">自动检索计划：每周一 09:00（新加坡时间）｜<a href="./source-register.html" style="color:inherit;text-decoration:underline">查看数据源与采集边界 ↗</a>｜<a href="./voc.html" style="color:inherit;text-decoration:underline">用户VOC独立页 ↗</a>｜全球按摩仪行业技术与市场情报网 V1.0 / V3.8。</footer>
 </div></main></div>
 <script>
 async function loadWeeklyIntelIntoDomains(){
@@ -381,6 +400,24 @@ loadWeeklyIntelIntoDomains();
     el.textContent=result+'：'+stamp+'｜本周累计新增候选 '+count+'条（'+coverage+'）｜自动源：Europe PMC官方学术数据库；新闻聚合仅作后台发现、不进入正式展示；官方专利API待凭证｜平台VOC待授权数据源｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.7';
   }catch(e){el.textContent='自动检索计划：每周一 09:00（新加坡时间）；尚未读取到运行状态。｜全球按摩仪行业技术与市场情报网 V3.7';}
 })();
+async function loadCompetitorMonitor(){
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const host=document.getElementById('competitor-list'); if(!host)return;
+ try{
+  const r=await fetch('./competitor-monitoring.json?ts='+Date.now(),{cache:'no-store'}); if(!r.ok)throw new Error('HTTP '+r.status);
+  const d=await r.json(); const domestic=(d.domestic_original_records||[]).map(x=>({...x,group:'中国/截图原始名单'}));
+  const overseas=(d.overseas_discovery_candidates||[]).map(x=>({...x,group:'海外主动发现候选'}));
+  const all=[...domestic,...overseas]; const stats=document.getElementById('competitor-stats');
+  stats.innerHTML='<div class="stat"><span>国内原始记录</span><strong>'+domestic.length+'</strong><span>逐条保留原始编号</span></div><div class="stat"><span>海外发现候选</span><strong>'+overseas.length+'</strong><span>持续扩充、逐家核验</span></div><div class="stat"><span>当前监测记录</span><strong>'+all.length+'</strong><span>不是已核验企业数</span></div><div class="stat"><span>更新日期</span><strong style="font-size:18px">'+esc(d.updated_at)+'</strong><span>名单版本</span></div>';
+  let filter='all'; const search=document.getElementById('competitor-search');
+  const render=()=>{const q=search.value.trim().toLowerCase(); const rows=all.filter(x=>(filter==='all'||x.group===filter)&&[x.name,x.region,x.scope,x.note,x.original_id].join(' ').toLowerCase().includes(q));
+   host.innerHTML=rows.length?rows.map(x=>'<article class="item"><div class="item-head"><b>'+(x.original_id?'原图编号 '+esc(x.original_id)+'｜':'')+esc(x.name)+'</b><span class="pill">'+esc(x.group)+'</span></div><p><b>地区/范围：</b>'+esc(x.region||'待核验')+'｜'+esc(x.scope||'待逐项核验')+'</p><p><b>状态：</b>'+esc(x.status||'候选待核验')+'｜<b>初步分类：</b>'+esc(x.category||'待评估')+'</p><p>'+esc(x.note||'需补充官方产品、主体和技术证据。')+'</p>'+(x.url?'<small><a href="'+esc(x.url)+'" target="_blank" rel="noopener">官网/产品入口 ↗</a></small>':'')+'</article>').join(''):'<p class="muted">没有匹配记录。</p>';
+  }; search.addEventListener('input',render);
+  document.querySelectorAll('#competitor-filters button').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;render();}));
+  render();
+ }catch(e){host.innerHTML='<p class="muted">企业监测名单读取失败：'+esc(e.message)+'</p>';}
+}
+loadCompetitorMonitor();
 const buttons=[...document.querySelectorAll('.nav button')];
 buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===b.dataset.page));window.scrollTo({top:0,behavior:'smooth'});}));
 document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.searchable').forEach(p=>p.style.display=p.innerText.toLowerCase().includes(q)?'':'none');});
