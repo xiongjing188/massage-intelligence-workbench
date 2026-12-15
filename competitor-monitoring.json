@@ -25,9 +25,15 @@
       "original_id": "2",
       "name": "小熊电器股份有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方品牌产品页已核验（2026-12-15）",
+      "category": "A｜直接竞品（脊椎按摩仪）；其他按摩品类待核",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.bears.com.cn/products/nurse.html",
+      "verified_product_examples": [
+        "小熊脊椎按摩仪（官网个人护理产品目录）"
+      ],
+      "verification_note": "小熊电器官网个人护理产品目录明确展示“脊椎按摩仪”，可确认其有消费级按摩设备产品线，纳入A类直接竞品初筛。当前公开页面未提供清晰型号编号及完整技术参数；需进一步核对具体型号、销售状态、产品结构和运营主体。"
     },
     {
       "original_id": "3",
@@ -49,9 +55,12 @@
       "original_id": "5",
       "name": "广东德尔玛科技股份有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官网主营品类核验；暂未发现按摩产品线证据（2026-12-15）",
+      "category": "D｜暂不纳入按摩产品直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.deerma.com/zh/deerma/info",
+      "verification_note": "德尔玛官网品牌介绍列明主营洗地机、吸尘器、扫地机器人、除螨仪、布艺清洗机、吹风机等，未见按摩器/按摩仪产品线。暂不列为A类直接竞品；保留原始名单，后续如发现官方按摩产品或相关技术业务再复核。"
     },
     {
       "original_id": "6",
@@ -757,18 +766,31 @@
       "region": "韩国",
       "scope": "健康家电、功能家具及按摩产品",
       "url": "https://www.coway.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "需核对具体按摩产品线，避免将全集团产品均归为按摩竞品。"
+      "status": "官方区域产品页已核验（2026-12-15）",
+      "category": "A｜直接竞品（按摩椅）",
+      "note": "需核对具体按摩产品线，避免将全集团产品均归为按摩竞品。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://emall.coway.com.my/product/coway-massage-chair",
+      "verified_product_examples": [
+        "COWAY Massage Chair MC-ST01B"
+      ],
+      "verification_note": "COWAY马来西亚官方商城列出按摩椅MC-ST01B，披露零重力、热疗、蓝牙音箱、USB接口等信息；官方企业产品页亦列出该型号。证据支持其按摩椅产品线，当前核验范围为马来西亚市场；不可据此推定其他地区销售情况或独立验证其功能效果。"
     },
     {
       "name": "CUCKOO",
       "region": "韩国",
       "scope": "按摩椅及健康家电",
       "url": "https://www.cuckoo.co.kr/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "品牌候选；具体产品及专利主体待逐项核验。"
+      "status": "官方区域产品页已核验（2026-12-15）",
+      "category": "A｜直接竞品（按摩椅）；与OGAWA联合产品",
+      "note": "品牌候选；具体产品及专利主体待逐项核验。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://cuckoo-malaysia.com.my/product/bespoke-massage-chair/",
+      "verified_product_examples": [
+        "CUCKOO BESPOKE Massage Chair",
+        "CUCKOO BESPOKE 2 Massage Chair"
+      ],
+      "verification_note": "CUCKOO马来西亚官方产品页披露BESPOKE及BESPOKE 2按摩椅；BESPOKE 2页面说明与OGAWA共同开发，包含智能SL导轨、6种程序、11种手法、34气囊及防碰撞传感器。应将CUCKOO品牌/销售服务与OGAWA技术合作关系分开记录，不把CUCKOO直接视为唯一制造商。"
     },
     {
       "name": "Therabody / Theragun",
@@ -974,27 +996,54 @@
       "region": "印度",
       "scope": "按摩枪及个人护理设备",
       "url": "https://agarolifestyle.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品（暂定）",
-      "note": "印度市场候选；需核对具体按摩型号、品牌运营主体及制造关系。"
+      "status": "官方按摩产品目录及具体型号页已核验（2026-12-15）",
+      "category": "A｜直接竞品（筋膜枪/气压腿部按摩器）",
+      "note": "印度市场候选；需核对具体按摩型号、品牌运营主体及制造关系。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://agarolifestyle.com/collections/massager",
+      "verified_product_examples": [
+        "Galaxy Gun Massager（SKU 34024）",
+        "Imperial Gun Massager",
+        "Ring Massager",
+        "Air Compression Leg Massager（SKU 33432）",
+        "Regal Gun Massager（SKU 34306）"
+      ],
+      "verification_note": "AGARO官方按摩产品集合页列出筋膜枪、迷你按摩枪和气压腿部按摩器，并披露部分SKU、档位、电机/电池参数。具体产品在售状态随页面变化；部分商品详情披露中国制造/进口商信息，品牌与制造主体须分开记录。"
     },
     {
       "name": "beatXP",
       "region": "印度",
       "scope": "按摩枪、健身及恢复产品",
       "url": "https://www.beatxp.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "印度市场候选；需核对具体按摩产品线及产品证据。"
+      "status": "官方具体产品页已核验；当前页面显示缺货（2026-12-15）",
+      "category": "A｜直接竞品（筋膜枪）",
+      "note": "印度市场候选；需核对具体按摩产品线及产品证据。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.beatxp.com/body-massagers/flash-deep-tissue-massage-gun-black/",
+      "verified_product_examples": [
+        "Flash Deep Tissue Massage Gun"
+      ],
+      "verification_note": "beatXP官方产品页列出Flash Deep Tissue Massage Gun，披露无刷电机、QuietWave+技术、6档速度（1800–3200 RPM）、约430g重量；页面当前标注缺货，因此仅确认产品型号及品牌产品证据，不认定为当前可购买。"
     },
     {
       "name": "Caresmith",
       "region": "印度",
       "scope": "按摩及个人健康设备",
       "url": "https://caresmith.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "印度市场候选；需逐型号核验按摩产品和运营主体。"
+      "status": "官方按摩产品目录及具体型号页已核验（2026-12-15）",
+      "category": "A｜直接竞品（筋膜枪/气压腿部按摩器/按摩座垫）",
+      "note": "印度市场候选；需逐型号核验按摩产品和运营主体。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://caresmith.com/collections/massagers",
+      "verified_product_examples": [
+        "CHARGE Active Massage Gun（FCS0145）",
+        "CHARGE Flex Massage Gun（CS379）",
+        "CHARGE Boost Massage Gun",
+        "CHARGE GO Massage Gun（FCS0161）",
+        "REVIVE Leg Compression Massager",
+        "REVIVE Seat Massager"
+      ],
+      "verification_note": "Caresmith官方按摩产品集合页列出筋膜枪、腿部气压按摩器、按摩座垫、眼部及颈背按摩产品；具体型号页披露型号ID、EAN、参数和印度进口/营销主体Shodan Care Pvt Ltd。部分商品显示售罄，不能将目录出现等同当前在售。"
     },
     {
       "name": "MTG / ReFa",
@@ -1027,6 +1076,7 @@
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
     ],
-    "classification_progress": "Domestic: 9/52 original records have official product-line or official-store screening evidence; Panasonic ID8 has additional region-specific model evidence. Overseas: 14/27 candidates have official product-line evidence after HoMedics was verified. Product-line screening is not full legal-entity, technology, patent, market, or A/B/C/D classification verification."
+    "classification_progress": "Domestic: 10/52 original records have official product-line or official-store screening evidence (9 brand/company website product-line records and 1 official flagship-store record). One additional original record (Deerma ID5) has been checked against the official brand portfolio and is provisionally excluded from direct massage-product competition because no massage product line was found. Overseas: 27/27 candidates now have official product-page or catalog evidence. This is product-line screening only, not full legal-entity, model, technology, patent, market, or A/B/C/D classification verification.",
+    "latest_audit": "2026-12-15增量核验：新增/补全小熊电器ID2、德尔玛ID5（暂排除直接按摩竞品）、COWAY、CUCKOO、AGARO、beatXP、Caresmith。海外27家均已获得官方产品页/目录证据；beatXP页面当前显示缺货。企业主体、制造商、具体型号参数、专利及市场信息仍需逐项核验。"
   }
 }
