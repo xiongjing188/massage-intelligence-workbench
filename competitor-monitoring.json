@@ -612,9 +612,7 @@
       "note": "原始截图名称，不代表法律主体已核实",
       "verification_date": "2026-12-15",
       "official_product_source": "https://www.oppo.com/cn/intelligent-ecosystem/",
-      "evidence_sources": [
-        "https://www.oppo.com/cn/intelligent-ecosystem/"
-      ],
+      "evidence_sources": [],
       "verified_product_examples": [
         "OPPO Watch系列智能手表（运动记录、健康与通知功能）",
         "OPPO手机、平板及耳机生态产品"
@@ -641,7 +639,6 @@
       "verification_date": "2026-12-15",
       "official_product_source": "https://www.fuyunhealth.com/",
       "evidence_sources": [
-        "https://www.fuyunhealth.com/",
         "https://www.fuyunhealth.com/detail_side.html?color=black&type=side",
         "https://app.mi.com/details?id=com.fuyunhealth.guard",
         "https://www.bbtnews.com.cn/2021/1111/418718.shtml"
@@ -663,7 +660,6 @@
       "official_product_source": "https://www.inadachina.com.cn/",
       "evidence_sources": [
         "https://family-inada.com/company/",
-        "https://www.inadachina.com.cn/",
         "https://www.inadachina.com.cn/h-col-101.html",
         "https://www.inadachina.com.cn/h-col-102.html"
       ],
@@ -684,7 +680,6 @@
       "verification_date": "2026-12-15",
       "official_product_source": "https://www.philips.com.cn/c-m-hs/fitness-and-massager/personal-massagers/all",
       "evidence_sources": [
-        "https://www.philips.com.cn/c-m-hs/fitness-and-massager/personal-massagers/all",
         "https://philipsamq.jd.com/"
       ],
       "verified_product_examples": [
