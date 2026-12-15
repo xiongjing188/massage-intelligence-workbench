@@ -1,6 +1,6 @@
 {
   "status": "partial",
-  "last_run_at": "2026-12-15T16:31:19+08:00",
+  "last_run_at": "2026-12-15T16:40:28+08:00",
   "last_success_at": "2026-12-14T15:31:17+08:00",
   "week_of": "2026-12-14",
   "sources": {
@@ -12,9 +12,9 @@
       "weekly_new_records": 12
     },
     "google_news_rss": {
-      "status": "partial",
+      "status": "success",
       "feeds_attempted": 22,
-      "feeds_succeeded": 20,
+      "feeds_succeeded": 22,
       "last_run_new_records": 0,
       "weekly_new_records": 0,
       "storage": "candidate-news-discovery.csv only",
@@ -63,9 +63,7 @@
   "last_run_new_candidate_records": 3,
   "total_records": 67,
   "errors": [
-    "TITLE_ABS:(\"soft robotics\" OR \"soft actuator\" OR \"pneumatic actuator\"): TimeoutError: The read operation timed out",
-    "zh-CN: HTTPError: HTTP Error 429: Too Many Requests",
-    "company-watch-cn-zh-CN-5: HTTPError: HTTP Error 429: Too Many Requests"
+    "TITLE_ABS:(ergonomics OR biomechanics OR \"pressure mapping\"): TimeoutError: The read operation timed out"
   ],
   "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
   "canonical_source_records": 67
