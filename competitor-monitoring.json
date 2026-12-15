@@ -517,9 +517,22 @@
       "region": "日本",
       "scope": "按摩椅、按摩器",
       "url": "https://fujiiryokiglobal.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "官网产品目录可见按摩椅及HM190筋膜枪；品牌权属另见官方全球网络页。"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "官网产品目录可见按摩椅及HM190筋膜枪；品牌权属另见官方全球网络页。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.fujiiryoki.com/massagechair/",
+      "verified_product_examples": [
+        "MR6000 CALM PLUS",
+        "MR662 TRUE-RELAX BREVA",
+        "MR661 TRUE-RELAX REFUGE",
+        "MR561 TRUE-RELAX NOOK",
+        "JP-4100",
+        "JP-4000",
+        "MR8000",
+        "HM190 KITTA筋膜枪"
+      ],
+      "verification_note": "FUJIIRYOKI美国官网产品目录列出家用按摩椅及型号，全球官网还列出JP系列、MR系列和SYNCA等产品。产品目录证据确认按摩椅与按摩器产品线；品牌运营主体、各区域销售型号及制造主体关系仍需独立核验。"
     },
     {
       "name": "Family Inada",
@@ -568,9 +581,22 @@
       "region": "美国",
       "scope": "按摩椅",
       "url": "https://luracochairs.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "候选品牌；需继续核对产品型号、公司主体及技术资料。"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "候选品牌；需继续核对产品型号、公司主体及技术资料。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://products.luracochairs.com/products",
+      "verified_product_examples": [
+        "IROBOTICS 9 MAX PLUS",
+        "IROBOTICS 9 MAX PLUS SE",
+        "IROBOTICS 9 MAX PLUS BE",
+        "IROBOTICS 9 MAX PLUS RE",
+        "MODEL 3 HYBRID SL",
+        "WELLNESS MASSAGE CHAIR",
+        "LEGEND PLUS L-TRACK",
+        "SOFY"
+      ],
+      "verification_note": "LURACO官方产品目录列出多个按摩椅型号及产品系列，确认其消费级按摩椅产品线。页面另列血压监测设备，未将其计入按摩椅型号；企业法律主体、各型号技术参数及销售地区仍需进一步核验。"
     },
     {
       "name": "Osaki",
@@ -586,18 +612,47 @@
       "region": "美国",
       "scope": "按摩椅",
       "url": "https://infinitymassagechairs.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "候选品牌；需逐型号核验。"
+      "status": "官方产品目录与说明书目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "候选品牌；需逐型号核验。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://infinitymassagechairs.com/massage-chairs",
+      "verified_product_examples": [
+        "Circadian 4D DualFlex SE",
+        "Luminary Syner-D",
+        "Circadian 4D DualFlex",
+        "Riage 4D DualFlex",
+        "Sensation 4D DualFlex",
+        "Sovana 4D DualPro",
+        "Palisade 4D Max",
+        "Dynasty 4D",
+        "Smart Chair X3 4D"
+      ],
+      "verification_note": "Infinity官网按摩椅目录列出多个在售/限量/即将推出型号，官方说明书页另有型号手册入口。型号状态按官网标注区分，不将Coming Soon或Limited Availability等同于常规在售；企业法律主体和制造商关系待核。"
     },
     {
       "name": "Kahuna",
       "region": "美国市场",
       "scope": "按摩椅",
       "url": "https://kahunachair.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "候选品牌；法律主体及制造关系待核验。"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "候选品牌；法律主体及制造关系待核验。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://kahunachair.com/shop/",
+      "verified_product_examples": [
+        "LM-6800",
+        "SM-7300S",
+        "HM-KAPPA",
+        "SM-9300",
+        "Dios-1288",
+        "Dios-1900",
+        "Dios-7300",
+        "Dios-Flexa",
+        "Dios-6800",
+        "Dios-Hani"
+      ],
+      "verification_note": "Kahuna官网商店及产品技术页列出按摩椅型号，覆盖2D至8D滚轮、双按摩模块、气囊及智能程序等厂商描述。技术效果尚未独立验证；品牌法律主体、制造关系及各型号实际销售状态仍需核验。"
     },
     {
       "name": "Titan",
@@ -837,6 +892,6 @@
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
     ],
-    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence (including 8 with official company/brand product catalog evidence and 1 with official-store evidence; Xiaomi brand evidence does not establish all screenshot legal entities). Overseas candidates with official product-line evidence: 6/27. Official-store evidence is explicitly distinguished from official corporate/brand website evidence."
+    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence (8 official company/brand catalogues and 1 official-store catalogue; Xiaomi brand evidence does not establish all screenshot legal entities). Overseas candidates with official product-line evidence: 10/27 before this batch; 4 additional brands were verified in this batch, bringing the current candidate pool to 10/27. This is product-line screening, not full legal-entity, technology, patent, market, or A/B/C/D classification verification."
   }
 }
