@@ -6,9 +6,20 @@
       "original_id": "1",
       "name": "深圳市倍轻松科技股份有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.breo.com/index/category/product/id/83.html",
+      "verified_product_examples": [
+        "N7 倍轻松智能悬停肩颈按摩器",
+        "Neck D5 颈部按摩器",
+        "Z6 古法肩背按摩器",
+        "iNeck Air 2 空气按摩颈枕",
+        "N6 mini 肩颈按摩仪",
+        "Y3 Pro 倍轻松肌活腰带"
+      ],
+      "verification_note": "倍轻松官网产品中心明确列出颈部、头部、眼部、腰背等按摩产品；官网页脚显示运营主体为深圳市倍轻松科技股份有限公司。已确认直接竞品属性；产品具体结构、关键参数与在售状态仍需逐型号核验。"
     },
     {
       "original_id": "2",
@@ -174,17 +185,33 @@
       "original_id": "19",
       "name": "上海荣泰健康科技股份有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.rotai.com/product/RT7708.html",
+      "verified_product_examples": [
+        "RT7708 按摩椅"
+      ],
+      "verification_note": "荣泰官网产品页明确展示RT7708按摩椅、二代3D机芯、SL导轨、气囊全身按摩、泰式拉筋等功能；本轮仅按该官方型号页确认直接竞品属性，不将宣传描述视为第三方验证性能。"
     },
     {
       "original_id": "20",
       "name": "艾力斯特健康科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://irest.com/Col/Col12/Index.aspx",
+      "verified_product_examples": [
+        "按摩椅系列",
+        "按摩沙发系列",
+        "按摩器系列",
+        "足疗机系列",
+        "共享按摩椅系列"
+      ],
+      "verification_note": "iRest官方品牌页明确列出按摩椅、按摩沙发、按摩器、足疗机和共享按摩椅产品中心，并列出相关运营/关联企业。现阶段确认产品类别与品牌官网，不将品牌页中的多家关联企业合并成单一法律主体；具体型号与主体关系待核。"
     },
     {
       "original_id": "21",
@@ -230,9 +257,20 @@
       "original_id": "26",
       "name": "四川千里倍益康医疗科技股份有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品；B｜康复/运动恢复关联",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://beoka.com/",
+      "verified_product_examples": [
+        "可变振幅筋膜枪 D2 MAX",
+        "便携式深层肌肉按摩仪 T2",
+        "D6 Pro",
+        "PRO6",
+        "MINI颈部按摩仪",
+        "关节按摩仪标准版/豪华版"
+      ],
+      "verification_note": "倍益康官网明确覆盖筋膜枪、肌肉按摩仪、颈部按摩仪、关节按摩仪及气压按摩系统，且定位覆盖个人、家庭和医疗/运动康复场景。A类针对消费按摩设备，B类针对康复与运动恢复关联；医疗器械注册/适用范围须按具体型号单独核验。"
     },
     {
       "original_id": "27",
@@ -690,6 +728,6 @@
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
     ],
-    "classification_progress": "3/52 domestic original records have verified direct-competitor product-line evidence; remaining 49 remain pending. This is not a full legal-entity audit."
+    "classification_progress": "7/52 domestic original records have official product-line screening evidence (including the first 3); remaining records remain pending. Product-line screening is not a full legal-entity, model, technical, patent, or market audit."
   }
 }
