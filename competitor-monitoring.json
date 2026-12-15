@@ -830,29 +830,57 @@
     {
       "name": "BLACKROLL",
       "region": "德国",
-      "scope": "筋膜放松、运动恢复工具",
+      "scope": "筋膜放松、筋膜枪、气压恢复及热疗",
       "url": "https://blackroll.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "关联/技术对标，不直接等同电动按摩仪竞品。"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品（筋膜枪）；B｜运动恢复设备技术关联",
+      "note": "筋膜枪可纳入消费级按摩工具竞品；压缩靴、振动及热疗产品按功能单独对标。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://blackroll.com/eu/en/shop",
+      "verified_product_examples": [
+        "Fascia Gun",
+        "Compression Boots 2.0",
+        "Thermo Pad"
+      ],
+      "verification_note": "BLACKROLL官方商店目录列出Fascia Gun按摩枪、Compression Boots 2.0气压压缩靴及Thermo Pad热疗垫。筋膜枪属于直接消费按摩工具；压缩靴与热疗垫属于运动恢复/热疗邻接产品。目录页未提供所有型号的完整技术参数，需后续逐型号核对。"
     },
     {
       "name": "Compex",
-      "region": "瑞士/美国市场",
-      "scope": "肌肉刺激及运动恢复",
+      "region": "瑞士品牌/多区域销售",
+      "scope": "EMS肌肉刺激、按摩枪、振动按摩及气压恢复",
       "url": "https://www.compex.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "技术对标；电刺激产品须与机械按摩品类分开。"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品（按摩枪/振动按摩）；B｜运动恢复技术关联",
+      "note": "电刺激产品须与机械按摩分开建档，不能将EMS效果等同机械按摩。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.compex.com/collections/compex-massage-and-therapy-range",
+      "verified_product_examples": [
+        "COMPEX FIXX™ MINI MASSAGE GUN",
+        "COMPEX ION™ VIBRATING MASSAGE ROLLER",
+        "COMPEX MOLECULE™ VIBRATING MASSAGE BALL",
+        "COMPEX AYRE™ COMPRESSION BOOTS",
+        "COMPEX AYRE™ PRO COMPRESSION BOOTS"
+      ],
+      "verification_note": "Compex官方产品目录明确列出Fixx按摩枪、Ion振动按摩滚轮、Molecule振动按摩球及Ayre气压恢复靴；品牌产品体系还包括EMS、TENS等电刺激设备。分类按具体产品功能拆分：机械按摩工具归A，气压恢复与电刺激技术归B；目录中部分商品显示售罄，不据此推定当前可购买。"
     },
     {
       "name": "Ekrin Athletics",
       "region": "美国",
-      "scope": "筋膜枪",
+      "scope": "消费级筋膜枪及冷热/拔罐恢复附件",
       "url": "https://ekrinathletics.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "消费级筋膜枪候选；可比较人体工学、重量和噪声。"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品（筋膜枪）；B｜运动恢复技术关联",
+      "note": "消费级手持冲击按摩器直接竞品；重点比较人体工学、重量、控制方式与附件。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.ekrin.com/pages/all-products",
+      "verified_product_examples": [
+        "EKRIN Kestrel",
+        "EKRIN B37",
+        "EKRIN Bantam",
+        "EKRIN Hummingbird",
+        "Ekrin Thermal Hot & Cold Massage Gun Head"
+      ],
+      "verification_note": "Ekrin官方产品目录明确列出Kestrel、B37、Bantam筋膜枪及Hummingbird拔罐/热/振动恢复设备，并列出冷热按摩枪头配件。官方页面页脚标注Emory Peak Wellness LLC；此为网站披露主体信息，品牌与具体产品制造主体关系仍需进一步核实。"
     },
     {
       "name": "RENPHO",
@@ -878,12 +906,22 @@
     },
     {
       "name": "HYDRAGUN",
-      "region": "新加坡",
-      "scope": "筋膜枪及运动恢复",
+      "region": "新加坡品牌/多区域销售",
+      "scope": "筋膜枪、热振动按摩及加热拉伸设备",
       "url": "https://www.hydragun.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "区域品牌候选；核验实际产品和运营主体。"
+      "status": "官方产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品（筋膜枪/按摩设备）；B｜运动恢复技术关联",
+      "note": "除筋膜枪外，关注其热、振动和拉伸组合设备的功能迁移价值。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.hydragun.com/pages/all-products",
+      "verified_product_examples": [
+        "Hydragun Massage Gun",
+        "Atom Mini Massage Gun",
+        "StretchPad Massage Mat",
+        "HeatPulse Knee Massager 2",
+        "HeatPulse Back & Core Massager"
+      ],
+      "verification_note": "HYDRAGUN官方产品集合页列出Hydragun及Atom Mini筋膜枪、StretchPad加热拉伸按摩垫、HeatPulse膝部及背部/核心热振动按摩设备。产品线证据成立；页面未充分披露全部技术参数和制造主体，相关信息留待逐型号核验。"
     },
     {
       "name": "AGARO",
