@@ -279,9 +279,26 @@
       "original_id": "17",
       "name": "深圳市科普菲健康科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "与另一编号名称重复；保留原始记录"
+      "status": "行业展会产品目录与招聘平台产品线线索已找到；企业官网/官方店铺关系待核（2026-12-15）",
+      "category": "A｜直接竞品候选（护膝/肩周/腰带/空气波按摩）；官方主体与渠道证据待补",
+      "note": "与另一编号名称重复；保留原始记录",
+      "verification_date": "2026-12-15",
+      "evidence_sources": [
+        "https://m.zhipin.com/companys/ab6f43e70347ffe503J609S5ElU~.html",
+        "https://www.silverindustry.cn/exhibitor/1126",
+        "https://www.silverindustry.cn/exhibition/product/5087",
+        "https://www.silverindustry.cn/exhibition/product/5088",
+        "https://www.silverindustry.cn/exhibition/product/5086",
+        "https://www.silverindustry.cn/exhibition/product/5089"
+      ],
+      "verified_product_examples": [
+        "科普菲4.0膝盖按摩仪（招聘平台产品介绍）",
+        "热灸支撑护腕、智能护膝仪K09/K13、热灸肩周仪S01（展会目录）",
+        "热灸按摩腰带W14S/W15S（展会目录）",
+        "空气波腿部按摩器Leg12（展会目录）",
+        "空气波压力治疗仪（展会目录）"
+      ],
+      "verification_note": "BOSS直聘企业招聘页将科普菲品牌及膝部按摩仪、腕部热灸产品、热灸护腰带、热灸肩周仪和空气波理疗仪与该公司关联；中国老博会展商页以深圳市科普菲健康科技有限公司为展商，列出K09/K13、S01、W14S/W15S、Leg12及空气波压力治疗仪等产品。上述属于第三方招聘/展会平台记录，能够支持其为按摩产品竞品候选，但尚未找到企业官网产品目录或可确认法律运营主体的官方旗舰店页面；参数和产品量产/在售状态仍需原厂资料核验。原始编号17与27为同名重复记录，保留两条并共用同一主体核验结论，不重复计数。"
     },
     {
       "original_id": "18",
@@ -429,41 +446,101 @@
       "original_id": "27",
       "name": "深圳市科普菲健康科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "与另一编号名称重复；保留原始记录"
+      "status": "行业展会产品目录与招聘平台产品线线索已找到；企业官网/官方店铺关系待核（2026-12-15）",
+      "category": "A｜直接竞品候选（护膝/肩周/腰带/空气波按摩）；官方主体与渠道证据待补",
+      "note": "与原始编号17同名；保留原始记录，共用同一标准化主体核验结论",
+      "verification_date": "2026-12-15",
+      "evidence_sources": [
+        "https://m.zhipin.com/companys/ab6f43e70347ffe503J609S5ElU~.html",
+        "https://www.silverindustry.cn/exhibitor/1126",
+        "https://www.silverindustry.cn/exhibition/product/5087",
+        "https://www.silverindustry.cn/exhibition/product/5088",
+        "https://www.silverindustry.cn/exhibition/product/5086",
+        "https://www.silverindustry.cn/exhibition/product/5089"
+      ],
+      "verified_product_examples": [
+        "科普菲4.0膝盖按摩仪（招聘平台产品介绍）",
+        "热灸支撑护腕、智能护膝仪K09/K13、热灸肩周仪S01（展会目录）",
+        "热灸按摩腰带W14S/W15S（展会目录）",
+        "空气波腿部按摩器Leg12（展会目录）",
+        "空气波压力治疗仪（展会目录）"
+      ],
+      "verification_note": "BOSS直聘企业招聘页将科普菲品牌及膝部按摩仪、腕部热灸产品、热灸护腰带、热灸肩周仪和空气波理疗仪与该公司关联；中国老博会展商页以深圳市科普菲健康科技有限公司为展商，列出K09/K13、S01、W14S/W15S、Leg12及空气波压力治疗仪等产品。上述属于第三方招聘/展会平台记录，能够支持其为按摩产品竞品候选，但尚未找到企业官网产品目录或可确认法律运营主体的官方旗舰店页面；参数和产品量产/在售状态仍需原厂资料核验。原始编号17与27为同名重复记录，保留两条并共用同一主体核验结论，不重复计数。"
     },
     {
       "original_id": "28",
       "name": "上海喜健健身器材有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "企业主体与按摩产品线均未取得可归属的可靠证据；待补充统一社会信用代码/品牌线索（2026-12-15）",
+      "category": "待评估｜不与喜来健（CERAGEM）混同",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "evidence_sources": [
+        "https://www.ceragem.com.cn/"
+      ],
+      "verification_note": "按原始名称“上海喜健健身器材有限公司”检索，当前未找到可将按摩产品、品牌官网或产品型号可靠归属于该法律主体的证据。检索结果中出现的“喜来健/CERAGEM”官网属于另一品牌名称，不能因名称相近而并入本主体。保留原始记录，等待统一社会信用代码、品牌名或原始名单来源后再核验。"
     },
     {
       "original_id": "29",
       "name": "敏华控股有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "集团/品牌官网主体信息已查；第三方渠道存在按摩椅型号线索，制造/运营关系待核（2026-12-15）",
+      "category": "A｜直接竞品候选（按摩椅）；官方产品目录与主体关系待补强",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.manwahholdings.com/",
+      "evidence_sources": [
+        "https://www.manwahholdings.com/",
+        "https://www.cheersofa.com/",
+        "https://www.unboxnow.cn/brand/lyre5q"
+      ],
+      "verified_product_examples": [
+        "芝华仕M1112",
+        "芝华仕M2032",
+        "芝华仕M2030",
+        "芝华仕M1150",
+        "芝华仕MZ100A",
+        "芝华仕MZ200",
+        "芝华仕MZ300（第三方零售目录线索）"
+      ],
+      "verification_note": "敏华控股官网确认集团经营CHEERS/芝华仕等家具品牌；第三方零售目录出现芝华仕M1112、M2032、MZ100A等按摩椅型号，但该页面不能证明型号由敏华控股或其指定制造主体生产/运营。芝华仕官网当前可见品牌及功能沙发信息，未取得与上述按摩椅型号逐一对应的官方产品页。暂列直接竞品候选，不计入官网/官方旗舰店产品目录核验数；须补充官方商品页、说明书或制造商铭牌。"
     },
     {
       "original_id": "30",
       "name": "顾家家居股份有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "上市公司官方定期报告已核验按摩功能沙发及具体型号（2026-12-15）",
+      "category": "A｜直接竞品（带按摩功能的智能功能沙发）",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225521378.PDF",
+      "verified_product_examples": [
+        "赫兹S9电动智能沙发（DeepBreath深呼吸按摩系统）"
+      ],
+      "verification_note": "顾家家居2026年半年度报告披露赫兹S9搭载自研K-TRON Space D功能架，并配备DeepBreath深呼吸按摩系统；报告描述六大工学点位贴合肩颈腰背、400hPa按摩力度及灵犀智控。该资料为上市公司定期报告，支持产品及企业关联；按摩力度、静音与体验效果属于企业披露口径，仍需独立测试。该产品是按摩功能沙发，不应与传统全身按摩椅混为同类。"
     },
     {
       "original_id": "31",
       "name": "慕思健康睡眠股份有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "企业官网产品页及品牌归属资料已核验按摩产品线（2026-12-15）",
+      "category": "A｜直接竞品（按摩椅/按摩沙发/多部位按摩器）",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.derucci.com/sleep",
+      "evidence_sources": [
+        "https://www.derucci.com/sleep",
+        "https://www.derucci.com/news/info.html?id=674"
+      ],
+      "verified_product_examples": [
+        "GZZ1-058 D-Enjoy乐享生活按摩沙发椅",
+        "智享漫游家按摩椅",
+        "小靠山腰部按摩器",
+        "爱恢复筋膜枪",
+        "肩颈乐按摩器",
+        "眼动力眼部按摩器"
+      ],
+      "verification_note": "慕思官网助眠配套产品页列出GZZ1-058 D-Enjoy乐享生活按摩沙发椅、智享漫游家按摩椅、小靠山腰部按摩器、爱恢复筋膜枪、肩颈乐按摩器及眼部按摩器等；慕思官网品牌介绍进一步说明慕思助眠属于慕思健康睡眠股份有限公司旗下品牌，且列出按摩椅、眼部及其他按摩类产品。产品线与品牌归属证据成立；具体型号当前在售状态、各型号制造主体及技术参数仍需逐一核验。"
     },
     {
       "original_id": "32",
