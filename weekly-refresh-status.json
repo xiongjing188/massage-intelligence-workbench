@@ -1,22 +1,22 @@
 {
   "status": "partial",
-  "last_run_at": "2026-12-14T17:02:46+08:00",
+  "last_run_at": "2026-12-15T16:17:20+08:00",
   "last_success_at": "2026-12-14T15:31:17+08:00",
   "week_of": "2026-12-14",
   "sources": {
     "europe_pmc": {
       "status": "partial",
       "queries_attempted": 6,
-      "queries_succeeded": 1,
-      "last_run_new_records": 0,
+      "queries_succeeded": 4,
+      "last_run_new_records": 3,
       "weekly_new_records": 11
     },
     "google_news_rss": {
-      "status": "partial",
-      "feeds_attempted": 12,
-      "feeds_succeeded": 11,
-      "last_run_new_records": 0,
-      "weekly_new_records": 0,
+      "status": "success",
+      "feeds_attempted": 21,
+      "feeds_succeeded": 21,
+      "last_run_new_records": 34,
+      "weekly_new_records": 34,
       "storage": "candidate-news-discovery.csv only",
       "coverage_note": "非官方聚合RSS，仅用于发现；不进入weekly-intel.json，不作为网站正式情报展示。每条必须回查企业/出版商官方原文。"
     },
@@ -41,7 +41,7 @@
     }
   },
   "paper_new_candidate_records": 11,
-  "news_new_candidate_records": 0,
+  "news_new_candidate_records": 34,
   "patent_new_candidate_records": 0,
   "voc_new_candidate_records": 0,
   "patent_status": {
@@ -59,16 +59,12 @@
     },
     "errors": []
   },
-  "new_candidate_records": 11,
-  "last_run_new_candidate_records": 0,
+  "new_candidate_records": 45,
+  "last_run_new_candidate_records": 37,
   "total_records": 66,
   "errors": [
-    "TITLE_ABS:(massage OR \"massage robot\"): TimeoutError: The read operation timed out",
     "TITLE_ABS:(haptic OR tactile OR \"skin stretch\"): TimeoutError: The read operation timed out",
-    "TITLE_ABS:(\"rehabilitation robot\" OR exoskeleton): TimeoutError: The read operation timed out",
-    "TITLE_ABS:(ergonomics OR biomechanics OR \"pressure mapping\"): TimeoutError: The read operation timed out",
-    "TITLE_ABS:(\"wearable robotics\" OR \"smart textile\"): HTTPError: HTTP Error 503: Service Temporarily Unavailable",
-    "zh-CN: HTTPError: HTTP Error 429: Too Many Requests"
+    "TITLE_ABS:(\"rehabilitation robot\" OR exoskeleton): TimeoutError: The read operation timed out"
   ],
   "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
   "canonical_source_records": 66
