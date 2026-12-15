@@ -776,18 +776,39 @@
       "region": "德国",
       "scope": "家用健康设备、按摩及热疗",
       "url": "https://www.beurer.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "候选品牌；需核对按摩产品型号。"
+      "status": "官方按摩产品目录及具体型号页已核验（2026-12-15）",
+      "category": "A｜直接竞品；B｜运动恢复设备技术关联",
+      "note": "候选品牌；需核对按摩产品型号。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.beurer.com/global/c/00202/",
+      "verified_product_examples": [
+        "MC 5000 Deluxe",
+        "MC 3800",
+        "MG 99 Compact",
+        "MG 185",
+        "MG 195 Hot & Cold",
+        "MG 101 SensorBoost",
+        "MG 320 Shiatsu air compression seat cover",
+        "MG 153 4D neck massager",
+        "MG 149 Shiatsu massage cushion",
+        "FM 150 Pro Leg Compression Massager"
+      ],
+      "verification_note": "Beurer官方按摩产品分类页列出按摩椅、按摩枪、颈部按摩器、按摩坐垫及腿部气压按摩产品；MG 185官方型号页提供附件数量、档位、重量和续航等参数。此处确认产品线与代表型号，具体在售国家、价格和各型号技术细节需逐页核验。"
     },
     {
       "name": "medisana",
       "region": "德国",
       "scope": "按摩及健康监测设备",
       "url": "https://www.medisana.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "候选品牌；需区分品牌和集团归属。"
+      "status": "官方产品目录及具体型号页已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "候选品牌；需区分品牌和集团归属。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.medisana.com/Wellness/Massage-devices/Massage-seat-cushions/",
+      "verified_product_examples": [
+        "MC 825 Shiatsu Acupressure Massage Seat Pad"
+      ],
+      "verification_note": "medisana官方按摩座垫目录及MC 825产品页明确列出颈肩独立按摩、背部区域选择、腰部气囊按压、三档气压强度及热疗等功能；说明书明确其为放松保健用途而非医疗治疗用途。本轮只录入已找到官方证据的MC 825，不扩展推测其他型号。"
     },
     {
       "name": "BLACKROLL",
@@ -821,9 +842,22 @@
       "region": "美国市场",
       "scope": "筋膜枪、眼部及足部按摩",
       "url": "https://renpho.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "品牌候选；需核对不同地区经营主体。"
+      "status": "官方按摩产品集合页已核验（2026-12-15）",
+      "category": "A｜直接竞品",
+      "note": "品牌候选；需核对不同地区经营主体。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://renpho.com/collections/massagers",
+      "verified_product_examples": [
+        "Eyeris Thermacool Eye Massager",
+        "Solheel Thermacool",
+        "RENPHO x Headspace Eyeris Zen Eye Massager",
+        "Active Mini Thermacool",
+        "Massage Gun系列",
+        "Foot Massager系列",
+        "Neck and Back Massager系列",
+        "Leg Massager系列"
+      ],
+      "verification_note": "RENPHO官方按摩产品集合页列出眼部、足部、腿部、筋膜枪、颈背按摩及拔罐产品类别，并展示具体商品。此为品牌产品集合页证据；产品型号完整清单、各区域销售状态及法律运营主体仍需逐项核验。"
     },
     {
       "name": "HYDRAGUN",
@@ -892,6 +926,6 @@
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
     ],
-    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence (8 official company/brand catalogues and 1 official-store catalogue; Xiaomi brand evidence does not establish all screenshot legal entities). Overseas candidates with official product-line evidence: 10/27, including four brands verified in the 2026-12-15 batch (FUJIIRYOKI, LURACO, Infinity Massage Chairs, Kahuna). This is product-line screening, not full legal-entity, technology, patent, market, or A/B/C/D classification verification."
+    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence. Overseas candidates with official product-line evidence: 13/27, including three additional brands verified on 2026-12-15 (Beurer, medisana, RENPHO). Product-line screening is not full legal-entity, technology, patent, market, or A/B/C/D classification verification."
   }
 }
