@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>全球按摩仪行业技术与市场情报网｜V3.8</title>
+<title>全球按摩仪行业技术与市场情报网｜V3.9</title>
 <style>
 :root{--navy:#143766;--blue:#2374d8;--bg:#f3f6fb;--ink:#182536;--muted:#64748b;--line:#e2e8f0;--card:#fff;--green:#16835d;--amber:#b56a13}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"Microsoft YaHei",Arial,sans-serif;color:var(--ink);line-height:1.58}
@@ -23,7 +23,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 </style></head>
 <body><div class="shell"><aside><div class="brand">🌐 全球按摩仪<br>行业情报网</div><nav class="nav">
 <button class="active" data-page="dashboard">⌂　首页</button><button data-page="intel">▤　情报资料</button><button data-page="cross-industry">⇄　跨行业技术成果</button><button data-page="competitors">◎　全球竞品监测</button><button data-page="standard">▣　执行标准</button></nav></aside>
-<main><header><div><h1>全球按摩仪行业技术与市场情报网</h1><p>全球市场、产品、科研、专利与跨行业技术成果</p></div><div class="header-meta">全球情报研究平台｜V3.8<br>数据基线：多语种原始来源审计版｜自动检索：每周一 09:00（新加坡时间）</div></header>
+<main><header><div><h1>全球按摩仪行业技术与市场情报网</h1><p>全球市场、产品、科研、专利与跨行业技术成果</p></div><div class="header-meta">全球情报研究平台｜V3.9<br>数据基线：多语种原始来源审计版｜自动检索：每周一 09:00（新加坡时间）</div></header>
 <div class="content">
 <section id="dashboard" class="page active">
 <h2>全球行业情报首页</h2>
@@ -285,7 +285,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <div class="panel"><h3>研究方法与权限</h3><p>继续执行V3.0六层研究架构和七类数据库。日常搜集核验可直接执行；新增维度/字段/流程先提出方案；项目定位、架构、历史库迁移删除及核心规则变更必须确认。</p><p><a href="./Agent任务说明书_V1.0_国内外全覆盖修订版.md" target="_blank" rel="noopener">打开完整Agent任务说明书 V1.0 ↗</a>　<a href="./V3.0-研究架构与执行标准.md" target="_blank" rel="noopener">打开V3.0研究架构 ↗</a></p></div>
 <div class="panel"><h3>自动刷新状态</h3><p>计划：每周一09:00（Asia/Singapore）。自动化运行成功不等于数据采集完整；论文、专利、VOC等来源受限时必须披露原因。</p><p><a href="./weekly-refresh-status.json" target="_blank" rel="noopener">查看机器可读刷新状态 ↗</a></p></div>
 </section>
-<footer id="refresh-status">自动检索计划：每周一 09:00（新加坡时间）｜<a href="./source-register.html" style="color:inherit;text-decoration:underline">查看数据源与采集边界 ↗</a>｜<a href="./voc.html" style="color:inherit;text-decoration:underline">用户VOC独立页 ↗</a>｜全球按摩仪行业技术与市场情报网 V1.0 / V3.8。</footer>
+<footer id="refresh-status">自动检索计划：每周一 09:00（新加坡时间）｜<a href="./source-register.html" style="color:inherit;text-decoration:underline">查看数据源与采集边界 ↗</a>｜<a href="./voc.html" style="color:inherit;text-decoration:underline">用户VOC独立页 ↗</a>｜全球按摩仪行业技术与市场情报网 V1.0 / V3.9。</footer>
 </div></main></div>
 <script>
 async function loadWeeklyIntelIntoDomains(){
@@ -397,8 +397,8 @@ loadWeeklyIntelIntoDomains();
     const voc=src.voc_import||{};
     const vocLabel=Number(voc.weekly_new_records||0)>0?'VOC '+Number(voc.weekly_new_records||0)+'条':'VOC待授权导入';
     const coverage='科研 '+Number(pmc.weekly_new_records||0)+'条｜后台新闻候选（不展示） '+Number(news.weekly_new_records||0)+'条｜'+patentLabel+'｜'+vocLabel;
-    el.textContent=result+'：'+stamp+'｜本周累计新增候选 '+count+'条（'+coverage+'）｜自动源：Europe PMC官方学术数据库；新闻聚合仅作后台发现、不进入正式展示；官方专利API待凭证｜平台VOC待授权数据源｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.7';
-  }catch(e){el.textContent='自动检索计划：每周一 09:00（新加坡时间）；尚未读取到运行状态。｜全球按摩仪行业技术与市场情报网 V3.7';}
+    el.textContent=result+'：'+stamp+'｜本周累计新增候选 '+count+'条（'+coverage+'）｜自动源：Europe PMC官方学术数据库；新闻聚合仅作后台发现、不进入正式展示；官方专利API待凭证｜平台VOC待授权数据源｜计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V3.9';
+  }catch(e){el.textContent='自动检索计划：每周一 09:00（新加坡时间）；尚未读取到运行状态。｜全球按摩仪行业技术与市场情报网 V3.9';}
 })();
 async function loadCompetitorMonitor(){
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
