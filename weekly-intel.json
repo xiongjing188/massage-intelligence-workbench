@@ -1213,6 +1213,23 @@
       "dedupe_key": "reddit_voc_massage_chair_space_min_intensity_20261128",
       "updated_at": "2026-12-14",
       "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+    },
+    {
+      "category": "前沿科研与论文｜软体机器人与可穿戴候选",
+      "title": "Robotic Exoskeleton-Assisted Training for Upper Limb Recovery After Stroke: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "source": "Europe PMC｜Cureus｜Sager M, Abusbaeh A, Tantoush M, Najaim A, Almgherbi H",
+      "published_at": "2026-12-14",
+      "source_url": "https://europepmc.org/articles/PMC13863818",
+      "summary": "数据库记录未提供摘要；请打开原始出版页面核验全文。",
+      "key_data": "自动采集仅提取书目信息/摘要；未从全文核验量化实验数据。",
+      "evidence_type": "Europe PMC公开文献数据库记录",
+      "evidence_grade": "C",
+      "verification_status": "已核验Europe PMC书目信息与原始记录链接；全文方法、实验数据及适用边界待人工核验。",
+      "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
+      "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "updated_at": "2026-12-15",
+      "dedupe_key": "epmc_pmcid_pmc13863818",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
     }
   ]
 }
