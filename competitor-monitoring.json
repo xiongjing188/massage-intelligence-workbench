@@ -99,9 +99,17 @@
       "original_id": "9",
       "name": "小米通讯技术有限公司、深圳市米家电子有限公司及其相关生态链公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "品牌官方产品目录已核验；截图所列法律主体关系待核（2026-12-15）",
+      "category": "A｜直接竞品（按摩枪品类）；生态链主体关系待核",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.mi.com/global/product/mijia-massage-gun-3/",
+      "verified_product_examples": [
+        "Mijia Massage Gun 3",
+        "Xiaomi Massage Gun 2（型号 MJJMQ05YM）",
+        "Xiaomi Massage Gun Mini 2"
+      ],
+      "verification_note": "小米官方产品页及规格页确认按摩枪产品线、具体型号及参数；其中Mijia/Xiaomi品牌产品的产品证据成立，但不能据此认定截图中列出的多家生态链法律主体均为制造商或运营主体。企业主体、品牌授权及各型号销售地区需分别核验。"
     },
     {
       "original_id": "10",
@@ -590,9 +598,22 @@
       "region": "韩国",
       "scope": "按摩椅、按摩机器人",
       "url": "https://www.bodyfriend.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "重点跟踪按摩机器人、机械执行机构及AI相关产品。"
+      "status": "官网产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品；B｜康复/运动恢复技术关联",
+      "note": "重点跟踪按摩机器人、机械执行机构及AI相关产品。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://bodyfriend.com/collections/all",
+      "verified_product_examples": [
+        "733 Massage Chair",
+        "FALCON",
+        "FALCON SIGNATURE",
+        "FAMILIE",
+        "THE PALACE",
+        "CARNA",
+        "MINI Neck & Shoulder Massager（官网标注Coming Soon）",
+        "MINI Massage Cushion（官网标注Coming Soon）"
+      ],
+      "verification_note": "官方产品集合页列出按摩椅及MINI系列按摩产品；官网关于页说明其为居家按摩椅及数字健康科技企业，并提及双足ROVO等技术。即将上市/预告产品明确标注，不计为已在售型号；专利及医疗属性需按具体技术/产品核验。"
     },
     {
       "name": "CERAGEM",
@@ -626,18 +647,41 @@
       "region": "美国",
       "scope": "筋膜枪、可穿戴按摩及恢复设备",
       "url": "https://www.therabody.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "官网有Theragun及Therm系列；重点跟踪多模态与穿戴式按摩。"
+      "status": "官网产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品；B｜运动恢复技术关联",
+      "note": "官网有Theragun及Therm系列；重点跟踪多模态与穿戴式按摩。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.therabody.com/",
+      "verified_product_examples": [
+        "Theragun Relief",
+        "Theragun Mini 3rd Gen",
+        "Theragun PRO Plus",
+        "Theragun Prime",
+        "JetBoots PRO Plus",
+        "SmartGoggles（2nd generation）"
+      ],
+      "verification_note": "Therabody官方首页及产品页列出筋膜枪、腿部气压恢复设备及眼部按摩产品；不同产品技术路线需分开分析，不能将气压恢复设备与筋膜枪视为同一品类。"
     },
     {
       "name": "Hyperice",
       "region": "美国",
       "scope": "筋膜枪、冷热疗及运动恢复",
       "url": "https://hyperice.com/",
-      "status": "海外主动发现候选｜逐家核验中",
-      "category": "A直接竞品/ B关联企业（暂定）",
-      "note": "官网产品覆盖Hypervolt等恢复设备。"
+      "status": "官网产品目录已核验（2026-12-15）",
+      "category": "A｜直接竞品；B｜运动恢复技术关联",
+      "note": "官网产品覆盖Hypervolt等恢复设备。",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://hyperice.com/",
+      "verified_product_examples": [
+        "Hypervolt 3 Pro",
+        "Hypervolt 3",
+        "Hypervolt Go 3",
+        "Normatec Elite Hips",
+        "Normatec 3 Legs",
+        "Venom 2 Back",
+        "Hyperice X 2 Knee"
+      ],
+      "verification_note": "Hyperice官方产品目录确认筋膜枪、动态气压压缩、热振动及冷热疗等产品线；技术对标应按冲击按摩、气压压缩、热疗等功能分别建档。"
     },
     {
       "name": "HoMedics",
@@ -737,6 +781,25 @@
       "status": "海外主动发现候选｜逐家核验中",
       "category": "A直接竞品/ B关联企业（暂定）",
       "note": "印度市场候选；需逐型号核验按摩产品和运营主体。"
+    },
+    {
+      "name": "MTG / ReFa",
+      "region": "日本",
+      "scope": "面部/身体护理按摩工具、头部护理设备",
+      "url": "https://www.refa.net/en/item_parts/",
+      "status": "官网产品目录已核验（2026-12-15）",
+      "category": "A｜消费级手动按摩/护理工具；C｜人体工学与接触界面技术对标",
+      "verification_date": "2026-12-15",
+      "official_product_source": "https://www.refa.net/en/item_parts/",
+      "verified_product_examples": [
+        "ReFa CARAT RAY",
+        "ReFa 4 CARAT",
+        "ReFa BODY EXTREME",
+        "ReFa for BODY",
+        "ReFa BODY CAXA",
+        "ReFa GRACE HEAD SPA"
+      ],
+      "verification_note": "MTG官方品牌资料确认ReFa为其品牌，ReFa官方目录列出身体滚轮、身体护理及头部护理产品。该企业有消费级按摩/护理工具产品，但产品形态主要为手动/美容护理设备，不应与电动按摩椅或筋膜枪直接等同；本记录按品类邻接与接触结构对标纳入。"
     }
   ],
   "governance": {
@@ -750,6 +813,6 @@
       "低相关或排除必须保留原因和审核记录",
       "每周主动发现名单外新企业，不以本名单为封闭边界"
     ],
-    "classification_progress": "9/52 domestic original records have official product-line or official-store screening evidence (including 7 with official company product catalog evidence); remaining records remain pending. Official-store evidence is explicitly distinguished from official corporate website evidence."
+    "classification_progress": "10/52 domestic original records have official product-line or official-store screening evidence (including 8 with official company/brand product catalog evidence; Xiaomi product brand evidence does not establish all screenshot legal entities). Overseas candidates with official product-line evidence: 4/27. Official-store evidence is explicitly distinguished from official corporate website evidence."
   }
 }
