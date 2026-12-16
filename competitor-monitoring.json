@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "domestic_original_records": [
     {
       "original_id": "1",
@@ -111,8 +111,8 @@
       "original_id": "7",
       "name": "深圳市益美生物科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
+      "status": "与原始编号48A为同一企业主体；妙界官网按摩产品目录已核验，完整产品证据见ID48A，本条保留原始编号、不重复存储产品证据（2026-12-16）",
+      "category": "A｜直接竞品（多部位消费级按摩仪）；与ID48A同一主体",
       "note": "与另一编号名称重复；保留原始记录"
     },
     {
@@ -795,49 +795,134 @@
       "original_id": "47",
       "name": "深圳/浙江妙界健康科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "品牌官网产品目录已核验；品牌运营主体与集团关系有媒体/企业信息线索，最终工商关系仍需官方登记复核（2026-12-16）",
+      "category": "A｜直接竞品（多部位消费级按摩仪）；深圳/浙江主体关系需分层记录",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-16",
+      "official_product_source": "https://www.miaojie888.com/",
+      "evidence_sources": [
+        "https://www.miaojie888.com/",
+        "https://t.cj.sina.com.cn/articles/view/7247071404/1aff588ac00101den0",
+        "https://www.maigoo.com/brand/4153867.html"
+      ],
+      "verified_product_examples": [
+        "肩颈按摩仪：R3/R8/R5/R9系列",
+        "眼部按摩仪：Y5/Y7/Y9/Y7 Pro/Y11",
+        "头部按摩器：T3/T5/T7",
+        "腰部按摩器：M3/M7/M13/M11/M15",
+        "腿部/足部按摩器：X3/X3 Max/F2系列",
+        "筋膜枪：J2/J3/JX03/J6",
+        "家居按摩：MH02/MH03按摩椅、W2/W2 mini/W2 pro按摩垫"
+      ],
+      "verification_note": "妙界官网产品分类与首页产品卡片直接展示肩颈、眼部、头部、腰部、腿足按摩器、筋膜枪、按摩椅及按摩垫；官网页脚版权主体为深圳市益美生物科技有限公司。2026年媒体报道及企业信息平台另将浙江妙界健康科技有限公司与深圳益美描述为母子公司/品牌运营关系，但该关系尚需国家企业信用信息公示系统或工商档案核验；原始名单“深圳/浙江妙界健康科技有限公司”应暂按品牌/关联主体组合记录，不能误作单一标准法律主体。产品目录证明产品线存在，不代表全部型号当前在售或产品制造商即品牌运营主体。"
     },
     {
       "original_id": "48A",
       "name": "深圳市益美生物科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "与另一编号名称重复；保留原始记录"
+      "status": "与原始编号7为同一企业主体；妙界官网产品目录已核验，保留原始编号并关联ID7，不重复计为独立企业（2026-12-16）",
+      "category": "A｜直接竞品（多部位消费级按摩仪）；与ID7同一主体",
+      "note": "与另一编号名称重复；保留原始记录",
+      "verification_date": "2026-12-16",
+      "official_product_source": "https://www.miaojie888.com/",
+      "evidence_sources": [
+        "https://www.miaojie888.com/",
+        "https://t.cj.sina.com.cn/articles/view/7247071404/1aff588ac00101den0",
+        "https://www.maigoo.com/brand/4153867.html"
+      ],
+      "verified_product_examples": [
+        "肩颈按摩仪：R3/R8/R5/R9系列",
+        "眼部按摩仪：Y5/Y7/Y9/Y7 Pro/Y11",
+        "头部按摩器：T3/T5/T7",
+        "腰部按摩器：M3/M7/M13/M11/M15",
+        "腿部/足部按摩器：X3/X3 Max/F2系列",
+        "筋膜枪：J2/J3/JX03/J6",
+        "家居按摩：MH02/MH03按摩椅、W2/W2 mini/W2 pro按摩垫"
+      ],
+      "verification_note": "妙界官网产品分类与首页产品卡片直接展示肩颈、眼部、头部、腰部、腿足按摩器、筋膜枪、按摩椅及按摩垫；官网页脚版权主体为深圳市益美生物科技有限公司。2026年媒体报道及企业信息平台另将浙江妙界健康科技有限公司与深圳益美描述为母子公司/品牌运营关系，但该关系尚需国家企业信用信息公示系统或工商档案核验；原始名单“深圳/浙江妙界健康科技有限公司”应暂按品牌/关联主体组合记录，不能误作单一标准法律主体。产品目录证明产品线存在，不代表全部型号当前在售或产品制造商即品牌运营主体。"
     },
     {
       "original_id": "48B",
       "name": "华为终端有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "截图中编号48重复出现；原样保留"
+      "status": "华为官方产品支持资料已核验华为智选SKG智能颈椎按摩仪；合作产品身份成立，华为自研/制造关系未证实（2026-12-16）",
+      "category": "A｜品牌生态合作产品/渠道型直接竞品（SKG颈椎按摩仪；非华为自研制造证据）",
+      "note": "截图中编号48重复出现；原样保留",
+      "verification_date": "2026-12-16",
+      "official_product_source": "https://consumer.huawei.com/cn/support/content/zh-cn15843680/",
+      "evidence_sources": [
+        "https://consumer.huawei.com/cn/support/content/zh-cn15843680/",
+        "https://consumer.huawei.com/cn/support/content/zh-cn15843686/",
+        "https://consumer.huawei.com/cn/support/content/zh-cn15843685/",
+        "https://consumer.huawei.com/cn/support/content/zh-cn15843687/"
+      ],
+      "verified_product_examples": [
+        "华为智选SKG智能颈椎按摩仪（TENS+EMS、7种按摩模式、15档力度、3档热敷；官方参数页）"
+      ],
+      "verification_note": "华为官方支持中心提供华为智选SKG智能颈椎按摩仪产品介绍、参数、使用流程和配件购买指引，确认该合作产品在华为智选生态中有正式产品支持；官方配件页面指向SKG官方商城，进一步说明产品品牌/供应合作关系。该证据不能证明华为终端有限公司自行研发或制造按摩仪，因此按品牌生态合作产品/渠道型竞品记录，不把SKG产品型号归为华为自研产品。"
     },
     {
       "original_id": "49",
       "name": "荣耀终端有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "荣耀官方产品目录未见自有按摩设备；荣耀亲选官方生态页出现第三方品牌按摩产品（2026-12-16）",
+      "category": "D｜渠道与商业化生态（荣耀亲选上架第三方按摩产品）；另具消费电子/可穿戴技术对标价值",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-16",
+      "official_product_source": "https://www.honor.com/cn/msale/cnqx/appmp/11shengtaipage.html",
+      "evidence_sources": [
+        "https://www.honor.com/cn/msale/cnqx/appmp/11shengtaipage.html",
+        "https://www.honor.com/cn/support/products/",
+        "https://www.silverindustry.cn/exhibitor/738"
+      ],
+      "verified_product_examples": [
+        "荣耀亲选生态页面上架“酷轻松手部按摩仪”（第三方品牌商品，非荣耀自有型号）",
+        "荣耀官方产品目录主要为手机、笔记本、智能穿戴、音频及智慧屏等，未见荣耀自有按摩设备系列"
+      ],
+      "verification_note": "荣耀官网荣耀亲选生态会场展示酷轻松手部按摩仪，证明荣耀生态渠道曾上架按摩类第三方商品；荣耀官方产品支持目录及官方产品页主要列手机、电脑、穿戴和音频等产品，未找到荣耀自有按摩设备产品线。第三方资料中的“ROVOS（荣耀）”按摩椅及型号不能据名称相近归属于荣耀终端有限公司，未纳入该公司产品线。故列D类渠道/生态，不作为A类自有按摩产品直接竞品。"
     },
     {
       "original_id": "50",
       "name": "欧姆龙健康医疗（中国）有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "政府医疗器械公开审批资料核实低频治疗器注册主体与型号；中国官网产品目录证据仍待补（2026-12-16）",
+      "category": "B｜相邻竞品（低频电疗/疼痛管理医疗器械；非机械按摩产品线）",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-16",
+      "evidence_sources": [
+        "https://www.crzb18.net/ypjg/zwfw/ggtg/qt/9C3AB8AEEEE74335BC91DC494F4B2237/index.shtml",
+        "https://www.120shop.cn/g68366585",
+        "https://www.omronhealthcare.com.tw/product/detail/29",
+        "https://www.omronhealthcare.com.tw/article/detail/60"
+      ],
+      "verified_product_examples": [
+        "低频治疗器HV-F013/HV-F013K",
+        "低频治疗器HV-F021",
+        "温热电极式低频治疗器HV-F311"
+      ],
+      "verification_note": "辽宁省药品监管相关公开审批公告列明欧姆龙健康医疗（中国）有限公司为HV-F013、HV-F013K、HV-F021及HV-F311低频治疗器注册相关主体；公开注册资料列出注册人欧姆龙（大连）有限公司及型号。欧姆龙台湾官方产品页进一步展示HV-F013低周波治疗器功能，但该台湾页面不能替代中国市场产品目录。低频电刺激/疼痛管理与按摩产品有技术及用户场景交集，但属于治疗器械范畴，不应等同机械揉捏类按摩仪，故列B类相邻竞品；中国主体与注册证的具体变更/承继关系仍需官方注册证原件核验。"
     },
     {
       "original_id": "51",
       "name": "厦门乐范健康科技有限公司",
       "region": "中国/截图原始名单",
-      "status": "原始名单保留；逐家核验中",
-      "category": "待评估",
-      "note": "原始截图名称，不代表法律主体已核实"
+      "status": "企业官网产品与品牌历程已核验；按摩贴及移动按摩产品线成立（2026-12-16）",
+      "category": "A｜直接竞品（便携式按摩贴/移动按摩产品及按摩靠垫）",
+      "note": "原始截图名称，不代表法律主体已核实",
+      "verification_date": "2026-12-16",
+      "official_product_source": "https://www.lfwellness.cn/",
+      "evidence_sources": [
+        "https://www.lfwellness.cn/",
+        "https://www.lfwellness.cn/about-us",
+        "https://patentimages.storage.googleapis.com/18/76/2e/88c19416b2318f/CN217886366U.pdf"
+      ],
+      "verified_product_examples": [
+        "乐范魔力贴（官方品牌历程称首款低频按摩贴）",
+        "乐班护腰沙发/蝶形背靠等健康办公产品",
+        "官网按全身、头部、颈部、腰部、腿部、脚部展示产品分类",
+        "CN217886366U：一种EMS加热按摩主机（专利权人包括厦门乐范健康科技有限公司及漳州奥佳华健康科技有限公司）"
+      ],
+      "verification_note": "乐范官网（页面标注2026年10月更新）确认厦门乐范健康科技品牌与多部位产品分类；品牌历程称2017年推出魔力贴并披露历史出货数据，该数字属于企业自述，不作为独立市场销量验证。国家知识产权局公开专利文本CN217886366U列出厦门乐范健康科技有限公司及漳州奥佳华健康科技有限公司为共同专利权人，涉及EMS加热按摩主机。官网当前目录具体型号和各产品当前在售状态仍需逐项核实；历史型号/销售量不直接视为当前销量。"
     }
   ],
   "overseas_discovery_candidates": [
