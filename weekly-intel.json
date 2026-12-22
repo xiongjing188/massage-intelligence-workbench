@@ -1560,6 +1560,23 @@
       "dedupe_key": "elsevier_10_1016_j_measurement_2024_116312_flexible_6axis_sensor",
       "updated_at": "2026-12-22",
       "image_check_status": "no_image_found_in_accessible_source_html"
+    },
+    {
+      "category": "全球市场研究｜按摩椅单品类市场规模",
+      "title": "Massage Chair Market (2026–2034)：IMARC按摩椅单品类市场估算",
+      "summary": "IMARC Group于2026-01-27发布的公开页面估算全球按摩椅市场2025年为41亿美元，预计2034年达到63亿美元，2026–2034年CAGR为4.66%。该报告按传统/机器人类型、产品类型、商用/家用、渠道和地区拆分。此为按摩椅单品类估算，与按摩设备大盘（还可能包含手持、颈肩、足腿等产品）不是同一统计范围。",
+      "source": "IMARC Group｜商业市场研究机构",
+      "published_at": "2026-01-27",
+      "evidence_grade": "B",
+      "verification_status": "已核验IMARC公开报告页、发布日期、基准年、2025年估算值、2034年预测值及CAGR；属于商业机构估算，不是政府统计，付费报告模型未公开。",
+      "source_url": "https://www.imarcgroup.com/global-massage-chair-market",
+      "evidence_type": "商业市场研究机构公开估算/按摩椅单品类",
+      "key_data": "2025年估算41亿美元；2034年预测63亿美元；CAGR 4.66%（2026–2034）。",
+      "rd_relevance": "提供按摩椅单品类市场规模参照，可与宽口径按摩设备市场分开观察；不能用于估算按摩枪、颈肩按摩器等其他产品的市场规模。",
+      "limitations": "商业机构估算，非政府统计；未公开完整底层数据和模型，不能与GVR/GMI/Fortune Business Insights的按摩设备大盘数值直接比较或相加。",
+      "dedupe_key": "imarc_massage_chair_market_2026_2034",
+      "updated_at": "2026-12-22",
+      "image_check_status": "no_image_found_in_accessible_source_html"
     }
   ]
 }
