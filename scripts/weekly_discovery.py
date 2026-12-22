@@ -446,8 +446,9 @@ def main():
     weekly_voc = sum(1 for x in data["items"] if str(x.get("dedupe_key", "")).startswith("voc_") and str(x.get("updated_at", "")) >= week_of)
     paper_ok = succeeded == len(QUERIES)
     news_ok = news_succeeded == len(all_news_feeds)
-    patent_ok = patent_status["status"] in ("success", "blocked_missing_credentials")
-    all_ok = paper_ok and news_ok and patent_ok
+    patent_ok = patent_status["status"] == "success"
+    voc_ok = bool(voc_candidates)
+    all_ok = paper_ok and news_ok and patent_ok and voc_ok
     any_ok = succeeded > 0 or news_succeeded > 0 or patent_status.get("configured", False)
     status = {
         "status": "success" if all_ok else ("partial" if any_ok else "failed"),
