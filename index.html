@@ -372,14 +372,14 @@ async function loadWeeklyIntelIntoDomains(){
       // Normalize release verbs and punctuation so the same event is not rendered twice.
       const normalizeTitle=value=>String(value||'').normalize('NFKC').toLowerCase()
         .replace(/(正式推出|推出|发布|上市|亮相|宣布|launches?|launched|introduces?|introduced|unveils?|announces?|new product)/g,'')
-        .replace(/[^a-z0-9\\u4e00-\\u9fff]/g,'').trim();
+        .replace(/[^a-z0-9\u4e00-\u9fff]/g,'').trim();
       const normalizeSource=value=>{
         try{
           const u=new URL(value,location.href);
-          const host=u.hostname.toLowerCase().replace(/^www\\./,'');
-          const doi=host==='doi.org'?u.pathname.replace(/^\\//,'').toLowerCase():'';
-          return doi?'doi:'+doi:host+u.pathname.replace(/\\/+$/,'').toLowerCase();
-        }catch{return String(value||'').split(/[?#]/)[0].toLowerCase().replace(/^https?:\\/\\//,'').replace(/^www\\./,'').replace(/\\/+$/,'');}
+          const host=u.hostname.toLowerCase().replace(/^www\./,'');
+          const doi=host==='doi.org'?u.pathname.replace(/^\//,'').toLowerCase():'';
+          return doi?'doi:'+doi:host+u.pathname.replace(/\/+$/,'').toLowerCase();
+        }catch{return String(value||'').split(/[?#]/)[0].toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\/+$/,'');}
       };
       const existingTitles=new Set([...panel.querySelectorAll('article.item .item-head b')]
         .map(node=>normalizeTitle(node.textContent)).filter(Boolean));
