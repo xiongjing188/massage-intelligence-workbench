@@ -61,9 +61,9 @@
   },
   "new_candidate_records": 11,
   "last_run_new_candidate_records": 0,
-  "total_records": 76,
+  "total_records": 77,
   "errors": [],
   "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
-  "canonical_source_records": 76,
-  "coverage_note": "本次自动检索成功，但专利API凭证未配置、VOC授权导入未接入；另有2条社区VOC因链接/型号/二手转述问题隔离，正式VOC保留5条可追溯社区反馈（均非已验证购买评价）。"
+  "canonical_source_records": 77,
+  "coverage_note": "本次自动检索成功但全领域覆盖未完成：专利API凭证未配置、VOC授权数据源未接入；社区VOC保留5条可追溯反馈，2条问题记录隔离。J-STAGE专题两篇不同论文已拆分为独立题录，周更正式数据现为77条。"
 }
