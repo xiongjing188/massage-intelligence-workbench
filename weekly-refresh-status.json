@@ -61,9 +61,9 @@
   },
   "new_candidate_records": 11,
   "last_run_new_candidate_records": 0,
-  "total_records": 85,
+  "total_records": 86,
   "errors": [],
   "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
-  "canonical_source_records": 85,
-  "coverage_note": "正式周更85条。已完成标题/DOI/来源URL重复检查、8条空白静态研究占位卡清理、市场口径重标和8条新来源记录。全量85条逐项原始页面/全文核验未完成；专利API凭证未配置、授权VOC数据源未接入，状态保持partial。"
+  "canonical_source_records": 86,
+  "coverage_note": "正式周更86条。已完成标题/DOI/来源URL重复检查、8条空白静态研究占位卡清理、市场口径重标、按摩椅单品类估值分离和8条新技术/研究来源记录。全量86条逐项原始页面/全文核验未完成；专利API凭证未配置、授权VOC数据源未接入，状态保持partial。"
 }
