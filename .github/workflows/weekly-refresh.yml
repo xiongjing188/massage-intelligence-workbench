@@ -57,12 +57,15 @@ jobs:
         run: |
           python - <<'PY'
           import json
+          import re
+          import unicodedata
           from pathlib import Path
           d=json.loads(Path("weekly-intel.json").read_text(encoding="utf-8"))
           required={"schema_version","week_of","updated_at","note","items"}
           assert required.issubset(d), f"missing top-level fields: {required-set(d)}"
           fields={"category","title","source","published_at","source_url","summary","key_data","evidence_type","evidence_grade","verification_status","rd_relevance","limitations","updated_at","dedupe_key"}
           seen=set()
+          seen_titles=set()
           for i,x in enumerate(d["items"],1):
               assert fields.issubset(x), f"item {i} missing {fields-set(x)}"
               assert x["evidence_grade"] in {"A","B","C","D"}
@@ -71,6 +74,11 @@ jobs:
               assert "patents.google.com/" not in x["source_url"], "third-party patent index cannot enter public intelligence"
               assert x["dedupe_key"] and x["dedupe_key"] not in seen
               seen.add(x["dedupe_key"])
+              title=unicodedata.normalize("NFKC", str(x["title"]).lower())
+              title=re.sub(r"(正式推出|推出|发布|上市|亮相|宣布|launches?|launched|introduces?|introduced|unveils?|announces?|new product)", "", title, flags=re.I)
+              title=re.sub(r"[^a-z0-9\\u4e00-\\u9fff]", "", title)
+              assert not title or title not in seen_titles, f"duplicate normalized title/event: {x['title']}"
+              if title: seen_titles.add(title)
           print(f"Validated {len(d['items'])} cumulative records.")
           PY
       - name: Commit refreshed data and run status
