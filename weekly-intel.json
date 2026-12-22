@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "week_of": "2026-12-21",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "note": "正式展示准入：政府与公共机构、国际组织、权威媒体、科研与学术出版机构、专业协会/研究机构、企业等经核验具备公信力或专业能力的机构均可作为来源。媒体原创报道须标注媒体报道，不得表述为官方确认；聚合RSS仅作发现线索。专利法律事实须回查专利局记录；VOC须来自可追溯用户原始评价。图片仅展示对应原始资料中可确认的一张核心图片，无图或无法确认则不展示。自动新增资料按题录、全文及原始证据核验程度分别标注。",
   "items": [
     {
@@ -1366,6 +1366,62 @@
       "updated_at": "2026-12-21",
       "dedupe_key": "epmc_doi_10_20944_preprints202612_1560_v1",
       "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+    },
+    {
+      "category": "前沿科研与论文｜按摩相关研究候选",
+      "title": "The Effect of Oketani Breast Massage on Expressed Breast Milk Volume and Premature Breastfeeding Behavior.",
+      "source": "Europe PMC｜Journal of human lactation : official journal of International Lactation Consultant Association｜Rezaei Shoja F, Sadeghi T, Babazadeh R, Faramarzi Garmroudi R, Shojaei P",
+      "published_at": "2026-12-19",
+      "source_url": "https://doi.org/10.1177/08903344261506586",
+      "summary": "<h4>Background</h4>Mothers of preterm infants admitted to neonatal intensive care units (NICUs) frequently encounter significant challenges, including delayed lactogenesis, insufficient milk volume, and complex breastfeeding difficulties.<h4>Methods</h4>This randomized controlled trial enrolled 70 mothers of preterm infants (32-36 weeks) admitted to the NICU via convenience sampling. Participants were randomly allocated to either the Oketani breast massage intervention group or the control group. The intervention group received Oketani breast massage twice daily (morning and afternoon sessions, each lasting 20 minutes with a 6-hour interval) for 3 consecutive days postpartum, while the control group received routine hospital care. Expressed breast milk volume was recorded using a standard measurement chart, and infant feeding behavior was evaluated using the Preterm Infant Breastfeedi...",
+      "key_data": "自动采集仅提取书目信息/摘要；未从全文核验量化实验数据。",
+      "evidence_type": "Europe PMC公开文献数据库记录",
+      "evidence_grade": "C",
+      "verification_status": "已核验Europe PMC书目信息与原始记录链接；全文方法、实验数据及适用边界待人工核验。",
+      "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
+      "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "updated_at": "2026-12-22",
+      "dedupe_key": "epmc_doi_10_1177_08903344261506586",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+    },
+    {
+      "category": "前沿科研与论文｜软体机器人与可穿戴候选",
+      "title": "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics.",
+      "source": "Europe PMC｜Small (Weinheim an der Bergstrasse, Germany)｜Liao Y, McClelland J, Ma X, Zhang Y",
+      "published_at": "2026-12-19",
+      "source_url": "https://doi.org/10.1002/smll.77317",
+      "summary": "Additive manufacturing (AM) of functional devices increasingly requires the integration of complex 3D architectures, dissimilar materials, microscale features, and embedded functionalities, which is difficult to achieve using any single AM method. Here, we present a convergent additive manufacturing (CAM) strategy that combines aerosol jet printing (AJP) with liquid crystal display (LCD) printing, two processes with complementary feature-size and material ranges. LCD printing rapidly constructs complex 3D matrices from rigid, elastomeric, and hydrogel materials, while AJP locally deposits high-resolution sacrificial and conductive features that can be encapsulated directly by subsequent LCD layers. Their coordinated operation enables embedded microfluidic channels as narrow as approximately 10 µm and metal- or conductive-polymer-based electronics within deformable and nonplanar 3D str...",
+      "key_data": "自动采集仅提取书目信息/摘要；未从全文核验量化实验数据。",
+      "evidence_type": "Europe PMC公开文献数据库记录",
+      "evidence_grade": "C",
+      "verification_status": "已核验Europe PMC书目信息与原始记录链接；全文方法、实验数据及适用边界待人工核验。",
+      "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
+      "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "updated_at": "2026-12-22",
+      "dedupe_key": "epmc_doi_10_1002_smll_77317",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+    },
+    {
+      "category": "前沿科研与论文｜按摩相关研究候选",
+      "title": "Association of Compound Essential Oil Acupoint Massage with Ambulatory Blood Pressure and Emotional Scores in Older Adults with Primary Hypertension Complicated by Anxiety and Depressive Symptoms: A Prospective Observational Study.",
+      "source": "Europe PMC｜Clinical interventions in aging｜Wang Y, Wen X, Tu L, Wang F, Jin J",
+      "published_at": "2026-12-15",
+      "source_url": "https://doi.org/10.2147/cia.s660232",
+      "summary": "<h4>Purpose</h4>To evaluate the association of compound essential oil acupoint massage with 24-h ambulatory blood pressure and emotional symptoms in older adults with primary hypertension complicated by anxiety and depressive symptoms.<h4>Patients and methods</h4>This single-center prospective observational cohort study enrolled 100 patients. The decision to receive compound essential oil acupoint massage was made as part of routine clinical care before enrollment and was not assigned by the study protocol. Patients were classified into a massage-exposed group (n=50) and a comparison group (n=50). The primary outcome was the baseline-adjusted between-group difference in 24-h mean systolic blood pressure (SBP) at week 12. Secondary outcomes included other ambulatory blood pressure measures, nighttime SBP dipping rate, GAD-7 and PHQ-9 scores, and safety.<h4>Results</h4>The primary analy...",
+      "key_data": "自动采集仅提取书目信息/摘要；未从全文核验量化实验数据。",
+      "evidence_type": "Europe PMC公开文献数据库记录",
+      "evidence_grade": "C",
+      "verification_status": "已核验Europe PMC书目信息与原始记录链接；全文方法、实验数据及适用边界待人工核验。",
+      "rd_relevance": "待结合全文判断其与按摩产品的技术迁移价值；本条不自动生成工程结论。",
+      "limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "updated_at": "2026-12-22",
+      "dedupe_key": "epmc_doi_10_2147_cia_s660232",
+      "image_url": "https://www.dovepress.com/assets/img/flags/cn.png",
+      "image_alt": "Chinese website (中文网站)",
+      "image_credit": "图片取自该条资料原始发布页面：https://www.dovepress.com/association-of-compound-essential-oil-acupoint-massage-with-ambulatory-peer-reviewed-fulltext-article-CIA",
+      "image_source_url": "https://www.dovepress.com/association-of-compound-essential-oil-acupoint-massage-with-ambulatory-peer-reviewed-fulltext-article-CIA",
+      "image_verification": "source_page_metadata_extracted",
+      "image_check_status": "image_found_and_attached"
     }
   ]
 }

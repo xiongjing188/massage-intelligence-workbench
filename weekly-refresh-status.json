@@ -1,22 +1,22 @@
 {
   "status": "success",
-  "last_run_at": "2026-12-21T10:07:38+08:00",
-  "last_success_at": "2026-12-21T10:07:38+08:00",
+  "last_run_at": "2026-12-22T11:41:23+08:00",
+  "last_success_at": "2026-12-22T11:41:23+08:00",
   "week_of": "2026-12-21",
   "sources": {
     "europe_pmc": {
       "status": "success",
       "queries_attempted": 6,
       "queries_succeeded": 6,
-      "last_run_new_records": 8,
-      "weekly_new_records": 8
+      "last_run_new_records": 3,
+      "weekly_new_records": 11
     },
     "google_news_rss": {
       "status": "success",
       "feeds_attempted": 22,
       "feeds_succeeded": 22,
-      "last_run_new_records": 38,
-      "weekly_new_records": 38,
+      "last_run_new_records": 13,
+      "weekly_new_records": 13,
       "storage": "candidate-news-discovery.csv only",
       "coverage_note": "非官方聚合RSS，仅用于发现；不进入weekly-intel.json，不作为网站正式情报展示。每条必须回查企业/出版商官方原文。"
     },
@@ -40,8 +40,8 @@
       "source": "voc-import.csv"
     }
   },
-  "paper_new_candidate_records": 8,
-  "news_new_candidate_records": 38,
+  "paper_new_candidate_records": 11,
+  "news_new_candidate_records": 13,
   "patent_new_candidate_records": 0,
   "voc_new_candidate_records": 0,
   "patent_status": {
@@ -59,10 +59,10 @@
     },
     "errors": []
   },
-  "new_candidate_records": 46,
-  "last_run_new_candidate_records": 46,
-  "total_records": 75,
+  "new_candidate_records": 24,
+  "last_run_new_candidate_records": 16,
+  "total_records": 78,
   "errors": [],
   "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
-  "canonical_source_records": 75
+  "canonical_source_records": 78
 }
