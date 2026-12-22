@@ -24,6 +24,7 @@ jobs:
           python - <<'PY'
           import json
           import re
+          import unicodedata
           from pathlib import Path
           from urllib.parse import unquote, urlsplit
           data = json.loads(Path("weekly-intel.json").read_text(encoding="utf-8"))
@@ -60,6 +61,7 @@ jobs:
           allowed_grades = {"A", "B", "C", "D"}
           seen = set()
           seen_sources = set()
+          seen_titles = set()
           for n, item in enumerate(data["items"], 1):
               missing = required_item - item.keys()
               if missing:
@@ -76,5 +78,12 @@ jobs:
               if identity in seen_sources:
                   raise SystemExit(f"Item {n}: duplicate canonical source identity {identity}")
               seen_sources.add(identity)
+              title = unicodedata.normalize("NFKC", str(item.get("title", "")).lower())
+              title = re.sub(r"(正式推出|推出|发布|上市|亮相|宣布|launches?|launched|introduces?|introduced|unveils?|announces?|new product)", "", title, flags=re.I)
+              title = re.sub(r"[^a-z0-9\\u4e00-\\u9fff]", "", title)
+              if title and title in seen_titles:
+                  raise SystemExit(f"Item {n}: duplicate normalized title/event {title}")
+              if title:
+                  seen_titles.add(title)
           print(f"Validated {len(data['items'])} weekly intelligence records and unique source identities.")
           PY
