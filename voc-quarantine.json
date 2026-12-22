@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-22",
+  "note": "以下记录从正式VOC展示区暂时隔离。不是删除；只有原始帖子可访问且型号/体验内容核对完成后才可重新入库。",
+  "items": [
+    {
+      "category": "全球用户VOC｜海外社区反馈",
+      "title": "OSIM uDream AI：用户报告交付周期长、分件组装与售后响应慢",
+      "summary": "Reddit r/MassageChairReview用户自述购买OSIM uDream AI后等待超过两个月，产品以多件形式送达，需组装；联系售后后最快技师预约仍需等待约6天，并表达对客服响应的不满。该反馈反映高价按摩椅的交付、安装和售后服务体验，不代表产品功能本身失效。",
+      "source": "Reddit｜r/MassageChairReview公开用户讨论",
+      "published_at": "2026-08-26",
+      "evidence_grade": "C",
+      "verification_status": "已定位公开讨论及用户第一人称购买/交付描述；订单与购买状态未独立验证，不能视为平台已购评价。",
+      "source_url": "https://www.reddit.com/r/MassageChairReview/comments/1tt84dr/my_first_year_review_on_of_the_osim_udream_pro/",
+      "evidence_type": "public_community_voc",
+      "key_data": "型号：OSIM uDream AI（评论者表述）；用户自述等待超过2个月、分件交付、售后技师预约等待约6天。",
+      "rd_relevance": "补充高客单价按摩椅的非功能VOC：物流时效、入户安装、分件组装、售后响应和维修预约应纳入产品体验闭环。",
+      "limitations": "单一评论者自述，未验证订单、地区、具体型号版本和服务合同；不能推断OSIM整体售后水平。",
+      "dedupe_key": "reddit_voc_osim_udream_ai_service_20260826",
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "quarantine_reason": "原始链接本次未能访问；帖子路径指向uDream Pro，而记录写为uDream AI，型号不一致，暂不正式展示。"
+    },
+    {
+      "category": "全球用户VOC｜海外社区反馈",
+      "title": "按摩椅空间占用与最低档力度：用户转述家人使用体验",
+      "summary": "Reddit r/GenXWomen讨论按摩椅是否值得购买时，一名评论者转述其父亲曾使用按摩椅，认为设备占地很大，颈肩按摩效果不突出，并提到因使用者身体状况，最低档挤压力仍然过强。该记录属于二手转述，主要作为空间与力度可调性风险线索。",
+      "source": "Reddit｜r/GenXWomen公开用户讨论",
+      "published_at": "2026-11-28",
+      "evidence_grade": "D",
+      "verification_status": "已定位公开讨论；评论者为家人转述，未确认品牌、型号、购买状态和使用者情况，证据等级D，仅作探索线索。",
+      "source_url": "https://www.reddit.com/r/GenXWomen/comments/1xsg8wd/after_years_of_sore_shoulders_from_a_desk_job_are/",
+      "evidence_type": "public_community_voc",
+      "key_data": "反馈主题：按摩椅占地、颈肩覆盖不足、最低档力度仍偏强；二手转述，型号未知。",
+      "rd_relevance": "可用于提醒产品定义同时考虑占地、颈肩覆盖、最低档输出和个体化力度下限。",
+      "limitations": "二手转述且无型号，不能归因于特定品牌或产品；不能用于量化市场满意度。",
+      "dedupe_key": "reddit_voc_massage_chair_space_min_intensity_20261128",
+      "updated_at": "2026-12-14",
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "quarantine_reason": "原始链接本次未能访问；内容为家人二手转述且无品牌/型号，原证据等级D，不符合正式VOC入库要求。"
+    }
+  ]
+}
