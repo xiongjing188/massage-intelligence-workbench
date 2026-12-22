@@ -199,6 +199,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
     <p><b>控制方案：</b>分层控制：轨迹生成+导纳/阻抗或力反馈层；记录峰值力、平均力、保持段力偏差、主频/节律和接触中断</p><p><b>体验/安全收益：</b>降低“轨迹看起来相似但实际施力偏差大”的风险；有望提升不同用户/部位的一致性</p>
     <p><b>风险与验证：</b>单专家研究不能直接转化成量产控制参数；需防止闭环振荡、冲击和误判；</p>
     <small>依据：<a href="https://journals.sagepub.com/doi/10.1177/00368504261490723" target="_blank" rel="noopener">单专家按摩手法运动-力学复现研究 ↗</a>；<a href="https://revistas.udc.gal/index.php/JA_CEA/article/view/12150" target="_blank" rel="noopener">机器人按摩自适应导纳控制研究 ↗</a>｜记录：RDO-20261208-002</small></article></div>
+<div class="panel searchable"><h3>06｜全球按摩仪用户VOC</h3><div class="section-note">当前保留5条可追溯海外社区体验反馈，均为社区自述而非平台已验证购买评价；仅用于发现问题和形成验证假设，不计算发生率。2条来源/型号不符合准入的记录已隔离，见<a href="./voc-quarantine.json" target="_blank" rel="noopener">VOC隔离记录 ↗</a>。国内电商授权买家评价尚未接入，不将其标记为已覆盖。</div></div>
 </section>
 <section id="cross-industry" class="page"><h2>跨行业技术成果与迁移案例</h2><div class="panel"><h3>已纳入的跨行业研究线索</h3><div class="item"><b>机器人按摩与力控</b><p>关注机械臂末端力/力矩传感、导纳控制、轨迹与接触力分层控制。现有资料线索：<a href="https://revistas.udc.gal/index.php/JA_CEA/article/view/12150" target="_blank" rel="noopener">机器人按摩自适应导纳力控制研究 ↗</a></p></div><div class="item"><b>软体机器人与可穿戴气动执行器</b><p>关注柔性执行器、执行端力反馈、气动迟滞补偿和长期耐久。现有资料线索：<a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500365" target="_blank" rel="noopener">可穿戴气动仿生按摩执行器研究 ↗</a></p></div><div class="item"><b>机器人示教与动作复现</b><p>关注专家动作采集、运动学/动力学特征、DTW时序对齐与复现评价。现有资料线索：<a href="https://journals.sagepub.com/doi/10.1177/00368504261490723" target="_blank" rel="noopener">按摩手法运动与力学特征复现研究 ↗</a></p></div></div>
 <div class="panel"><h3>深度案例｜跨行业技术成果累计库（最新收集置顶）</h3>
@@ -322,7 +323,8 @@ async function loadWeeklyIntelIntoDomains(){
     {prefix:'全球技术研究',heading:'02｜全球按摩仪技术研究'},
     {prefix:'全球专利情报',heading:'03｜全球按摩仪专利情报'},
     {prefix:'全球竞品研究',heading:'04｜全球按摩仪竞品研究'},
-    {prefix:'前沿科研与论文',heading:'05｜前沿科研与论文'}
+    {prefix:'前沿科研与论文',heading:'05｜前沿科研与论文'},
+    {prefix:'全球用户VOC',heading:'06｜全球按摩仪用户VOC'}
   ];
   const dateKey=value=>{
     const m=String(value??'').match(/(20\d{2})(?:[-/.年](\d{1,2}))?(?:[-/.月](\d{1,2}))?/);
