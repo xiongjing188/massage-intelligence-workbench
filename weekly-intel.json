@@ -443,15 +443,16 @@
       "source": "IEEE / 2024 International Conference on Robotics, Intelligent Control and Artificial Intelligence",
       "published_at": "2025-03-13",
       "evidence_grade": "B",
-      "verification_status": "已核验IEEE Xplore题名、会议、DOI及摘要；全文实验细节待核",
-      "source_url": "https://ieeexplore.ieee.org/document/10911183/",
+      "verification_status": "已核验IEEE Xplore原始记录：题名、2024 RICAI会议、会议日期、DOI及摘要匹配；本次可核验摘要，全文实验细节待核。",
+      "source_url": "https://doi.org/10.1109/RICAI64321.2024.10911183",
       "evidence_type": "IEEE会议论文摘要/索引记录",
       "key_data": "摘要披露视觉骨骼识别与六维力传感器融合；未核验量化性能数据。",
       "rd_relevance": "为人体位置定位与接触力判断分工提供技术路线参考，避免单一传感器承担定位和力度估计。",
       "limitations": "尚未取得全文，算法细节、样本量、实验条件和量化性能待核；不作为已验证性能结论。",
       "updated_at": "2026-12-09",
       "dedupe_key": "ieeexplore_ieee_org_document_10911183",
-      "image_check_status": "no_image_found_in_accessible_source_html"
+      "image_check_status": "no_image_found_in_accessible_source_html",
+      "doi": "10.1109/RICAI64321.2024.10911183"
     },
     {
       "category": "前沿科研与论文｜按摩相关研究候选",
