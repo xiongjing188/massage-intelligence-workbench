@@ -36,7 +36,9 @@ def source_identity(item):
         return "pmc:PMC" + match.group(1)
     if url:
         parsed = urlparse(url)
-        return "url:" + (parsed.netloc.lower() + parsed.path.rstrip("/").lower())
+        host = parsed.netloc.lower().removeprefix("www.")
+        path = re.sub(r"/+", "/", parsed.path).rstrip("/").lower()
+        return "url:" + host + path
     key = str(item.get("dedupe_key", "") or "").strip()
     return "key:" + key if key else ""
 
