@@ -1,7 +1,7 @@
 {
-  "status": "success",
+  "status": "partial",
   "last_run_at": "2026-12-22T11:42:08+08:00",
-  "last_success_at": "2026-12-22T11:42:08+08:00",
+  "last_success_at": null,
   "week_of": "2026-12-21",
   "sources": {
     "europe_pmc": {
@@ -64,5 +64,6 @@
   "total_records": 78,
   "errors": [],
   "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
-  "canonical_source_records": 78
+  "canonical_source_records": 78,
+  "coverage_note": "本次检索程序运行成功，但全领域覆盖未完成：EPO OPS/USPTO ODP凭证未配置，VOC授权原始数据未导入；因此不得显示为全量成功。"
 }
