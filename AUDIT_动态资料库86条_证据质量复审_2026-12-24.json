@@ -264,7 +264,12 @@
       "audit_status": "PubMed及作者团队成果页交叉核验",
       "audit_conclusion": "确认单体水凝胶软体机器鱼研究、摘要中的模量编程和游速/推力结果。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197855/",
-      "grade_action": "保留C；机器鱼指标不等于按摩器性能。"
+      "grade_action": "保留C；机器鱼指标不等于按摩器性能。",
+      "fulltext_review_status": "已审读Science Advances/PMC开放全文正文与Materials and Methods（13页）；补充材料未逐项审查",
+      "fulltext_findings": "研究以PVA/DMSO共非溶剂凝胶化，通过空间温度场在单体水凝胶内形成连续刚度梯度。−20至40°C凝胶化温度对应拉伸模量约45–520kPa、压缩模量约85–816kPa；100%应变循环1000次后峰值应力约下降5%。核心增强鱼体在7000次驱动后内部磨损比全软结构低45%；鱼尾最高游速约1.58体长/s、最大推力70.2mN；湖泊测试约30cm/s。鱼体性能试验含不同尾部/体部对照，能耗评估N=6（两件独立制备水凝胶体、每件三次重复）。",
+      "method_and_evidence": "全文描述PVA/DMSO配比筛选、不同温度凝胶化、SEM/WAXS/SAXS、拉伸/压缩模量、1000次循环加载、7000次机器人驱动磨损比较、鱼尾游速/推力测试和湖泊环境测试。研究对象为水下机器人，不是按摩器。",
+      "consumer_transfer": "可迁移连续刚度梯度、软硬过渡和结构化承载路径的设计思路；可在按摩头软垫/支撑件上用现有材料与模具工艺试制渐变硬度，比较贴合、压力集中、回弹和疲劳。",
+      "remaining_limits": "PVA/DMSO水凝胶涉及溶胀、含液和密封问题；皮肤接触、卫生、长期环境稳定和量产工艺未验证。鱼体游速/推力/7000次循环不能作为按摩器力值、舒适度或寿命指标。"
     },
     {
       "record_no": 70,
@@ -578,12 +583,12 @@
     "c_grade_source_triage_completed": 29,
     "c_grade_source_matched_or_partially_matched": 28,
     "c_grade_held_for_source_mismatch": 1,
-    "c_grade_fulltext_or_full_context_reviews_pending": 26,
+    "c_grade_fulltext_or_full_context_reviews_pending": 25,
     "grade_changes": 0,
     "ab_grade_records_pending": 57,
-    "c_grade_fulltext_reviews_completed": 3,
+    "c_grade_fulltext_reviews_completed": 4,
     "c_grade_fulltext_reviews_partial_or_blocked": 2,
-    "c_grade_fulltext_reviews_pending": 24
+    "c_grade_fulltext_reviews_pending": 23
   },
-  "note": "截至2026-12-24：29条C级完成来源初筛；其中3条已完成全文审读（记录5、6、71），记录27与35完成摘要/机构摘要复核但全文未审读，另24条仍待全文/完整上下文审查。记录36仍暂停正式展示。所有历史等级未调整。"
+  "note": "截至2026-12-24：29条C级完成来源初筛；其中4条已完成全文审读（记录5、6、69、71），记录27与35完成摘要/机构摘要复核但全文未审读，另23条仍待全文/完整上下文审查。记录36仍暂停正式展示。所有历史等级未调整。"
 }
