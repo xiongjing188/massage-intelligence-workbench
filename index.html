@@ -21,7 +21,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 #competitor-stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0}#competitor-filters{margin:10px 0}#competitor-filters button{border:0;cursor:pointer;padding:7px 12px}@media(max-width:760px){#competitor-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.shell{display:block}aside{position:relative;height:auto;padding:10px;border:0}.brand{padding:5px 8px 10px}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;width:auto}header{padding:20px;display:block}.header-meta{text-align:left;margin-top:8px}.stats{grid-template-columns:repeat(2,1fr)}.metric-grid,.two-col{grid-template-columns:1fr}.content{padding:14px}}
 
-.quick-read{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:9px;margin:12px 0 4px;padding:12px;background:#f7faff;border:1px solid #e1eaf6;border-radius:10px}.quick-read>div{min-width:0}.quick-read b{display:block;color:#315477;font-size:11px;margin-bottom:4px}.quick-read p{font-size:12px!important;line-height:1.55;margin:0!important;color:#34445a}.quick-read .missing{color:#8a5a19}.evidence-map{margin:14px 0 18px;padding:14px;background:#f8fbff;border:1px solid #dce7f4;border-radius:11px}.evidence-map h4{margin:0 0 5px;color:var(--navy);font-size:15px}.evidence-map-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}.evidence-topic{background:#fff;border:1px solid var(--line);border-radius:9px;padding:12px;min-width:0}.evidence-topic>b{display:block;font-size:13px;color:#23476e}.evidence-topic .muted{font-size:11px}.evidence-topic ul{margin:8px 0 0;padding-left:17px}.evidence-topic li{font-size:12px;margin:5px 0;line-height:1.45}.evidence-topic a{font-weight:600}.evidence-hit{color:#64748b;font-size:11px}@media(max-width:900px){.evidence-map-list{grid-template-columns:1fr}}.intel-guide{border-left:4px solid var(--navy);background:#f7faff;padding:14px 16px;border-radius:10px;margin:12px 0 16px}.intel-guide p{margin:5px 0;font-size:13px}.intel-guide strong{color:var(--navy)}.domain-map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}.domain-map>div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px}.domain-map b{font-size:13px;display:block}.domain-map span{font-size:11px;color:var(--muted);display:block;margin-top:4px}@media(max-width:900px){.quick-read{grid-template-columns:1fr}.domain-map{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.quick-read{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:9px;margin:12px 0 4px;padding:12px;background:#f7faff;border:1px solid #e1eaf6;border-radius:10px}.quick-read>div{min-width:0}.quick-read b{display:block;color:#315477;font-size:11px;margin-bottom:4px}.quick-read p{font-size:12px!important;line-height:1.55;margin:0!important;color:#34445a}.quick-read .missing{color:#8a5a19}.evidence-map{margin:14px 0 18px;padding:14px;background:#f8fbff;border:1px solid #dce7f4;border-radius:11px}.evidence-map h4{margin:0 0 5px;color:var(--navy);font-size:15px}.evidence-map-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}.evidence-topic{background:#fff;border:1px solid var(--line);border-radius:9px;padding:12px;min-width:0}.evidence-topic>b{display:block;font-size:13px;color:#23476e}.evidence-topic .muted{font-size:11px}.evidence-topic ul{margin:8px 0 0;padding-left:17px}.evidence-topic li{font-size:12px;margin:5px 0;line-height:1.45}.evidence-topic a{font-weight:600}.evidence-hit{color:#64748b;font-size:11px}@media(max-width:900px){.evidence-map-list{grid-template-columns:1fr}}.intel-guide{border-left:4px solid var(--navy);background:#f7faff;padding:14px 16px;border-radius:10px;margin:12px 0 16px}.intel-guide p{margin:5px 0;font-size:13px}.intel-guide strong{color:var(--navy)}.intel-guide .subcard{height:100%}#evidence-quality-standard{border-left:4px solid #315c8c}#evidence-quality-standard .muted{font-size:12px}.domain-map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}.domain-map>div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px}.domain-map b{font-size:13px;display:block}.domain-map span{font-size:11px;color:var(--muted);display:block;margin-top:4px}@media(max-width:900px){.quick-read{grid-template-columns:1fr}.domain-map{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head>
 <body><div class="shell"><aside><div class="brand">🌐 全球按摩仪<br>行业情报网</div><nav class="nav">
 <button class="active" data-page="dashboard">⌂　首页</button><button data-page="intel">▤　情报资料</button><button data-page="cross-industry">⇄　跨行业技术成果</button><button data-page="standard">▣　研究框架与来源体系</button></nav></aside>
@@ -143,6 +143,22 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <div><b>06 VOC</b><span>原始反馈、问题分类、样本与购买验证</span></div>
 <div><b>07 研发机会</b><span>证据链、技术路径、风险与验证方案</span></div>
 </div>
+</div>
+<div class="panel intel-guide" id="evidence-quality-standard">
+<h3>证据质量判读｜统一标准与当前标记说明</h3>
+<p><strong>先区分三件事：</strong>①来源与内容是否核验；②研究采用了什么证据/验证方法；③结果能否迁移到消费级按摩产品。三者不能互相替代，也不合并成一个“可信度分数”。</p>
+<div class="two-col">
+<div class="subcard"><b>来源与内容核验层级（后续统一采用）</b>
+<p><b>A｜原始来源充分核验：</b>已检查原始发布页/全文或官方记录，并核对本条关键事实、日期及链接；不代表研究结论必然正确。</p>
+<p><b>B｜原始来源部分核验：</b>已核对原始题录、摘要、官方公告或可访问片段，但全文方法、数据或关键条件尚未完整审读。</p>
+<p><b>C｜有限核验：</b>主要依据索引/二手报道/社区自述/预印本或受限页面；关键细节、原始材料或独立佐证仍有缺口。</p>
+<p class="muted">以上是今后统一复审的判定口径，不代表历史A/B/C已经按此口径逐条重评。</p></div>
+<div class="subcard"><b>研究证据与消费级迁移性（独立判断）</b>
+<p><b>研究证据：</b>明确记录资料类型及实际验证阶段，例如理论/仿真、材料或部件台架、系统样机、人体试验、临床研究、量产产品验证。只按原文披露填写。</p>
+<p><b>样本与方法：</b>记录样本量、对照组、随机/盲法、测量方法、统计结果；未披露就写“未披露”，不从摘要或标题猜测。</p>
+<p><b>消费级迁移性：</b>单独评估结构尺寸、成本、功耗、噪声、耐久、舒适性、安全、不同体型适配和量产工艺。没有对应验证时标“尚未验证”，不能由论文等级或来源等级代替。</p></div>
+</div>
+<p><strong>当前历史数据处理：</strong>资料库已有86条动态记录，原有A/B/C标签暂保留，但尚无逐条统一复评依据，因此页面会明确标注为“历史等级（待统一复审）”，不把它包装成已校准的质量评分。现有“证据类型、核验状态、证据边界”继续按原始记录展示；缺少独立字段的研究阶段、样本信息和消费级迁移性不自动补值。</p>
 </div>
 <input class="searchbar" id="search" placeholder="搜索市场、技术主题、企业、新品、论文、VOC或研发机会…">
 <div class="panel searchable"><h3>01｜全球按摩仪市场研究</h3><div class="section-note">重点看市场量级、增长预测、地区/品类结构与统计口径差异；不把商业估算冒充官方统计。</div>
@@ -504,7 +520,7 @@ async function loadWeeklyIntelIntoDomains(){
     const link=url.startsWith('https://')||url.startsWith('http://')
       ?'<a href="'+esc(url)+'" target="_blank" rel="noopener">原始来源/出版页 ↗</a>'
       :'<span class="muted">原始链接待补</span>';
-    const pill=[item.evidence_grade?'证据 '+item.evidence_grade:'',item.evidence_type||''].filter(Boolean).join('｜')||'待核验线索';
+    const pill=[item.evidence_grade?'历史等级 '+item.evidence_grade+'（待统一复审）':'未评级',item.evidence_type||'资料类型未注明'].join('｜');
     const p=(label,value)=>value?'<p><b>'+label+'：</b>'+esc(cleanSourceText(value)).replace(/\\n/g,'<br>')+'</p>':'';
     const rawImage=Array.isArray(item.image_url)?item.image_url[0]:item.image_url;
     const imageUrl=typeof rawImage==='string'&&/^https?:\/\//i.test(rawImage)?rawImage:'';
@@ -512,7 +528,9 @@ async function loadWeeklyIntelIntoDomains(){
     return '<article class="item weekly-domain-item">'+
       '<div class="item-head"><b>'+esc(item.title)+'</b><span class="pill">'+esc(pill)+'</span></div>'+
       p('来源',item.source)+p('核心内容',item.summary)+p('关键数据',item.key_data)+
-      p('研发价值',item.rd_relevance)+p('核验状态',item.verification_status)+p('证据边界',item.limitations)+
+      p('研发价值',item.rd_relevance)+p('来源与内容核验记录',item.verification_status)+
+      p('研究/验证阶段（仅按原始字段）',item.validation_stage)+p('样本与实验信息（仅按原始字段）',item.sample_info)+
+      p('消费级迁移性（仅按原始字段）',item.consumer_transferability)+p('证据边界',item.limitations)+
       '<small>发布日期：'+esc(item.published_at||'未注明')+'｜所属方向：'+esc(item.category||'')+'｜'+link+'</small>'+
       image+'</article>';
   };
