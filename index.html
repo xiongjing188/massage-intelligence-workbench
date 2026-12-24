@@ -21,7 +21,7 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 #competitor-stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0}#competitor-filters{margin:10px 0}#competitor-filters button{border:0;cursor:pointer;padding:7px 12px}@media(max-width:760px){#competitor-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.shell{display:block}aside{position:relative;height:auto;padding:10px;border:0}.brand{padding:5px 8px 10px}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;width:auto}header{padding:20px;display:block}.header-meta{text-align:left;margin-top:8px}.stats{grid-template-columns:repeat(2,1fr)}.metric-grid,.two-col{grid-template-columns:1fr}.content{padding:14px}}
 
-.quick-read{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:9px;margin:12px 0 4px;padding:12px;background:#f7faff;border:1px solid #e1eaf6;border-radius:10px}.quick-read>div{min-width:0}.quick-read b{display:block;color:#315477;font-size:11px;margin-bottom:4px}.quick-read p{font-size:12px!important;line-height:1.55;margin:0!important;color:#34445a}.quick-read .missing{color:#8a5a19}.intel-guide{border-left:4px solid var(--navy);background:#f7faff;padding:14px 16px;border-radius:10px;margin:12px 0 16px}.intel-guide p{margin:5px 0;font-size:13px}.intel-guide strong{color:var(--navy)}.domain-map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}.domain-map>div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px}.domain-map b{font-size:13px;display:block}.domain-map span{font-size:11px;color:var(--muted);display:block;margin-top:4px}@media(max-width:900px){.quick-read{grid-template-columns:1fr}.domain-map{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.quick-read{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:9px;margin:12px 0 4px;padding:12px;background:#f7faff;border:1px solid #e1eaf6;border-radius:10px}.quick-read>div{min-width:0}.quick-read b{display:block;color:#315477;font-size:11px;margin-bottom:4px}.quick-read p{font-size:12px!important;line-height:1.55;margin:0!important;color:#34445a}.quick-read .missing{color:#8a5a19}.evidence-map{margin:14px 0 18px;padding:14px;background:#f8fbff;border:1px solid #dce7f4;border-radius:11px}.evidence-map h4{margin:0 0 5px;color:var(--navy);font-size:15px}.evidence-map-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}.evidence-topic{background:#fff;border:1px solid var(--line);border-radius:9px;padding:12px;min-width:0}.evidence-topic>b{display:block;font-size:13px;color:#23476e}.evidence-topic .muted{font-size:11px}.evidence-topic ul{margin:8px 0 0;padding-left:17px}.evidence-topic li{font-size:12px;margin:5px 0;line-height:1.45}.evidence-topic a{font-weight:600}.evidence-hit{color:#64748b;font-size:11px}@media(max-width:900px){.evidence-map-list{grid-template-columns:1fr}}.intel-guide{border-left:4px solid var(--navy);background:#f7faff;padding:14px 16px;border-radius:10px;margin:12px 0 16px}.intel-guide p{margin:5px 0;font-size:13px}.intel-guide strong{color:var(--navy)}.domain-map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}.domain-map>div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px}.domain-map b{font-size:13px;display:block}.domain-map span{font-size:11px;color:var(--muted);display:block;margin-top:4px}@media(max-width:900px){.quick-read{grid-template-columns:1fr}.domain-map{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head>
 <body><div class="shell"><aside><div class="brand">🌐 全球按摩仪<br>行业情报网</div><nav class="nav">
 <button class="active" data-page="dashboard">⌂　首页</button><button data-page="intel">▤　情报资料</button><button data-page="cross-industry">⇄　跨行业技术成果</button><button data-page="standard">▣　研究框架与来源体系</button></nav></aside>
@@ -58,6 +58,11 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <h3>研发决策层｜证据链与验证任务</h3>
 <p class="muted">把现有资料按“用户问题 → 竞品现状 → 技术/科研证据 → 专利边界 → 工程验证”组织。下列是当前资料可支持的研究假设，不代表已证明用户需求、产品效果或量产可行性；证据缺口明确保留。</p>
 <div class="section-note"><b>当前证据状态：</b>技术/科研端已有若干可追溯研究；但当前VOC只有5条海外社区体验反馈，缺少国内电商授权买家评价；竞品动态13条不能代表全行业覆盖；专利正式记录为0且采集凭证未配置。因此，四个方向均不能仅凭论文直接立项。</div>
+<div class="evidence-map" id="evidence-link-map">
+<h4>资料关联索引｜自动关键词匹配，待人工确认</h4>
+<p class="muted">以下关联只表示资料正文出现了相同技术/问题关键词，不代表该资料已经证明用户需求、技术效果或产品可行性。点击条目可跳转至情报资料原卡，按原文复核。</p>
+<div class="evidence-map-list" id="evidence-map-list"><p class="muted">正在整理现有资料关联……</p></div>
+</div>
 <div class="item">
 <div class="item-head"><b>机会A｜接触力感知与自适应控制</b><span class="pill">验证优先级：高｜先做低成本台架验证</span></div>
 <p><b>证据链：</b>技术/科研证据：气动仿生肩颈样机已展示执行端薄膜应力传感、标定换算、前馈补偿与PID反馈；柔性六维力/力矩传感研究提供多轴测量思路。<a href="https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aisy.202500365" target="_blank" rel="noopener">气动仿生按摩论文 ↗</a>　<a href="https://doi.org/10.1016/j.measurement.2024.116312" target="_blank" rel="noopener">柔性六维传感论文 ↗</a></p>
@@ -395,6 +400,61 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 </div></main></div>
 <script>
 
+function renderEvidenceLinkMap(){
+  const root=document.getElementById('evidence-map-list');
+  if(!root)return;
+  const domains=[...document.querySelectorAll('#intel .panel.searchable')];
+  const rules=[
+    {title:'机会A｜接触力感知与自适应控制',terms:['接触力','力传感','力反馈','压力传感','贴合','接触检测','导纳','传感器']},
+    {title:'机会B｜气动仿生有效按压与反力路径',terms:['气动','气囊','软体执行器','仿生','按压力','反力','充气']},
+    {title:'机会C｜真人按摩手法参数化',terms:['手法','运动捕捉','轨迹','治疗师','揉捏','按压','动作复现']},
+    {title:'机会D｜柔性触觉与方向性皮肤刺激',terms:['SMA','皮肤剪切','切向','触觉','形状记忆','柔性执行器','牵拉']}
+  ];
+  let recordIndex=0;
+  const records=[];
+  domains.forEach((panel,domainIndex)=>{
+    const heading=panel.querySelector('h3')?.textContent.trim()||('情报领域'+(domainIndex+1));
+    panel.querySelectorAll(':scope > article.item').forEach(card=>{
+      if(!card.id)card.id='intel-evidence-'+(++recordIndex);
+      const title=card.querySelector('.item-head b')?.textContent.trim()||card.querySelector('b')?.textContent.trim()||'未命名资料';
+      const body=(card.innerText||card.textContent||'').toLowerCase();
+      records.push({id:card.id,title,heading,body});
+    });
+  });
+  root.innerHTML='';
+  rules.forEach(rule=>{
+    const hits=records.map(rec=>{
+      const terms=rule.terms.filter(term=>rec.body.includes(term.toLowerCase()));
+      return {...rec,terms};
+    }).filter(rec=>rec.terms.length>0).sort((a,b)=>b.terms.length-a.terms.length);
+    const box=document.createElement('div');box.className='evidence-topic';
+    const title=document.createElement('b');title.textContent=rule.title;box.append(title);
+    const desc=document.createElement('div');desc.className='muted';desc.textContent='关键词命中 '+hits.length+' 条｜仅为检索线索，不是证据结论';box.append(desc);
+    if(!hits.length){
+      const empty=document.createElement('p');empty.className='muted';empty.textContent='当前已加载资料中没有命中这些关键词；不代表该方向没有相关研究。';box.append(empty);
+    }else{
+      const ul=document.createElement('ul');
+      hits.slice(0,6).forEach(hit=>{
+        const li=document.createElement('li');
+        const a=document.createElement('a');a.href='#'+hit.id;a.dataset.intelJump=hit.id;a.textContent=hit.title;li.append(a);
+        const meta=document.createElement('div');meta.className='evidence-hit';meta.textContent=hit.heading+'｜命中：'+hit.terms.slice(0,4).join('、');li.append(meta);ul.append(li);
+      });
+      box.append(ul);
+      if(hits.length>6){const more=document.createElement('p');more.className='muted';more.textContent='另有 '+(hits.length-6)+' 条命中未展开，可在情报资料页搜索关键词。';box.append(more);}
+    }
+    root.append(box);
+  });
+  root.addEventListener('click',event=>{
+    const link=event.target.closest('a[data-intel-jump]');
+    if(!link)return;
+    event.preventDefault();
+    const nav=[...document.querySelectorAll('.nav button')].find(button=>button.dataset.page==='intel');
+    if(nav)nav.click();
+    const target=document.getElementById(link.dataset.intelJump);
+    if(target)setTimeout(()=>target.scrollIntoView({behavior:'smooth',block:'center'}),80);
+  });
+}
+
 function enhanceIntelCards(){
   document.querySelectorAll('.panel.searchable article.item').forEach(card=>{
     if(card.dataset.quickRead==='1')return;
@@ -521,7 +581,7 @@ async function loadWeeklyIntelIntoDomains(){
     });
   }catch(error){console.warn('领域新增情报暂不可读取：',error);}
 }
-loadWeeklyIntelIntoDomains().then(()=>enhanceIntelCards()).catch(error=>console.warn("情报摘要增强暂不可用：",error));
+loadWeeklyIntelIntoDomains().then(()=>{enhanceIntelCards();renderEvidenceLinkMap();}).catch(error=>console.warn("情报摘要/关联索引增强暂不可用：",error));
 (async()=>{
   const el=document.getElementById('refresh-status');
   if(!el)return;
