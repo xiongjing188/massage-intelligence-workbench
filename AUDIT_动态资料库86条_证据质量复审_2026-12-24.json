@@ -14,7 +14,12 @@
       "audit_status": "原始页面已打开",
       "audit_conclusion": "J-STAGE原始页面显示该文属于「解説」，确认作者、42卷9期、页码853–857、2024-11-20公开日期及DOI；页面提供PDF下载。本轮未读PDF正文。",
       "grade_action": "保留C；不能再描述为仅有目录记录，正文内容仍待审读。",
-      "checked_source": "https://doi.org/10.7210/jrsj.42.853"
+      "checked_source": "https://doi.org/10.7210/jrsj.42.853",
+      "fulltext_review_status": "已阅读全文（J-STAGE原文PDF，5页）",
+      "fulltext_findings": "MEMS触觉传感器以弹性体覆盖硅基微悬臂梁，NiCr应变电阻读取形变；多方向布置可估计法向力与双向剪切力，三根悬臂布局直径约1mm。样机还展示温度与光学距离传感集成。传统模拟接口中电阻变化约1Ω，单根悬臂约0.17W，含放大器整体约300mW；作者提出PDM数字化接口、FPGA/IC与边缘处理以降低布线/功耗。触觉识别模型仍有未解决部分。",
+      "method_and_evidence": "5页技术解说；非单一对照实验论文。描述MEMS结构、接口和作者团队研究进展；不提供足以建立消费按摩器规格的完整量程/精度/耐久/成本验证。",
+      "consumer_transfer": "可借鉴法向+剪切力感知、少量多轴传感和传感器端特征处理；不可直接照搬微型MEMS结构或其参数。针对按摩头接触判断，应先验证低成本、少通道的接触/剪切状态估计。",
+      "remaining_limits": "量程、精度、重复性、抗冲击、封装寿命和量产成本未形成可直接使用的产品指标。"
     },
     {
       "record_no": 6,
@@ -26,7 +31,12 @@
       "audit_status": "原始页面已打开",
       "audit_conclusion": "J-STAGE原始页面显示该文属于「解説」，确认作者、42卷9期、页码858–862、2024-11-20公开日期及DOI；页面提供PDF下载。本轮未读PDF正文。",
       "grade_action": "保留C；不能再描述为仅有目录记录，正文内容仍待审读。",
-      "checked_source": "https://doi.org/10.7210/jrsj.42.858"
+      "checked_source": "https://doi.org/10.7210/jrsj.42.858",
+      "fulltext_review_status": "已阅读全文（J-STAGE原文PDF，5页）",
+      "fulltext_findings": "文章介绍官能评价、物理特性测量、触感传感器三种量化路径；讨论幅度估计、SD法、两两比较、VAS及个体差异。作者团队用PVDF压电薄膜和受控滑动机构测量触感，研究3种橡胶硬度×3种砂纸粗糙度共9种样品；以SD法获得“粗糙—光滑”评价，并分析传感信号方差。PVDF对变形/压力变化有输出，静态保持时不持续输出；按压力变化模式影响信号与主观评分关联。另介绍前列腺机器人触诊及乳房触诊传感器原型。",
+      "method_and_evidence": "5页技术解说；材料触感实验含9种样品组合，使用SD法；触诊部分包含模拟组织/原型系统演示。不是按摩器人体验证。",
+      "consumer_transfer": "可建立主观标签与客观物理量同步采集体系；按摩器应同步记录力、位移、速度、剪切/滑动、振动并控制施力轨迹。PVDF适合动态变化/振动特征，不能作为静态持续压力唯一传感器；静态力需另设力传感结构。",
+      "remaining_limits": "无可直接套用的按摩器通用量表、跨人群校准参数或量产传感器指标；模拟触诊结果不等于临床诊断性能。"
     },
     {
       "record_no": 26,
@@ -278,7 +288,12 @@
       "audit_status": "PubMed原始题录与摘要已核验",
       "audit_conclusion": "确认贴肤式热-机械多模态换能器；摘要披露温度变化、压入/阻挡力及初步人体感知测试。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197837/",
-      "grade_action": "保留C；研究原型数据，不等于消费产品安全/耐久。"
+      "grade_action": "保留C；研究原型数据，不等于消费产品安全/耐久。",
+      "fulltext_review_status": "已审读可访问的Science Advances/PMC全文正文及Methods（11页）；补充材料未逐项审查",
+      "fulltext_findings": "四层50μm P(VDF-TrFE-CFE)薄膜与SWNT电极层压，利用电热效应和电致伸缩实现冷却、加热、持续压入；3kV驱动，约4.01K温度变化、约1.06mm位移、0.34N阻挡力。HVPS作者设定峰值电流上限100μA、功率上限200mW。人体试验N=5（22–32岁健康志愿者，手背贴附）：单像素三模态识别56/60=93.3%；2×2阵列冷却/压入空间识别144/160=90.0%。空间测试排除加热，因为加热存在偶发漏检。",
+      "method_and_evidence": "研究原型；Methods说明薄膜制造、力/位移测量、人工皮肤测试和IRB批准的人体可行性测试。人体样本极小，使用随机刺激序列和识别准确率/置信区间。",
+      "consumer_transfer": "可借鉴热/机械刺激解耦、空间寻址、输出波形与实际刺激同步测量，以及随机盲测和混淆矩阵验证方法；不能把0.34N、1.06mm、93.3%当作按摩器性能目标。",
+      "remaining_limits": "3kV高压驱动的作者限流说明不是消费产品安全认证；仅5名年轻健康志愿者、手背部位；长期佩戴、不同人群、颈肩/腰背、耐久、环境可靠性和成本未验证。"
     },
     {
       "record_no": 72,
@@ -563,9 +578,12 @@
     "c_grade_source_triage_completed": 29,
     "c_grade_source_matched_or_partially_matched": 28,
     "c_grade_held_for_source_mismatch": 1,
-    "c_grade_fulltext_or_full_context_reviews_pending": 29,
+    "c_grade_fulltext_or_full_context_reviews_pending": 26,
     "grade_changes": 0,
-    "ab_grade_records_pending": 57
+    "ab_grade_records_pending": 57,
+    "c_grade_fulltext_reviews_completed": 3,
+    "c_grade_fulltext_reviews_partial_or_blocked": 2,
+    "c_grade_fulltext_reviews_pending": 24
   },
-  "note": "本轮完成29条历史C级的来源层面初筛/核验，但不等于29条全文内容质量已审完。A/B共57条尚未按新标准逐条复审。对工具无法访问的页面不直接判为死链；对题名/来源对应关系无法独立确认的记录暂停正式展示。"
+  "note": "截至2026-12-24：29条C级完成来源初筛；其中3条已完成全文审读（记录5、6、71），记录27与35完成摘要/机构摘要复核但全文未审读，另24条仍待全文/完整上下文审查。记录36仍暂停正式展示。所有历史等级未调整。"
 }
