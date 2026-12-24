@@ -354,7 +354,7 @@ function enhanceIntelCards(){
     if(card.dataset.quickRead==='1')return;
     const ps=[...card.querySelectorAll(':scope > p')];
     if(!ps.length)return;
-    const clean=s=>String(s||'').replace(/\\s+/g,' ').trim();
+    const clean=s=>String(s||'').replace(/\s+/g,' ').trim();
     const plain=p=>clean(p?.innerText||p?.textContent||'');
     const relevance=ps.find(p=>/研发启示|迁移价值|按摩产品迁移判断|对按摩仪的意义|研发观察|按摩产品迁移|按摩迁移|迁移判断|工程启示/.test(plain(p)));
     const boundary=ps.find(p=>/边界|限制|不能|不可|尚未|待核验|未验证|未证明|不等同|不能直接/.test(plain(p)));
