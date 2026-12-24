@@ -1147,7 +1147,8 @@
       "limitations": "仅一名匿名用户的主观反馈；未测量其使用部位、档位、按压力和姿势；不能代表所有用户或判定6mm普遍不足。",
       "dedupe_key": "reddit_voc_xiaomi_massage_gun_mini2_20260930",
       "updated_at": "2026-12-24",
-      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "corroborating_source_url": "https://www.mi.com/sg/product/xiaomi-massage-gun-mini-2/"
     },
     {
       "category": "全球用户VOC｜海外社区反馈",
@@ -1164,7 +1165,8 @@
       "limitations": "社区自行拆机可能影响原始状态；多个用户的推测根因互不一致；Best Buy单条已验证购买评论也不能推导故障率或批次普遍性。",
       "dedupe_key": "reddit_voc_chirp_contour_squeaking_20261025",
       "updated_at": "2026-12-24",
-      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "corroborating_source_url": "https://www.bestbuy.com/site/reviews/chirp-contour-decompression-massage-table-black/6635137"
     },
     {
       "category": "全球用户VOC｜海外社区反馈",
