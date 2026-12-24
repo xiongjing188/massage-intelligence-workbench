@@ -1412,18 +1412,19 @@
       "source": "Small / PubMed原始题录与摘要",
       "published_at": "2026-12-19",
       "source_url": "https://doi.org/10.1002/smll.77317",
-      "summary": "已核对PubMed正式发表题录与摘要（Small，2026-12-19，DOI:10.1002/smll.77317），并核对arXiv v1原始页面（2026-10-18）。研究将气溶胶喷射打印（AJP）与LCD打印结合，正式摘要报告嵌入式微流道窄至约10μm，arXiv v1摘要报告15μm。确认是两个版本的摘要数值差异；正式论文全文和补充材料本轮未取得，不能解释差异成因。",
+      "summary": "已核对PubMed正式发表记录（Small，2026-12-19，DOI:10.1002/smll.77317）及arXiv v1原始页面，并通过可读取的v1 PDF镜像审读正文和Methods。正式摘要报告微流道约10μm；v1全文结论报告约15μm。v1研究将AJP与LCD打印串联：LCD制造刚性/弹性体/水凝胶基体，AJP沉积牺牲模板和导电图形，再由LCD封装；展示微流道、可穿戴汗液传感器及带接触/温度传感器的软体手指。全文细节见审计报告；正式出版版本全文仍未取得。",
       "key_data": "正式发表摘要（Small，2026-12-19）：AJP+LCD，多材料结构，微流道约10μm；arXiv v1（2026-10-18）摘要报告15μm。两个版本数值不同，需对照正文/工艺样本确认差异来源。",
       "evidence_type": "同行评审研究论文/PubMed题录与摘要",
       "evidence_grade": "C",
-      "verification_status": "已核对PubMed正式发表题录/摘要、DOI、作者、日期及arXiv v1原始页面和提交日期；Wiley全文页面本轮无法读取，未审读正式论文全文及补充材料。",
+      "verification_status": "已核验PubMed正式发表题录/摘要、DOI、作者、日期及arXiv v1原始页面；已审读arXiv v1全文正文与Methods（可访问PDF镜像）；Wiley正式出版版本全文及补充材料未取得，不能把v1全文审读等同正式版全文审读。",
       "rd_relevance": "可作为软体结构中嵌入流道、导电线路和传感功能的制造路线线索；对按摩器的潜在方向是气路/传感走线/柔性结构集成，但需要先评估设备成本、材料耐久、良率、清洁和维修性。",
-      "limitations": "摘要级/版本元数据级核验；约10μm与15μm为正式发表摘要和arXiv v1摘要的不同披露值，不能据此判断工艺改进原因；微流道演示不证明按摩器量产成本、耐久、清洁性或皮肤接触适用性。",
+      "limitations": "正式发表摘要与arXiv v1全文/摘要分别报告约10μm与15μm，版本差异原因未核实。v1为预印本；验证样机/演示不等于量产。接触传感器仅演示接触引起电容变化，未建立按摩器接触力标定；弯曲传感循环仅报告100次。工艺需多次AJP/LCD转移、定位夹具、清洗/固化/牺牲材料去除等步骤，量产节拍、良率、成本、耐久、可清洁性及皮肤接触适用性未验证。",
       "updated_at": "2026-12-24",
       "dedupe_key": "epmc_doi_10_1002_smll_77317",
       "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
       "index_reference": "PubMed PMID 43216140",
-      "corroborating_source_url": "https://pubmed.ncbi.nlm.nih.gov/43216140/"
+      "corroborating_source_url": "https://pubmed.ncbi.nlm.nih.gov/43216140/",
+      "corrobating_source_url": "https://arxiv.org/abs/2612.08031"
     },
     {
       "category": "前沿科研与论文｜按摩相关研究候选",
