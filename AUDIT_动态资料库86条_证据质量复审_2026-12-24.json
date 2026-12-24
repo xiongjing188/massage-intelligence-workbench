@@ -669,16 +669,17 @@
     "c_grade_held_for_source_mismatch": 1,
     "c_grade_fulltext_or_full_context_reviews_pending": 1,
     "grade_changes": 0,
-    "ab_grade_records_pending": 44,
+    "ab_grade_records_pending": 39,
     "c_grade_fulltext_reviews_completed": 8,
     "c_grade_fulltext_reviews_partial_or_blocked": 15,
     "c_grade_fulltext_reviews_pending": 1,
     "c_grade_full_context_reviews_completed": 5,
-    "ab_grade_records_source_audit_completed": 13,
-    "ab_grade_records_content_review_pending": 55,
-    "ab_grade_records_content_review_completed": 2
+    "ab_grade_records_source_audit_completed": 18,
+    "ab_grade_records_content_review_pending": 52,
+    "ab_grade_records_content_review_completed": 5,
+    "ab_grade_records_content_review_partial_or_blocked": 2
   },
-  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。记录75已由PubMed题录/摘要与SAGE官方OnlineFirst目录交叉确认，页面标注Restricted access，全文未取得。记录76已审读arXiv v1全文正文与Methods，但正式出版版全文及补充材料未取得。复审分类：8条正式来源全文、5条VOC完整上下文、14条摘要/页面/版本受限的部分核验、2条待解决（记录36来源身份；记录75出版方全文）。等级均未调整；A/B级57条尚未开始统一复审。 记录36的动态库条目已清除未经核验摘要及OpenAlex归因，改为中性待核验说明并保持暂停展示。 记录75已明确归类为出版方Restricted access导致的摘要级/受限核验，不再列为未处理待审；记录36是唯一未解决的来源身份隔离项。 A/B级统一复审已启动：首批10/57条完成原始来源与关键摘要/方法核验；其余47条尚未完成来源复核，57条均尚未完成统一内容/证据边界复审。 A/B级首批已核验记录数修正为11/57（动态库前11条），尚有46条未完成原始来源复核；57条均仍待统一深度证据复审。 A/B级第12条（PNEUMA软气动织物双向执行器）已完成Wiley开放全文审读：来源复核12/57，待来源复核45条；本轮完成1条统一全文/证据迁移性审查，按该统一审查口径尚余56条。 A/B级第13条（织物软气动执行器综述）已完成Wiley开放获取全文主要章节审读：来源复核13/57，待来源复核44条；统一全文/证据迁移性审查已完成2条，按此口径尚余55条。综述所引原始研究未逐篇复核。",
+  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。记录75已由PubMed题录/摘要与SAGE官方OnlineFirst目录交叉确认，页面标注Restricted access，全文未取得。记录76已审读arXiv v1全文正文与Methods，但正式出版版全文及补充材料未取得。复审分类：8条正式来源全文、5条VOC完整上下文、14条摘要/页面/版本受限的部分核验、2条待解决（记录36来源身份；记录75出版方全文）。等级均未调整；A/B级57条尚未开始统一复审。 记录36的动态库条目已清除未经核验摘要及OpenAlex归因，改为中性待核验说明并保持暂停展示。 记录75已明确归类为出版方Restricted access导致的摘要级/受限核验，不再列为未处理待审；记录36是唯一未解决的来源身份隔离项。 A/B级统一复审已启动：首批10/57条完成原始来源与关键摘要/方法核验；其余47条尚未完成来源复核，57条均尚未完成统一内容/证据边界复审。 A/B级首批已核验记录数修正为11/57（动态库前11条），尚有46条未完成原始来源复核；57条均仍待统一深度证据复审。 A/B级第12条（PNEUMA软气动织物双向执行器）已完成Wiley开放全文审读：来源复核12/57，待来源复核45条；本轮完成1条统一全文/证据迁移性审查，按该统一审查口径尚余56条。 A/B级第13条（织物软气动执行器综述）已完成Wiley开放获取全文主要章节审读：来源复核13/57，待来源复核44条；统一全文/证据迁移性审查已完成2条，按此口径尚余55条。综述所引原始研究未逐篇复核。 A/B级第14–18条完成来源复核。第14、17、18条完成出版方全文审读；第15条为PubMed摘要级；第16条PMC全文访问受限，仅核验题录和摘要，并纠正动态摘要中RMSE 0.97的错误，按PubMed摘要修正为RMSE<0.42N、MAE≤0.32N、r²>0.97。当前来源复核18/57，剩余39；全文审读完成5条，摘要/页面受限审查2条，其余50条待统一深度审查。",
   "reviewed_ab_records": [
     {
       "record_no": 1,
@@ -796,6 +797,51 @@
       "result": "Wiley确认2026-06-04首发，Small Structures 2026, 7(6), e202500907，作者Zichao Ling、Zichun Cao、Shanshan Dong、Jie Zhang、Yadie Yang，DOI 10.1002/sstr.202500907。综述按轴向收缩/伸长、弯曲、扭转、多模态分类织物软气动执行器；梳理硅胶/乳胶/TPU气道、不同模量纱线/织物壳层、导电纱线/涂层感知，以及针织、机织、编织、缝纫、刺绣、热封层压等制造方法。建模覆盖解析模型、FEM、数据驱动与混合方法。重点瓶颈包括纱线间摩擦导致迟滞和力传递损失、材料非线性/粘弹性与制造波动造成预测误差、纱线断裂、舒适性与输出力权衡，以及外置泵阀/电源带来的体积、噪声、续航和集成问题。",
       "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/sstr.202500907",
       "grade_action": "保留A；全文主要章节已审读。该文是综述而非单一实验，未逐篇复核其全部引文；不得将不同研究条件下的性能值合并为按摩器统一规格，也不得将织物形变传感等同按摩接触力测量。"
+    },
+    {
+      "record_no": 14,
+      "title": "Programmable and Variable-Stiffness Robotic Skins for Pneumatic Actuation",
+      "grade": "A",
+      "status": "Wiley出版方开放获取全文已审读；结构、制造、三点弯曲、输出力、循环重复性及软夹爪演示已核验",
+      "result": "Wiley开放获取全文题录与主要正文已核验。2023-10-05首发，Advanced Intelligent Systems 5(12), 2300285；作者Weinan Gao、Jingtian Kang、Guohui Wang、Haoxiang Ma、Xueyan Chen、Muamer Kadic、Vincent Laude、Huifeng Tan、Yifan Wang。结构为Ecoflex硅胶气管（直径18mm、壁厚3mm、长度120mm）+选择性激光烧结尼龙3D打印中空八面体结构织物皮肤，皮肤可拆换、旋转和重新缝制。三点弯曲试验跨距70mm、最大位移5mm、压头速度5mm/min；0–100kPa下5mm位移反力0.50–28.13N，弯曲刚度108–5654N/m。另一构型100kPa时输出端力约6.81N。30次循环在80kPa下弯曲角约58.08°和46.03°（两种构型），展示重复性。软夹爪演示1g气球到约1kg物体抓取。；特别区分三点弯曲反力与执行器输出力。",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aisy.202300285",
+      "grade_action": "保留A；明确区分内部气压、弯曲夹具反力和执行器输出力，不能作为按摩器人体接触压力。30次循环只支持初步重复性，不代表长期寿命。"
+    },
+    {
+      "record_no": 15,
+      "title": "Design and Evaluation of a 3-DoF Haptic Device for Directional Shear Cues on the Forearm",
+      "grade": "A",
+      "status": "PubMed题录与完整摘要已核验；出版方全文未审读",
+      "result": "PubMed正式题录与完整摘要已核验：PMID 38349838，DOI 10.1109/TOH.2024.3365669；IEEE Transactions on Haptics 17(3), 483–495，2024年7–9月刊期，2024-02-13出版信息/2024-09-19文章日期。作者Kyle T Yoshida、Zane A Zook、Hojung Choi、Ming Luo、Marcia K O'Malley、Allison M Okamura。摘要确认设备结构、传感器配置、力和行程数据、4/8方向任务识别结果；本轮未取得/审读出版方全文，参与者人数、完整统计检验和实验条件不补写。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38349838/",
+      "grade_action": "保留A；摘要级证据，补充材料和全文方法未审读，不补写样本量和完整统计细节。"
+    },
+    {
+      "record_no": 16,
+      "title": "Variable Impedance Control for Force Tracking in Multi-Mode Robotic Back Massage",
+      "grade": "B",
+      "status": "PubMed题录与摘要已核验；PMC全文访问受限，保持仿真级证据",
+      "result": "PubMed正式题录与摘要搜索结果已核验：PMID 42451357，DOI 10.3390/s26134115，Sensors 2026, 26(13), 4115，2026-06-29电子发表；作者Jingbo Xu、Chong Ren、Xiangjie Kong、Silu Chen，机构为浙江药科职业大学与中国科学院宁波材料所。摘要披露自适应可变阻尼导纳控制、无刚度项导纳模型及MATLAB R2024b/CoppeliaSim联合仿真，RMSE<0.42N、MAE≤0.32N、r²>0.97。PubMed/PMC页面本轮受访问验证拦截，未审读完整正文/补充材料，未找到实体样机或人体验证证据。 原动态摘要曾写RMSE 0.97；现按PubMed摘要修正为RMSE<0.42N、MAE≤0.32N、r²>0.97。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42451357/",
+      "grade_action": "保留B；纠正RMSE数据，标注仅为联合仿真结果，不是实体样机性能。"
+    },
+    {
+      "record_no": 17,
+      "title": "A Study on the Establishment of a Variable Stiffness Physical Model of Abdominal Soft Tissue and an Interactive Massage Force Prediction Algorithm",
+      "grade": "A",
+      "status": "MDPI出版方开放全文已审读；实验设计、设备、停止规则、模型精度及适用边界已核验",
+      "result": "MDPI出版方开放全文已审读。Machines 2025,13(6),441，2025-05-22发表，DOI 10.3390/machines13060441；作者Xinyi Tang、Ping Shi、Zhenjie Luo、Sujiao Li、Hongliu Yu，上海理工大学康复工程与技术研究所等。12名健康志愿者，按体型分组；平台含直线执行器（60N额定负载、5mm/s）及0–20N压力传感器。每次单次往复压入，目标深度每轮增加5mm，最大压入速度5mm/s、频率最高0.25Hz，到受试者预先确定的疼痛阈值或不适即停止。Transformer准确率按0.6N误差容限统计：0–15mm 92.60%、0–20mm 73.20%、全数据58.60%。",
+      "source": "https://www.mdpi.com/2075-1702/13/6/441",
+      "grade_action": "保留A；将92.60%限定在0–15mm且基于0.6N容差；明确样本为12名健康志愿者，不能作为安全阈值。"
+    },
+    {
+      "record_no": 18,
+      "title": "Creep-Induced Temporal Drift Modeling and Compensation of Automotive Seat Pressure Signals for Short-Term Occupant Weight Classification",
+      "grade": "A",
+      "status": "MDPI出版方开放全文已审读；传感器布置、采样、预处理、交叉验证、漂移补偿结果及局限已核验",
+      "result": "MDPI出版方开放全文已审读。Vehicles 2026,8(7),149，2026-07-01发表，DOI 10.3390/vehicles8070149；作者Jun Ma、Zhanpeng Hu、Mingyang Guo，同济大学。30名成人（45–94kg、155–187cm），每人3次20秒静坐，共90条记录；5Hz采样，坐垫区8×6共48个压力传感单元；5分钟卸载间隔并重新零校准。分析区间为坐下后6.5–14.5秒，76条记录满足拟合质量条件。采用单指数漂移模型和参考状态映射补偿，随机森林5折GroupKFold验证；准确率0.642→0.726、Macro-F1 0.542→0.665、平衡准确率0.626→0.738（相对提升13.1%、22.7%、17.9%）。",
+      "source": "https://www.mdpi.com/2624-8921/8/7/149",
+      "grade_action": "保留A；明确累积坐垫传感器输出不能解释为物理压力/力；迁移只限漂移补偿方法，不迁移分类性能。"
     }
   ]
 }
