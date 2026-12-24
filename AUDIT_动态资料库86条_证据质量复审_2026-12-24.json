@@ -195,12 +195,12 @@
       "title": "Central Pattern Generator-Based Adaptive Control for Slip Detection and Balance Recovery in a Knee Exoskeleton",
       "existing_type": "预印本/非同行评审；原始页面访问受限",
       "source_url": "https://www.researchsquare.com/article/rs-11623154/v1",
-      "existing_verification": "Research Square原始页面本轮仍无法读取；本轮再次按题名和编号检索，未找到可独立核对的同名记录。此前“OpenAlex交叉确认题名、作者、年份及预印本身份”的说法缺乏可复现证据，已撤回。",
-      "existing_limitations": "来源身份本身未确认；Research Square页面无法读取，题名与编号的对应关系、作者、摘要和实验内容均未核实。不得作为已确认预印本或正式研究引用。",
-      "audit_status": "再次检索仍未能确认来源身份；继续暂停正式展示",
-      "audit_conclusion": "原始Research Square URL不可访问；题名与编号检索未找到可靠的独立匹配记录。当前证据不足以确认该编号对应此题名。保留为待核验线索，不作学术结论或研发依据。",
-      "checked_source": "https://www.researchsquare.com/article/rs-11623154/v1",
-      "grade_action": "不升降级；继续从正式展示分类中移出，保留待核验队列。"
+      "existing_verification": "再次核查Research Square原始URL仍不可访问；按完整题名、题名关键词及记录编号rs-11623154检索，未找到可独立匹配的题名/编号/作者/摘要记录。检索到的相近文献是2017年“Bio-inspired control of joint torque and knee stiffness...”及其他不同题名的滑移平衡研究，均不是本记录，不能替代。此前“OpenAlex交叉确认”说法缺乏可复现证据，已撤回。",
+      "existing_limitations": "来源身份未确认；原始页面访问失败，精确题名/编号无独立匹配。相近主题文献不构成该记录的来源证据。作者、摘要、方法、实验数据均未核实。",
+      "audit_status": "多轮精确检索仍未确认来源身份；暂停正式展示",
+      "audit_conclusion": "Research Square原始URL无法访问；本轮再次按完整题名、核心短语及编号检索，未找到可独立核对的同一文献。检索到的相近CPG膝外骨骼研究题名、年份和研究内容不同，不得替代本条。不能据此断言该文献绝对不存在，但当前证据不足以确认题名与编号对应关系，继续保留待核验并暂停正式展示。",
+      "checked_source": "https://www.researchsquare.com/article/rs-11623154/v1；本轮交叉检索：PubMed、ETH Research Collection及学术搜索结果",
+      "grade_action": "不升降级；正式展示隔离；若后续仍无法提供可核验原始记录，应从动态正式资料库剔除并保留审计删除记录。"
     },
     {
       "record_no": 61,
@@ -412,16 +412,16 @@
       "title": "The Effect of Oketani Breast Massage on Expressed Breast Milk Volume and Premature Breastfeeding Behavior.",
       "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
       "source_url": "https://doi.org/10.1177/08903344261506586",
-      "existing_verification": "已核验PubMed原始题录、DOI、作者、2026-12-19日期及完整摘要；SAGE出版方全文页面本轮无法读取，全文方法与安全细节未审读。",
+      "existing_verification": "PubMed原始题录与完整摘要已核验；SAGE官方Journal of Human Lactation OnlineFirst目录已找到该文，显示Restricted access、First published Dec 19, 2026，与PubMed日期及DOI一致。公开页面未提供可读取全文，全文方法和安全细节未审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed完整摘要已复核；出版方全文访问受阻，未取得全文",
-      "audit_conclusion": "70名32–36周早产儿母亲经便利抽样入组并随机分组；按摩组产后连续3天每日2次、每次20分钟（间隔6小时）。摘要报告挤出乳量49.77±24.12ml，对照31.52±28.37ml（p<0.001），PIBBS在第3天和出院时有组间差异。出版方全文未取得。",
-      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43215060/",
+      "audit_status": "PubMed完整摘要及SAGE官方OnlineFirst目录交叉核验；全文为Restricted access，未取得",
+      "audit_conclusion": "SAGE官方OnlineFirst目录确认该文作为Original Research于2026-12-19首发，标注Restricted access；PubMed记录DOI 10.1177/08903344261506586、PMID 43215060及完整摘要一致。当前没有合法可访问的出版方全文，不将其标为全文审读。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43215060/；https://journals.sagepub.com/toc/jhl/0/0",
       "grade_action": "保留C；特定产后临床场景，不是消费按摩器研究。",
-      "fulltext_review_status": "摘要级核验；SAGE出版方全文页面本轮无法读取，全文方法、随机实施、完整结果表和不良事件尚未审读",
+      "fulltext_review_status": "摘要与官方目录级核验完成；出版方页面标注Restricted access，全文未取得，完整方法、随机实施、结果表和不良事件尚未审读",
       "method_and_evidence": "PubMed完整摘要披露便利抽样、随机分组、N=70、32–36周早产儿母亲、每日2次×20min×3天、乳量及PIBBS结果；未获得全文核对随机序列/分配隐藏、基线表、完整统计和不良事件。",
       "consumer_transfer": "非设备研究，不提取设备参数；可作为人工按摩动作/疗程报告规范的临床文献线索。",
-      "remaining_limits": "特定NICU产后场景，便利抽样且仅3天干预；全文和不良事件信息缺失，不能外推消费按摩器。"
+      "remaining_limits": "特定NICU产后场景，便利抽样且仅3天干预；全文不可公开读取，随机实施细节和不良事件信息缺失，不能外推消费按摩器。"
     },
     {
       "record_no": 76,
@@ -675,5 +675,5 @@
     "c_grade_fulltext_reviews_pending": 2,
     "c_grade_full_context_reviews_completed": 5
   },
-  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。全文/完整上下文审查进度：8条全文审读（含记录76的arXiv v1全文审读，正式出版版本仍未取得）、5条VOC完整上下文、14条摘要/页面级或版本受限的部分核验、2条待解决（记录36来源身份；记录75全文）。未调整等级。A/B级57条尚未开始统一复审。"
+  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。记录75已由PubMed题录/摘要与SAGE官方OnlineFirst目录交叉确认，页面标注Restricted access，全文未取得。记录76已审读arXiv v1全文正文与Methods，但正式出版版全文及补充材料未取得。复审分类：8条正式来源全文、5条VOC完整上下文、14条摘要/页面/版本受限的部分核验、2条待解决（记录36来源身份；记录75出版方全文）。等级均未调整；A/B级57条尚未开始统一复审。"
 }
