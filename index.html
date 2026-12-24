@@ -27,6 +27,40 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <div class="content">
 <section id="dashboard" class="page active">
 <h2>全球行业情报首页</h2>
+<div class="panel" id="decision-cockpit">
+<h3>先看结论｜本期行业情报判断</h3>
+<p class="muted">本区把现有正式展示资料转成决策提示。事实、分析判断和数据缺口分开标注；不以候选线索代替已核验结论。</p>
+<div class="metric-grid">
+<div class="metric"><small>市场｜口径分歧</small><strong>3组</strong><span>商业机构估算差异明显，不可合并成单一市场曲线</span></div>
+<div class="metric"><small>竞品｜当前正式动态</small><strong>13条</strong><span>仅代表当前已展示记录，不代表全球竞品覆盖完整</span></div>
+<div class="metric"><small>VOC｜当前反馈</small><strong>5条</strong><span>海外社区体验反馈；国内电商授权评价尚未接入</span></div>
+<div class="metric"><small>专利｜正式记录</small><strong>0条</strong><span>官方原始记录核验后再展示，当前不能据此判断行业没有专利</span></div>
+</div>
+<div class="two-col">
+<div class="subcard"><b>01｜市场判断：先统一统计口径</b><p>GVR、GMI与Fortune Business Insights对市场规模的公开估算存在显著差异。</p><p><b>意味着：</b>不能把不同机构数字平均、拼接或当作官方统计。后续应优先补齐各机构产品范围、收入定义、地区覆盖与基准年份。</p><small>依据：情报资料 01｜全球按摩仪市场研究</small></div>
+<div class="subcard"><b>02｜技术判断：研究样机不等于量产方案</b><p>现有资料覆盖气动仿生执行器、力传感与反馈控制、按摩手法采集、柔性触觉等方向。</p><p><b>意味着：</b>重点不是照搬论文结构，而是提取可迁移的功能与控制方法，并核对尺寸、成本、功耗、耐久、佩戴适配和安全边界。</p><small>依据：情报资料 02｜全球按摩仪技术研究、05｜前沿科研与论文</small></div>
+<div class="subcard"><b>03｜用户判断：当前VOC不足以代表市场</b><p>当前展示5条海外社区体验反馈，国内电商授权买家评价尚未接入，且社区反馈不等同已购验证。</p><p><b>意味着：</b>暂不应据此给用户痛点排全行业优先级。应补充国内电商与海外零售评价，并按部位、功能、使用场景和故障/不适类型归类。</p><small>依据：首页VOC状态与研究框架中的数据源说明</small></div>
+<div class="subcard"><b>04｜竞争与专利：覆盖状态必须显式呈现</b><p>当前正式展示13条竞品动态；专利正式记录为0条，专利API凭证未配置。</p><p><b>意味着：</b>竞品动态数量不等于竞品全景；专利零记录是采集/核验状态，不是行业无专利。需要补足官方来源并标记覆盖缺口。</p><small>依据：首页统计、重点情报与自动刷新状态</small></div>
+</div>
+<div class="insight"><b>当前最重要的管理结论</b><p>现阶段不宜把少量VOC、竞品动态或研究样机结果直接转成产品立项结论。应先补齐用户证据和专利原始记录，同时把已有技术研究转成可比较的工程验证任务。</p></div>
+</div>
+<div class="panel" id="rd-opportunity-guide">
+<h3>研发机会｜从情报走向验证</h3>
+<p class="muted">以下是现有资料支持的研究方向，不是已经完成可行性评审的立项清单。</p>
+<div class="item"><b>方向A｜接触力感知与自适应控制</b><p>研究价值：现有论文包含执行端力传感、模型前馈与反馈控制方法。下一步应比较传感器方案、量程、迟滞、漂移、成本与结构集成难度。</p><small>验证输出：接触力测量误差、重复性、不同体型/佩戴状态下的稳定性。</small></div>
+<div class="item"><b>方向B｜气动仿生执行器的有效按压与反力路径</b><p>研究价值：已有肩颈气动仿生研究样机，但不能直接证明消费产品佩戴条件下的按压力和稳定性。</p><small>验证输出：人体侧有效作用力、向外撑开反力、接触面积、位置偏移、噪声与循环寿命。</small></div>
+<div class="item"><b>方向C｜真人按摩手法参数化</b><p>研究价值：已有研究将手法拆解为轨迹、作用力、节律和位置等参数。可研究低成本采集及其向家用机构的映射。</p><small>验证输出：多操作者样本差异、动作复现误差、用户主观评价与安全边界。</small></div>
+<div class="item"><b>方向D｜柔性触觉与方向性皮肤刺激</b><p>研究价值：SMA等研究提供了不同于传统振动的切向触觉线索，但受热管理、冷却周期和耐久性约束。</p><small>验证输出：皮肤温升、触觉可辨识度、冷却时间、能耗与循环可靠性。</small></div>
+</div>
+<div class="panel">
+<h3>阅读路径｜先决策，再查证据</h3>
+<div class="two-col">
+<div class="subcard"><b>第一步：看本页</b><p>先判断行业变化、数据缺口和研发机会，明确哪些结论可以用、哪些仍需验证。</p></div>
+<div class="subcard"><b>第二步：看情报资料</b><p>按市场、技术、专利、竞品、科研和VOC查看原始来源、发布日期、证据等级及局限。</p></div>
+<div class="subcard"><b>第三步：看跨行业技术成果</b><p>寻找其他行业已验证的方法、工具和系统架构，评估迁移条件，而不是只看技术名称。</p></div>
+<div class="subcard"><b>第四步：形成验证任务</b><p>把机会转成可测量的指标、对照方案、样机条件和通过标准；未验证前不写成确定性产品结论。</p></div>
+</div>
+</div>
 <div class="stats">
 <div class="stat"><span>市场研究</span><strong>3</strong><span>条市场估算来源</span></div><div class="stat"><span>技术研究</span><strong>11</strong><span>条有来源技术记录</span></div><div class="stat"><span>专利情报</span><strong>0</strong><span>官方原始记录核验后恢复展示</span></div><div class="stat"><span>竞品动态</span><strong>13</strong><span>条当前正式竞品动态记录</span></div><div class="stat"><span>科研论文</span><strong>44</strong><span>条论文/科研记录（含题录级候选）</span></div><div class="stat"><span>用户VOC</span><strong>5</strong><span>条社区体验反馈（非已购验证）</span></div>
 </div>
