@@ -1302,7 +1302,7 @@
       "key_data": "摘要披露：3类实验任务；3类反馈条件（动觉力、触觉、无反馈）；力反馈改善深度感知和打字准确度，触觉反馈无可比收益。摘要未披露样本量、刺激参数或效应量。",
       "evidence_type": "同行评审研究论文/PubMed题录与摘要",
       "evidence_grade": "C",
-      "verification_status": "已核对PubMed完整摘要、DOI、作者、日期；作者实验室公开发表清单确认该文列为Journal of Neurophysiology in press，但本篇期刊归属需以出版记录为准（PubMed列IEEE Transactions on Haptics）；IEEE全文未取得，方法和统计未审读。",
+      "verification_status": "已核对PubMed完整摘要、DOI、作者和2026-12-16日期；作者实验室公开发表清单将同名文章列为Journal of Neurophysiology（in press），与PubMed/DOI记录所列IEEE Transactions on Haptics不一致，故该清单不作为期刊归属确认依据；IEEE全文未取得，方法和统计未审读。",
       "rd_relevance": "可借鉴心理物理实验设计：将按摩头真实位移/力与用户主观感知深度或力度判断对照，分别测试力觉线索和表面触觉线索贡献。可用于检验用户是否能分辨不同按摩深度/按压力档位。",
       "limitations": "VR键盘按键任务不是按摩接触；摘要没有样本量、刺激参数、效应量和置信区间，无法评估效应大小。不可据此断言按摩器必须采用力反馈，需在按摩场景重新实验。",
       "updated_at": "2026-12-24",
