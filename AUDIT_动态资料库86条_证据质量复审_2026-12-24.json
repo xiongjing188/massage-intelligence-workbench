@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-12-24",
+  "scope": "weekly-intel.json 动态资料库86条；本轮先复审历史C级29条，分清链接访问、原始来源核验、研究证据与消费级迁移性。",
+  "important_rule": "浏览器/检索工具无法打开URL不等于原始链接失效；必须用DOI解析、出版方/机构原始页面或可验证的社区原帖确认。无法访问的条目标记为工具未能读取/待复核，不直接判死链。",
+  "reviewed_c_records": [
+    {
+      "record_no": 5,
+      "title": "ロボットのための人のような触覚センサ（题录）",
+      "existing_type": "日本学会期刊目录/论文题录",
+      "source_url": "https://doi.org/10.7210/jrsj.42.853",
+      "existing_verification": "已核验J-STAGE原始期刊目录中的题名、作者、卷期、页码、公开日期及DOI；全文内容待核。",
+      "existing_limitations": "目录级证据，不可将题名或摘要目录当作全文实验结论",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 6,
+      "title": "主観的な触感の数値化とその応用（题录）",
+      "existing_type": "日本学会期刊目录/论文题录",
+      "source_url": "https://doi.org/10.7210/jrsj.42.858",
+      "existing_verification": "已核验J-STAGE原始期刊目录中的题名、作者、卷期、页码、公开日期及DOI；全文内容待核。",
+      "existing_limitations": "目录级证据，不可将题名或摘要目录当作全文实验结论",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 26,
+      "title": "Impact of Adjunct Pediatric Massage on Spasticity in Cerebral Palsy: Effect-Modification Analysis of a Randomized Trial: Identifying Which Children Benefit Most from Adjunct Massage Therapy",
+      "existing_type": "Europe PMC公开文献数据库记录",
+      "source_url": "https://doi.org/10.3822/ijtmb.v19i4.1481",
+      "existing_verification": "已将Europe PMC发现链接替换为DOI出版记录；题录、研究设计及摘要数据已交叉核对；属于人工按摩联合康复，不是按摩设备试验。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 27,
+      "title": "The Effects of Percussive Massage Treatment on Focal Hyperalgesia Related to Myofascial Trigger Points: An Exploratory Study",
+      "existing_type": "Europe PMC公开文献数据库记录",
+      "source_url": "https://doi.org/10.3822/ijtmb.v19i4.1341",
+      "existing_verification": "已补充出版方DOI入口并核对题录；全文实验细节待核验，维持C级候选，不作为量化结论依据。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 28,
+      "title": "Pain and Immobility After Breast Cancer Surgery: A Randomized Controlled Trial Comparing Myofascial Massage and Light Touch",
+      "existing_type": "Europe PMC公开文献数据库记录",
+      "source_url": "https://doi.org/10.3822/ijtmb.v19i4.1453",
+      "existing_verification": "已将Europe PMC发现链接替换为DOI出版记录；题录、样本量、干预和结果摘要已交叉核对；非按摩设备试验。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 29,
+      "title": "Recent advances in flexible tactile sensors through four-dimensional co-design of materials, structures, fabrication processes, and algorithms.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1039/d6nh00299d",
+      "existing_verification": "已核验PubMed题录、DOI、作者、期刊及摘要；出版方原文页未在本轮直接打开，全文方法与证据边界待核。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 30,
+      "title": "Directional Deformation of Hyaluronic Acid Gels After Massage: Dynamic Ultrasound Analysis by Crosslinking Technology.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1097/dss.0000000000005471",
+      "existing_verification": "已核验PubMed题录、DOI、作者、摘要及2026-12-10发表日期；全文实验细节尚未逐项审读。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 31,
+      "title": "Biomech-Wrist: Design, characterization, and validation of an exoskeleton for wrist mobilization.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1109/tnsre.2026.3762884",
+      "existing_verification": "已核验题名、DOI、期刊及摘要索引；出版方全文未在本轮直接读取，实验方法和受试者数据待全文核验。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 32,
+      "title": "Programmable Soft Robots Coupling Multimodal Actuation with Strain-Sensing Abilities.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1021/acsami.6c20936",
+      "existing_verification": "已核验ACS出版方页面、DOI、作者、在线发表日期及摘要；全文方法和补充材料尚未逐项审读。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 33,
+      "title": "Fast-Response Wearable Triboelectric Tactile Sensor Based on Surface-Modified CaCu₃Ti₄O₁₂/Graphene/Ecoflex Composites for Human-Machine Interaction and Object Attribute Perception.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1002/smll.77020",
+      "existing_verification": "已核验题名、DOI及期刊书目索引；出版方全文页未在本轮直接打开，全文性能指标和实验边界待核。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 34,
+      "title": "Age-related EEG modulation by visual and haptic feedback during interactive hand rehabilitation: A comparison of younger and older adults.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1088/1741-2552/aecba9",
+      "existing_verification": "已核验IOP出版方页面、PubMed题录、DOI、作者、摘要及2026-12-08在线发表日期；当前为Accepted Manuscript在线版本，正式版本状态需后续跟踪。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 35,
+      "title": "Limited transferability of passive back-support exoskeleton effects from standardized lifting and lowering to warehouse order picking: cross-sectional field study using direct measurements.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1080/00140139.2026.2772905",
+      "existing_verification": "已核验题名、DOI及索引摘要；出版方页面本轮未直接读取，全文方法和现场研究数据待核。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 36,
+      "title": "Central Pattern Generator-Based Adaptive Control for Slip Detection and Balance Recovery in a Knee Exoskeleton",
+      "existing_type": "预印本/非同行评审；原始页面访问受限",
+      "source_url": "https://www.researchsquare.com/article/rs-11623154/v1",
+      "existing_verification": "已由OpenAlex交叉确认题名、作者、年份及Research Square预印本身份；原始Research Square页面本次未能直接读取，未核验全文；非同行评审，不作为已发表论文。",
+      "existing_limitations": "预印本未完成同行评审；本次无法直接读取原始页面，摘要/方法和实验数据仍需在原文可访问后核验。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 61,
+      "title": "Xiaomi Massage Gun Mini 2：用户认为6mm行程更像震动，深层肌群效果有限",
+      "existing_type": "public_community_voc",
+      "source_url": "https://www.reddit.com/r/MassageGuns/comments/1uudjio/xiaomi_massage_gun_mini_2_real_user_reviews/",
+      "existing_verification": "已定位公开讨论及具体评论日期；购买验证状态未知，非平台已购评价，仅作用户体验线索。",
+      "existing_limitations": "单条匿名评论；行程参数未独立核验；用户体型、使用部位、档位和按压力未知。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 62,
+      "title": "Chirp Contour颈部按摩器：使用一段时间后出现异响/吱 squeak",
+      "existing_type": "public_community_voc",
+      "source_url": "https://www.reddit.com/r/physicaltherapy/comments/1wseao5/chirp_contour_squeaking/",
+      "existing_verification": "已定位原始讨论、用户后续排查描述及图片回复；购买验证未知，根因未由制造商确认。",
+      "existing_limitations": "单一社区个案；用户自行拆装后的结果不等于正式维修方案，无法确认批次普遍性。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 63,
+      "title": "Therapexa颈部按摩器：用户认为深压强度过大、连续使用不适",
+      "existing_type": "public_community_voc",
+      "source_url": "https://www.reddit.com/r/ChronicPain/comments/1xi6xir/has_anyone_tried_the_therapexa_for_chronic_neck/",
+      "existing_verification": "已定位公开讨论及具体用户回复；购买验证状态未知，未验证产品型号和使用方式，仅作强度体验线索。",
+      "existing_limitations": "单个匿名用户反馈；未测量实际接触力、使用时间和部位，不构成医疗安全结论。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 64,
+      "title": "加热旋转式Shiatsu颈部按摩器：部分用户只能短时使用，认为刺激过强",
+      "existing_type": "public_community_voc",
+      "source_url": "https://www.reddit.com/r/cfs/comments/1ygc44z/shiatsu_neck_massager_bad_idea/",
+      "existing_verification": "已定位公开讨论及多条用户回复；具体品牌/型号和购买验证状态未知，按品类级用户体验线索记录。",
+      "existing_limitations": "品牌和型号不明；评论者健康背景与耐受度不同，不能推导通用安全时长或医疗建议。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 65,
+      "title": "按摩枪强度与耐久度分化：部分用户认为Theragun最低档仍过强，低价机更柔和但寿命较短",
+      "existing_type": "public_community_voc",
+      "source_url": "https://www.reddit.com/r/MassageTherapists/comments/1pum4ah/looking_for_honest_feedback_on_massage_guns_for/",
+      "existing_verification": "已定位公开讨论及多名用户回复；型号、使用频次和购买验证未独立核实；多个评论观点合并为一条主题记录。",
+      "existing_limitations": "社区自述存在品牌、代际和使用工况差异；10年寿命及低价产品故障均为个案，不能作为统计结论。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 67,
+      "title": "Hierarchical Three-Dimensional Mulberry Fiber Networks for Tactile Sensors With High Sensitivity and Wide Pressure Range.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1002/smll.77234",
+      "existing_verification": "已核验Wiley Early View原始页面、DOI、作者、2026-12-18首发日期及摘要；全文方法和补充材料待进一步审读。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 68,
+      "title": "Ten years of soft robotics growth.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1126/scirobotics.ael7360",
+      "existing_verification": "已核验PubMed题录、DOI、作者、期刊卷期及摘要；出版方全文页未在本轮直接打开，综述全文待审读。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 69,
+      "title": "Spatially patterned monolithic hydrogel for highly efficient and resilient soft robotic fish.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1126/sciadv.aej2944",
+      "existing_verification": "已核验PubMed题录、DOI、作者、期刊卷期及摘要；出版方全文页未在本轮直接打开，实验细节待全文核验。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 70,
+      "title": "Haptics-Mediated Depth Perception: The Effects of Kinesthetic and Tactile Feedback for VR Keyboards with Key Travel Distances.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1109/toh.2026.3763873",
+      "existing_verification": "已核验PubMed题录、DOI、作者及摘要；出版方全文页未在本轮直接打开，实验细节待全文核验。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 71,
+      "title": "A skin-integrated thermo-mechanical multimodal array transducer for haptic stimulations.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1126/sciadv.aej1304",
+      "existing_verification": "已核验PubMed题录、DOI、作者、摘要及人体可行性结果；出版方全文页未在本轮直接打开，完整实验条件待全文核验。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 72,
+      "title": "Haptics affects grasping movements under explicit visuo-haptic cross-modal incongruence.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1152/jn.90170.2026",
+      "existing_verification": "已核验PubMed题录、DOI、作者、摘要及APS Ahead of Print页面；全文实验细节待进一步审读。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 73,
+      "title": "A Systematic Review of Exoskeleton Use in Surgery.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1177/15533506261514054",
+      "existing_verification": "已核验PubMed题录、DOI、作者及摘要；出版方全文页未在本轮直接打开，纳入研究和偏倚评价需全文审读。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 74,
+      "title": "Physical Devices for Mood Tracking and Anxiety Self-Management: A Scoping Review of Companion Robots, Tangible Mood Loggers and Haptic Devices, and Their Reproducibility",
+      "existing_type": "预印本/非同行评审",
+      "source_url": "https://www.preprints.org/manuscript/202612.1560",
+      "existing_verification": "已核验Preprints.org原始预印本页面、题名、作者、摘要和2026-12-15发布日期；明确标注为预印本，未经过同行评审。",
+      "existing_limitations": "预印本不是同行评审期刊论文；摘要报告的200篇/192项研究等统计尚未独立复算，全文方法、纳入排除标准及质量评价需进一步审读。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 75,
+      "title": "The Effect of Oketani Breast Massage on Expressed Breast Milk Volume and Premature Breastfeeding Behavior.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1177/08903344261506586",
+      "existing_verification": "已核验PubMed题录、DOI、作者、摘要、70名受试者及干预方案；出版方全文页未在本轮直接打开，结果和安全细节待全文核验。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 76,
+      "title": "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics.",
+      "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
+      "source_url": "https://doi.org/10.1002/smll.77317",
+      "existing_verification": "已核验PubMed题录、DOI、作者、期刊及摘要；出版方全文页未在本轮直接打开，打印工艺、性能和工程边界待全文审读。",
+      "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    },
+    {
+      "record_no": 77,
+      "title": "Association of Compound Essential Oil Acupoint Massage with Ambulatory Blood Pressure and Emotional Scores in Older Adults with Primary Hypertension Complicated by Anxiety and Depressive Symptoms: A Prospective Observational Study.",
+      "existing_type": "同行评审期刊观察性队列论文/ PubMed题录与摘要",
+      "source_url": "https://doi.org/10.2147/CIA.S660232",
+      "existing_verification": "已核验PubMed题录、DOI、作者、期刊和摘要；已确认研究为非随机、单中心前瞻性观察队列。全文细节及统计分析尚未逐项审读。",
+      "existing_limitations": "非随机分组，存在选择偏倚和混杂因素；不能作因果推断；属于特定临床人群的中医/精油按摩研究，不可直接外推到消费级按摩设备效果。",
+      "audit_status": "已纳入逐条复审队列",
+      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+    }
+  ]
+}
