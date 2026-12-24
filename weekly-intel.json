@@ -212,16 +212,16 @@
       "source": "Advanced Robotics / Aoyama Gakuin University、Toyohashi University of Technology",
       "published_at": "2025-02-27",
       "evidence_grade": "A",
-      "verification_status": "出版方开放全文页面及关键方法结果已复核；Taylor & Francis页面确认Advanced Robotics 2025年第39卷第5期223–242页、2025-02-27在线发表，DOI正确且全文开放。论文以两名持证治疗师的按摩动作建立基础手法，两名治疗师各为10名受试者提供按摩；拇指按压力约60–90N，回撤速度约为推进速度2.4倍。机器人结合RGB-D/OpenPose定位和指压力量控制，论文报告可根据受试者姿态变化与肌肉刚度调整位置和力。样本与场景有限，不可直接作为家用按摩器参数。",
+      "verification_status": "MDPI出版方开放全文页面及方法学章节已复核；确认Actuators 2025,14(3),108，2025-02-21发表，55页开放获取，DOI 10.3390/act14030108。方法部分称检索PubMed、IEEE Xplore、Scopus、Web of Science，覆盖2014–2024，双人筛选并采用改良Newcastle–Ottawa量表；纳入康复外骨骼新控制方法及仿真/人体原型测试，排除soft robotics。全文未检索到PRISMA字样；方法部分对研究问题的描述偏上肢神经网络，而正文覆盖多类外骨骼控制，存在范围表述不够一致的问题。",
       "source_url": "https://doi.org/10.1080/01691864.2025.2469695",
       "evidence_type": "同行评审论文/出版方记录",
       "key_data": "见摘要所列原始研究数据；未在来源中披露的指标不作补充推算。",
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
-      "limitations": "治疗师动作样本为两名持证治疗师、每人服务10名受试者；不代表大样本治疗师群体。约60–90N为治疗师指压观测，不可直接转为家用按摩器压力规格。",
+      "limitations": "检索范围2014–2024，纳入康复外骨骼新控制方法，排除soft robotics；方法章节未检索到PRISMA字样，研究问题的上肢神经网络描述与正文更广的控制方法范围不完全一致。综述结论不等于按摩器方案验证。",
       "updated_at": "2026-12-09",
       "dedupe_key": "doi_org_10_1080_01691864_2025_2469695",
       "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
-      "audit_limitations": "保留A；纠正“只有两名参与者”的简化说法：两名治疗师各对10名受试者施术；区分治疗师力值与机器人实测力值。"
+      "audit_limitations": "保留A；标注为系统综述的控制方法索引，引用具体算法结论前应回到其原始研究逐篇核验。"
     },
     {
       "category": "前沿科研与论文｜软体材料与触觉",
