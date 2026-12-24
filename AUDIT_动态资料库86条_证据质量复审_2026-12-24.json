@@ -81,10 +81,14 @@
       "source_url": "https://doi.org/10.1039/d6nh00299d",
       "existing_verification": "已核验PubMed题录、DOI、作者、期刊及摘要；出版方原文页未在本轮直接打开，全文方法与证据边界待核。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed题录已核验",
-      "audit_conclusion": "确认Nanoscale Horizons论文题录、DOI、作者、日期和综述类型；摘要未能读取，全文未审读。",
+      "audit_status": "PubMed完整摘要已读取；出版方全文未取得",
+      "audit_conclusion": "补充确认综述的四维协同设计框架：材料、结构、制造工艺、算法；比较压阻、电容、压电、摩擦电传感，并讨论灵敏度、线性量程、空间分辨率、耐久和制造可扩展性。仅摘要级复核，未阅读全文。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43170267/",
-      "grade_action": "保留C；只确认题录，不推断内容。"
+      "grade_action": "保留C；只确认题录，不推断内容。",
+      "fulltext_review_status": "摘要补充核验；出版方全文未取得",
+      "method_and_evidence": "综述摘要明确框架和比较维度；未取得全文，无法核对章节内容、各技术对比表及纳入文献评价。",
+      "consumer_transfer": "将传感器选型从单一灵敏度扩展为材料/结构/制造/算法协同评价；按摩器需联合考察低压区精度、静态漂移、剪切/滑移、弯折寿命和成本。",
+      "remaining_limits": "摘要级而非全文审读；无按摩器验证，也未验证综述中的具体技术优劣和量化边界。"
     },
     {
       "record_no": 30,
@@ -117,10 +121,14 @@
       "source_url": "https://doi.org/10.1021/acsami.6c20936",
       "existing_verification": "已核验ACS出版方页面、DOI、作者、在线发表日期及摘要；全文方法和补充材料尚未逐项审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认Janus超分子弹性体软机器人；摘要报告双向角位移约1135°及10^5次弯曲循环；非按摩产品。",
+      "audit_status": "ACS出版方摘要与免费补充信息目录已核对；全文未取得",
+      "audit_conclusion": "确认Janus超分子弹性体、多模态驱动与电学感知集成；摘要报告约1135°双向角位移、10^5次弯曲循环。ACS列有免费补充信息（SEM/TEM、有限元、拉伸曲线及水/乙醇驱动视频），本轮仅核对目录，未下载/审读文件。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43158491/",
-      "grade_action": "保留C；摘要级性能，不能迁移为按摩力或寿命指标。"
+      "grade_action": "保留C；摘要级性能，不能迁移为按摩力或寿命指标。",
+      "fulltext_review_status": "出版方摘要及补充信息目录复核；正文/补充文件未审读",
+      "method_and_evidence": "摘要级证据；补充材料目录显示存在材料表征、有限元、拉伸曲线和驱动演示，但尚未核对测试条件与原始数据。",
+      "consumer_transfer": "可研究执行器与状态感知一体化，需另测输出力、力—位移曲线、响应、环境敏感性、封装和疲劳；不能把材料自感知直接等同闭环按摩控制成熟。",
+      "remaining_limits": "付费正文未取得，补充信息未下载；无法复核合成配方、疲劳统计和失效模式。软机器人结果不能作为按摩器输出力/寿命规格。"
     },
     {
       "record_no": 33,
@@ -129,10 +137,14 @@
       "source_url": "https://doi.org/10.1002/smll.77020",
       "existing_verification": "已核验题名、DOI及期刊书目索引；出版方全文页未在本轮直接打开，全文性能指标和实验边界待核。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认织物基摩擦电触觉传感器；摘要披露27.5ms响应时间、压力灵敏度和概念验证场景。",
+      "audit_status": "PubMed完整摘要已读取；出版方全文/补充材料未取得",
+      "audit_conclusion": "补充核对完整摘要：织物基摩擦电传感器采用表面改性CCTO/石墨烯/Ecoflex复合层与多维导电织物电极；摘要披露940.8mW/m²峰值功率密度、27.5ms响应时间、低/高压力区13.23/4.26V/kPa灵敏度及概念演示。仅摘要级复核。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43158133/",
-      "grade_action": "保留C；非按摩器人体接触验证。"
+      "grade_action": "保留C；非按摩器人体接触验证。",
+      "fulltext_review_status": "PubMed摘要补充核验；全文未审读",
+      "method_and_evidence": "摘要披露材料体系、界面处理、性能指标和摩斯码/手势/材料识别演示；未取得完整实验方法、重复次数和统计数据。",
+      "consumer_transfer": "可研究织物柔性自供能动态接触检测；按摩器应用需另测静态持续压力、低压分辨率、迟滞、汗液/温湿度、弯折和预压影响。",
+      "remaining_limits": "摘要级而非全文审读；电压灵敏度和响应时间不等于压力测量准确度；摩擦电动态传感不能未经验证承担静态压力闭环。"
     },
     {
       "record_no": 34,
@@ -237,10 +249,14 @@
       "source_url": "https://doi.org/10.1002/smll.77234",
       "existing_verification": "已核验Wiley Early View原始页面、DOI、作者、2026-12-18首发日期及摘要；全文方法和补充材料待进一步审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认桑皮纸纤维/CNT三维网络触觉传感器；摘要披露最高至1000kPa量程及环境稳定性信息。",
+      "audit_status": "Wiley出版方Early View摘要/元数据/补充材料目录已核对；全文未取得",
+      "audit_conclusion": "补充核对Wiley出版方完整摘要：桑皮纸纤维/CNT三维网络，摘要报告最高1000kPa量程、多压力区灵敏度、50%–90%RH及20–60°C环境稳定性；列出21.6MB补充文件，但未下载。仅摘要/出版方页面级复核。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43210051/",
-      "grade_action": "保留C；摘要级传感器数据，不代表按摩头低压区精度。"
+      "grade_action": "保留C；摘要级传感器数据，不代表按摩头低压区精度。",
+      "fulltext_review_status": "出版方摘要、元数据及补充材料目录复核；全文与补充文件未审读",
+      "method_and_evidence": "摘要披露浸涂制备、纤维交点导电通路、循环加载/弯折及环境测试；没有可复算的具体压力分段、低压误差和循环次数。",
+      "consumer_transfer": "可研究纤维基压力传感结构和接点应力局部化；按摩头应用重点验证低压区灵敏度、静态漂移、预压、迟滞和封装耐汗性。",
+      "remaining_limits": "全文/补充文件未取得；宽量程不代表按摩常用低压区精度；不是按摩器人体接触验证。"
     },
     {
       "record_no": 68,
@@ -278,10 +294,14 @@
       "source_url": "https://doi.org/10.1109/toh.2026.3763873",
       "existing_verification": "已核验PubMed题录、DOI、作者及摘要；出版方全文页未在本轮直接打开，实验细节待全文核验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认VR键盘动觉力反馈与触觉反馈的深度感知研究及主要结果。",
+      "audit_status": "PubMed完整摘要及作者实验室发表清单已核对；IEEE全文未取得",
+      "audit_conclusion": "补充确认研究包含按键行程判断、距离差异辨别和VR文本输入三类任务，比较动觉力反馈、触觉反馈与无反馈；摘要称力反馈改善深度感知和打字准确度。作者实验室将该文列为期刊论文in press；IEEE全文无法读取。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197800/",
-      "grade_action": "保留C；VR按键任务不是按摩接触实验。"
+      "grade_action": "保留C；VR按键任务不是按摩接触实验。",
+      "fulltext_review_status": "摘要和作者团队发表清单补充核验；全文未审读",
+      "method_and_evidence": "摘要只披露任务类别、反馈条件和方向性结论，未披露样本量、刺激参数、效应量和置信区间；完整统计无法复核。",
+      "consumer_transfer": "可借鉴心理物理方法，比较按摩头实际位移/力与用户主观力度或深度辨别；必须在按摩接触任务重新实验。",
+      "remaining_limits": "VR键盘任务非按摩；缺少样本量、刺激参数和效应量；不能据此决定按摩器应采用何种反馈方案。"
     },
     {
       "record_no": 71,
@@ -587,8 +607,8 @@
     "grade_changes": 0,
     "ab_grade_records_pending": 57,
     "c_grade_fulltext_reviews_completed": 4,
-    "c_grade_fulltext_reviews_partial_or_blocked": 2,
-    "c_grade_fulltext_reviews_pending": 23
+    "c_grade_fulltext_reviews_partial_or_blocked": 7,
+    "c_grade_fulltext_reviews_pending": 18
   },
-  "note": "截至2026-12-24：29条C级完成来源初筛；其中4条已完成全文审读（记录5、6、69、71），记录27与35完成摘要/机构摘要复核但全文未审读，另23条仍待全文/完整上下文审查。记录36仍暂停正式展示。所有历史等级未调整。"
+  "note": "截至2026-12-24：29条C级完成来源初筛；其中4条已完成全文审读（记录5、6、69、71）；7条完成摘要/出版方页面补充核验但全文未审读（记录27、29、32、33、35、67、70）；另18条仍待全文/完整上下文审查。记录36仍暂停正式展示。所有历史等级未调整。"
 }
