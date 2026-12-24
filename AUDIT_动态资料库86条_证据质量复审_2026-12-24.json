@@ -97,10 +97,14 @@
       "source_url": "https://doi.org/10.1097/dss.0000000000005471",
       "existing_verification": "已核验PubMed题录、DOI、作者、摘要及2026-12-10发表日期；全文实验细节尚未逐项审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认离体人体腹部组织、18种凝胶、5种交联技术、34种条件、2040次观察；研究为注射填充材料按摩后的形变。",
+      "audit_status": "PubMed完整摘要与方法信息已补充核验；出版方全文未取得",
+      "audit_conclusion": "18种透明质酸凝胶、5类交联技术、4类适应证；离体人体腹部组织34种凝胶—组织层条件、每条件20次重复，共2040次观察；超声测量标准化按摩前后3D形态，混合效应模型分析；X/Z扩张、Y压缩，且形变依赖组织层、交联技术、适应证和配方。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43164701/",
-      "grade_action": "保留C；不是按摩器研究。"
+      "grade_action": "保留C；不是按摩器研究。",
+      "fulltext_review_status": "完整摘要/方法摘要复核；出版方全文未取得",
+      "method_and_evidence": "摘要披露离体人体腹部组织、34条件×20重复、超声三维形态和混合效应模型；具体测量误差、原始图像和全文统计未审。",
+      "consumer_transfer": "可借鉴按摩动作参数化与超声/影像组织形变测量，测试部位、方向、载荷和时间交互。",
+      "remaining_limits": "填充凝胶离体组织模型，不是按摩器试验；不可外推安全力值、舒适度或疗效。"
     },
     {
       "record_no": 31,
@@ -109,10 +113,14 @@
       "source_url": "https://doi.org/10.1109/tnsre.2026.3762884",
       "existing_verification": "已核验题名、DOI、期刊及摘要索引；出版方全文未在本轮直接读取，实验方法和受试者数据待全文核验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed题录已核验",
-      "audit_conclusion": "确认腕关节外骨骼论文题录、DOI、作者、期刊和在线日期；摘要信息未充分读取，未提取性能参数。",
+      "audit_status": "PubMed完整摘要已补充核验；IEEE全文未取得",
+      "audit_conclusion": "Biomech-Wrist为3自由度腕外骨骼（屈伸、尺/桡偏、旋前/旋后），每自由度无刷电机、编码器和电流检测；采用PD与一阶滑模控制，完成位置带宽、静摩擦和健康受试者动作平滑性验证。摘要未披露具体带宽、摩擦扭矩、受试者数量和误差。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43165301/",
-      "grade_action": "保留C；仅完成题录核验。"
+      "grade_action": "保留C；仅完成题录核验。",
+      "fulltext_review_status": "完整摘要复核；出版方全文未取得",
+      "method_and_evidence": "摘要披露三自由度执行器/传感、控制策略和验证项目；关键数值和样本信息未披露。",
+      "consumer_transfer": "可借鉴位置/速度/扭矩联合估计、静摩擦标定和控制透明性验证；电机电流不能未经外部力传感器校准就当作按摩接触力。",
+      "remaining_limits": "腕外骨骼非按摩器；缺少具体性能数值、样本量和控制参数，不能直接照搬控制器。"
     },
     {
       "record_no": 32,
@@ -153,10 +161,14 @@
       "source_url": "https://doi.org/10.1088/1741-2552/aecba9",
       "existing_verification": "已核验IOP出版方页面、PubMed题录、DOI、作者、摘要及2026-12-08在线发表日期；当前为Accepted Manuscript在线版本，正式版本状态需后续跟踪。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认手康复视觉/触觉反馈与EEG研究的题录、日期和主要发现。",
+      "audit_status": "PubMed完整摘要与IOP出版方Accepted Manuscript已核验；全文统计细节未审",
+      "audit_conclusion": "40名健康参与者（年轻20、年长20）完成抓取—放置任务，在无反馈、视觉、触觉、视觉+触觉四种条件下记录EEG；采用CSD、α/β功率及gPDC分析。两年龄组反馈加工模式不同，部分视觉×触觉交互存在年龄差异。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43153702/",
-      "grade_action": "保留C；不能推断可用EEG识别按摩需求。"
+      "grade_action": "保留C；不能推断可用EEG识别按摩需求。",
+      "fulltext_review_status": "完整摘要及出版方Accepted Manuscript摘要核验；未完成全文统计审读",
+      "method_and_evidence": "N=40，4条件，EEG CSD、α/β功率、gPDC；当前未逐项审读统计模型、效应量和多重比较处理。",
+      "consumer_transfer": "可借鉴多条件对照实验，区分视觉提示、触觉提示及其组合对主观感知/动作的影响；无依据建议按摩器加入EEG。",
+      "remaining_limits": "健康人手康复任务，不能推断EEG识别按摩需求/疼痛/舒适度；全文统计细节未审读。"
     },
     {
       "record_no": 35,
@@ -265,10 +277,14 @@
       "source_url": "https://doi.org/10.1126/scirobotics.ael7360",
       "existing_verification": "已核验PubMed题录、DOI、作者、期刊卷期及摘要；出版方全文页未在本轮直接打开，综述全文待审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认Science Robotics十年软体机器人发展综述正式发表及题录摘要。",
+      "audit_status": "PubMed正式题录与摘要已核验；出版方全文未取得",
+      "audit_conclusion": "Science Robotics 2026年软体机器人十年发展综述，确认作者、卷期、发表状态及领域综述属性；本轮未取得全文。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197807/",
-      "grade_action": "保留C；综述不能替代具体原始实验。"
+      "grade_action": "保留C；综述不能替代具体原始实验。",
+      "fulltext_review_status": "题录/摘要级核验，全文未审读",
+      "method_and_evidence": "仅可确认综述题录与摘要，未核查综述方法、覆盖文献和技术分项。",
+      "consumer_transfer": "作为软体机器人技术脉络入口；需进一步从参考文献拆出材料、执行器、传感和制造原始研究。",
+      "remaining_limits": "综述摘要不能替代原始实验数据，不可据此提出按摩器性能参数。"
     },
     {
       "record_no": 69,
@@ -327,10 +343,14 @@
       "source_url": "https://doi.org/10.1152/jn.90170.2026",
       "existing_verification": "已核验PubMed题录、DOI、作者、摘要及APS Ahead of Print页面；全文实验细节待进一步审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认视觉-触觉尺寸冲突下手部抓取研究及两项实验摘要结果。",
+      "audit_status": "PubMed完整摘要已补充核验；期刊全文未取得",
+      "audit_conclusion": "两项实验比较视觉、触觉和视觉—触觉冲突下的抓握；固定上部40mm、下部尺寸30/40/50mm。触觉信息解释约30%的峰值抓握开口缩放；单指接触只提供位置线索，双指联合位置才产生可靠尺度缩放。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197029/",
-      "grade_action": "保留C；手部抓取感知不能直接迁移为按摩压力感知。"
+      "grade_action": "保留C；手部抓取感知不能直接迁移为按摩压力感知。",
+      "fulltext_review_status": "完整摘要复核；全文未取得",
+      "method_and_evidence": "摘要披露两项实验、刺激尺寸和主要结果；样本量、效应区间、统计模型未取得。",
+      "consumer_transfer": "可借鉴多点接触/双侧触觉信息的感知实验，设计按摩头多点接触和左右对称性测试。",
+      "remaining_limits": "物体抓握不是按摩；约30%仅为特定任务指标，不能作为按摩感知通用权重。"
     },
     {
       "record_no": 73,
@@ -339,10 +359,14 @@
       "source_url": "https://doi.org/10.1177/15533506261514054",
       "existing_verification": "已核验PubMed题录、DOI、作者及摘要；出版方全文页未在本轮直接打开，纳入研究和偏倚评价需全文审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认手术外骨骼系统综述纳入12项研究；摘要指出样本小、异质性和长期证据不足。",
+      "audit_status": "PubMed完整摘要及PRISMA/注册信息已补充核验；出版方全文未取得",
+      "audit_conclusion": "PRISMA 2020系统综述，PROSPERO CRD420251267072；检索PubMed、Embase、MEDLINE、Cochrane和IEEE Xplore并于2026年10月更新，纳入12项手术外骨骼研究。肌肉激活/高风险姿势改善较一致，疼痛疲劳结果不一；肩/上肢支撑证据较一致，躯干支撑证据有限且不一致；样本小、异质性和长期证据不足。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43198506/",
-      "grade_action": "保留C；工效学综述不是按摩设备证据。"
+      "grade_action": "保留C；工效学综述不是按摩设备证据。",
+      "fulltext_review_status": "完整摘要/检索方法摘要核验；全文及偏倚表未审读",
+      "method_and_evidence": "摘要明确数据库、检索更新时间、PRISMA 2020、PROSPERO注册和12项研究；纳入研究偏倚风险和定量合并细节未审。",
+      "consumer_transfer": "借鉴人体工效学评估维度：肌电、姿势暴露、主观用力、任务差异和长期疲劳分开测量；按身体部位分别验证。",
+      "remaining_limits": "手术外骨骼不是按摩设备；摘要不足以评价12项研究偏倚，也不能推断按摩器疗效或支撑力参数。"
     },
     {
       "record_no": 74,
@@ -351,10 +375,14 @@
       "source_url": "https://www.preprints.org/manuscript/202612.1560",
       "existing_verification": "已核验Preprints.org原始预印本页面、题名、作者、摘要和2026-12-15发布日期；明确标注为预印本，未经过同行评审。",
       "existing_limitations": "预印本不是同行评审期刊论文；摘要报告的200篇/192项研究等统计尚未独立复算，全文方法、纳入排除标准及质量评价需进一步审读。",
-      "audit_status": "Preprints.org原始页面已打开",
-      "audit_conclusion": "确认页面明确标注Preprint、Version 1及“This version is not peer-reviewed”；核对提交和发布日期。",
+      "audit_status": "Preprints.org原始页面全文已审读；明确未同行评审",
+      "audit_conclusion": "Version 1（2026-12-15发布）Scoping review，200份报告/192项研究：机器人89、触觉/呼吸74、实体情绪记录器37。178份可评估报告中仅16份同时有比较条件和验证量表；成本/BOM 8/178、离线/本地11/178、开放发布11/178。",
       "grade_action": "保留C；预印本状态标记正确，统计数字尚未全文复算。",
-      "checked_source": "https://www.preprints.org/manuscript/202612.1560"
+      "checked_source": "https://www.preprints.org/manuscript/202612.1560",
+      "fulltext_review_status": "已审读原始全文（方法、结果、讨论、局限、附录映射表）；未同行评审",
+      "method_and_evidence": "PRISMA-ScR；Scopus+IEEE Xplore；英文文献，2017至2026-10-18；200报告/192研究；描述性统计，无效应量合并；单作者主要编码，未做正式偏倚风险评价；未预注册。",
+      "consumer_transfer": "可直接借鉴人体接触设备研究报告清单：平台、传感器/执行器、软件、BOM、离线/数据存储、样本/场景/周期、量表、伦理、安全限值和开放资料。",
+      "remaining_limits": "预印本未同行评审；仅两数据库/英文；单作者编码、无正式偏倚评价；文献计数描述性且有8份早期/伴随报告；不能作为按摩器疗效证据。"
     },
     {
       "record_no": 75,
@@ -603,12 +631,12 @@
     "c_grade_source_triage_completed": 29,
     "c_grade_source_matched_or_partially_matched": 28,
     "c_grade_held_for_source_mismatch": 1,
-    "c_grade_fulltext_or_full_context_reviews_pending": 25,
+    "c_grade_fulltext_or_full_context_reviews_pending": 24,
     "grade_changes": 0,
     "ab_grade_records_pending": 57,
-    "c_grade_fulltext_reviews_completed": 4,
-    "c_grade_fulltext_reviews_partial_or_blocked": 7,
-    "c_grade_fulltext_reviews_pending": 18
+    "c_grade_fulltext_reviews_completed": 5,
+    "c_grade_fulltext_reviews_partial_or_blocked": 13,
+    "c_grade_fulltext_reviews_pending": 11
   },
-  "note": "截至2026-12-24：29条C级完成来源初筛；其中4条已完成全文审读（记录5、6、69、71）；7条完成摘要/出版方页面补充核验但全文未审读（记录27、29、32、33、35、67、70）；另18条仍待全文/完整上下文审查。记录36仍暂停正式展示。所有历史等级未调整。"
+  "note": "截至2026-12-24：29条C级完成来源初筛；其中5条已完成全文审读（记录5、6、69、71、74）；13条完成摘要/出版方页面补充核验但全文未完整审读（记录27、29、30、31、32、33、34、35、67、68、70、72、73）；另11条仍待全文/完整上下文审查（记录26、28、36、61–65、75–77）。记录36仍暂停正式展示。所有历史等级未调整。"
 }
