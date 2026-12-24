@@ -20,6 +20,8 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 @media(max-width:1100px){.stats{grid-template-columns:repeat(4,1fr)}}
 #competitor-stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0}#competitor-filters{margin:10px 0}#competitor-filters button{border:0;cursor:pointer;padding:7px 12px}@media(max-width:760px){#competitor-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.shell{display:block}aside{position:relative;height:auto;padding:10px;border:0}.brand{padding:5px 8px 10px}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;width:auto}header{padding:20px;display:block}.header-meta{text-align:left;margin-top:8px}.stats{grid-template-columns:repeat(2,1fr)}.metric-grid,.two-col{grid-template-columns:1fr}.content{padding:14px}}
+
+.quick-read{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:9px;margin:12px 0 4px;padding:12px;background:#f7faff;border:1px solid #e1eaf6;border-radius:10px}.quick-read>div{min-width:0}.quick-read b{display:block;color:#315477;font-size:11px;margin-bottom:4px}.quick-read p{font-size:12px!important;line-height:1.55;margin:0!important;color:#34445a}.quick-read .missing{color:#8a5a19}.intel-guide{border-left:4px solid var(--navy);background:#f7faff;padding:14px 16px;border-radius:10px;margin:12px 0 16px}.intel-guide p{margin:5px 0;font-size:13px}.intel-guide strong{color:var(--navy)}.domain-map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}.domain-map>div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px}.domain-map b{font-size:13px;display:block}.domain-map span{font-size:11px;color:var(--muted);display:block;margin-top:4px}@media(max-width:900px){.quick-read{grid-template-columns:1fr}.domain-map{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head>
 <body><div class="shell"><aside><div class="brand">🌐 全球按摩仪<br>行业情报网</div><nav class="nav">
 <button class="active" data-page="dashboard">⌂　首页</button><button data-page="intel">▤　情报资料</button><button data-page="cross-industry">⇄　跨行业技术成果</button><button data-page="standard">▣　研究框架与来源体系</button></nav></aside>
@@ -73,6 +75,24 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <div class="item"><b>覆盖状态：</b>最近一次自动检索部分成功；专利API凭证未配置，VOC授权数据源未接入。</div>
 </div></section><section id="intel" class="page"><h2>情报资料｜本周重点与历史累计</h2>
 <p class="muted">每周新增/变化置顶，历史资料保留。来源链接用于追溯；证据等级和限制与内容同时展示。</p>
+<div class="panel intel-guide" id="intel-reading-guide">
+<h3>先看重点｜这页资料分别能回答什么</h3>
+<p><strong>市场：</strong>判断行业规模、区域和增长，但当前三家商业机构的统计口径未对齐，不能拼成一条市场曲线。</p>
+<p><strong>技术与科研：</strong>技术页负责归纳功能、结构和控制路线；论文页负责提供实验方法与数据证据。两者应相互引用，不把论文数量当成技术成熟度。</p>
+<p><strong>竞品：</strong>判断市场上已经出现哪些产品、功能组合和产品策略；发布动态不等于全行业竞品覆盖，也不等于技术效果已经验证。</p>
+<p><strong>专利：</strong>判断技术布局和权利要求边界；当前正式展示为零，代表官方原始记录尚未完成核验，不代表行业没有相关专利。</p>
+<p><strong>VOC：</strong>发现真实使用问题和体验线索；当前5条海外社区反馈不能代表总体用户，国内电商授权评价尚未接入。</p>
+<p><strong>研发机会：</strong>把前六类证据转成可验证假设。没有用户证据、工程指标和对照实验的方向，仍属于研究假设，不是立项结论。</p>
+<div class="domain-map">
+<div><b>01 市场</b><span>规模、区域、渠道、供应链与统计口径</span></div>
+<div><b>02 技术</b><span>结构、驱动、感知、控制与成熟度</span></div>
+<div><b>03 专利</b><span>申请人、专利族、权利要求与法律状态</span></div>
+<div><b>04 竞品</b><span>企业、型号、功能、价格与发布动态</span></div>
+<div><b>05 科研</b><span>论文原文、实验条件、结果与局限</span></div>
+<div><b>06 VOC</b><span>原始反馈、问题分类、样本与购买验证</span></div>
+<div><b>07 研发机会</b><span>证据链、技术路径、风险与验证方案</span></div>
+</div>
+</div>
 <input class="searchbar" id="search" placeholder="搜索市场、技术主题、企业、新品、论文、VOC或研发机会…">
 <div class="panel searchable"><h3>01｜全球按摩仪市场研究</h3><div class="section-note">重点看市场量级、增长预测、地区/品类结构与统计口径差异；不把商业估算冒充官方统计。</div>
 <div class="metric-grid">
@@ -328,6 +348,28 @@ footer{padding:16px 0;color:var(--muted);font-size:12px;text-align:right}
 <footer id="refresh-status">自动检索计划：每周一 09:00（新加坡时间）｜全球按摩仪行业技术与市场情报网 V1.0 / V4.0。</footer>
 </div></main></div>
 <script>
+
+function enhanceIntelCards(){
+  document.querySelectorAll('.panel.searchable article.item').forEach(card=>{
+    if(card.dataset.quickRead==='1')return;
+    const ps=[...card.querySelectorAll(':scope > p')];
+    if(!ps.length)return;
+    const clean=s=>String(s||'').replace(/\\s+/g,' ').trim();
+    const plain=p=>clean(p?.innerText||p?.textContent||'');
+    const relevance=ps.find(p=>/研发启示|迁移价值|按摩产品迁移判断|对按摩仪的意义|研发观察|按摩产品迁移|按摩迁移|迁移判断|工程启示/.test(plain(p)));
+    const boundary=ps.find(p=>/边界|限制|不能|不可|尚未|待核验|未验证|未证明|不等同|不能直接/.test(plain(p)));
+    const first=ps.find(p=>plain(p))||ps[0];
+    const make=(label,value,missing=false)=>{const box=document.createElement('div');const b=document.createElement('b');b.textContent=label;const p=document.createElement('p');p.textContent=value;p.className=missing?'missing':'';box.append(b,p);return box;};
+    const wrap=document.createElement('div');wrap.className='quick-read';
+    wrap.append(make('快速看懂｜核心内容',plain(first).replace(/^【?[^】]{1,12}】?[:：]/,'')));
+    wrap.append(make('研发关联｜资料中的价值判断',relevance?plain(relevance):'本条未单独给出研发迁移判断；不应仅凭标题推导产品方案。',!relevance));
+    wrap.append(make('证据边界｜使用时注意',boundary?plain(boundary):'本条未单独列出限制；需结合原始来源、实验条件和适用范围判断。',!boundary));
+    const head=card.querySelector('.item-head');
+    if(head)head.after(wrap);else card.prepend(wrap);
+    card.dataset.quickRead='1';
+  });
+}
+
 async function loadWeeklyIntelIntoDomains(){
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const domains=[
@@ -433,7 +475,7 @@ async function loadWeeklyIntelIntoDomains(){
     });
   }catch(error){console.warn('领域新增情报暂不可读取：',error);}
 }
-loadWeeklyIntelIntoDomains();
+loadWeeklyIntelIntoDomains().then(()=>enhanceIntelCards()).catch(error=>console.warn("情报摘要增强暂不可用：",error));
 (async()=>{
   const el=document.getElementById('refresh-status');
   if(!el)return;
