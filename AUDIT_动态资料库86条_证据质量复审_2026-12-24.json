@@ -430,14 +430,15 @@
       "source_url": "https://doi.org/10.1002/smll.77317",
       "existing_verification": "已核验PubMed正式发表题录/摘要、DOI、作者、2026-12-19日期，以及arXiv v1原始页面和提交日期；Wiley出版方全文页面本轮无法读取，正式论文全文及补充材料未审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed正式发表摘要与arXiv v1原始摘要再次交叉核对；全文及补充材料未取得",
-      "audit_conclusion": "正式发表题录确认Small期刊论文，DOI 10.1002/smll.77317，2026-12-19在线发表。PubMed正式摘要报告AJP+LCD融合制造及约10μm微流道；arXiv v1（2026-10-18提交）摘要报告15μm。确认两版本摘要数值不同，但没有全文/补充材料证据解释差异原因。",
-      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43216140/；https://arxiv.org/abs/2612.08031",
+      "audit_status": "arXiv v1全文正文与Methods已审读；正式出版版本全文及补充材料未取得",
+      "audit_conclusion": "正式发表题录确认Small期刊论文，DOI 10.1002/smll.77317，2026-12-19在线发表。PubMed正式摘要报告AJP+LCD融合制造及约10μm微流道；arXiv v1（2026-10-18提交）全文结论报告约15μm。已审读v1正文与Methods，确认研究展示嵌入式流道、导电线路、可穿戴汗液传感器及集成接触/温度传感的软体手指。两个版本数值差异原因未核实。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43216140/；https://arxiv.org/abs/2612.08031；全文PDF镜像：https://arxiv.cnoctave.top/pdf/2612.08031",
       "grade_action": "保留C；微流道尺寸不是按摩器量产可行性证明。",
-      "fulltext_review_status": "正式发表摘要/版本元数据级核验；Wiley正式论文全文及补充材料未取得，arXiv PDF下载本轮失败",
-      "method_and_evidence": "PubMed正式发表摘要和arXiv v1原始摘要均可读取；两版本分别报告约10μm和15μm。正式摘要说明LCD构建刚性、弹性体和水凝胶三维基体，AJP沉积牺牲/导电特征；演示应用包括可穿戴汗液传感和集成传感软体机器人。未核验具体样件测量方法、样本/重复次数、通道尺寸分布和良率。",
-      "consumer_transfer": "可作为柔性结构内嵌流道、导电线路和传感功能的制造路线线索；对按摩器可先评估密封式柔性气路/传感线路集成，但不应直接采用微米级工艺作为产品设计要求。",
-      "remaining_limits": "摘要级/版本元数据级核验；约10μm与15μm为不同版本摘要披露值，差异成因未知；微流道演示不证明按摩器量产成本、耐久、可清洁性或皮肤接触适用性。"
+      "fulltext_review_status": "已审读arXiv v1全文正文与Methods（约18页PDF镜像）；正式发表Wiley版本全文及补充材料未取得",
+      "method_and_evidence": "已审读预印本v1正文及Methods；包含LCD/AJP制造流程、材料配方、牺牲模板去除、力学测试、光学显微/3D轮廓测量、CFD混合仿真、传感器校准和软体手指控制。未取得正式出版版本全文/补充信息；数据可得性声明为向通讯作者合理请求。接触传感仅以手指接触演示电容变化，未给出接触力—电容标定曲线或按摩应用测试。",
+      "consumer_transfer": "值得借鉴的是制造架构而非15μm这一尺寸：将柔性基体、嵌入气路/液路、导电线路与接触/温度传感集成为一体；对按摩器可先探索AJP/印刷导电传感线路嵌入柔性垫层或气囊壁，做接触有无、形变/温度检测。若要闭环控制按摩压力，必须另行建立力—电信号标定、迟滞/漂移/预压补偿和循环耐久验证；当前论文没有证明其电容接触传感器可测量按摩接触力。",
+      "remaining_limits": "v1为预印本；正式发表摘要与v1全文/摘要分别报告约10μm和15μm，差异成因未知。100次弯曲循环不构成长期寿命证明；接触传感没有力值标定，手指接触演示不是按摩器压力闭环。AJP/LCD跨设备转移、对准夹具、表面清洗、固化、牺牲材料去除等工序复杂；制造节拍、批量良率、成本、密封/卫生、可清洁性和皮肤接触安全未验证。",
+      "fulltext_findings": "v1研究将LCD光固化打印与AJP气溶胶喷射打印结合：LCD打印刚性、弹性体和PEGDA水凝胶三类基体，AJP沉积可溶牺牲模板及Ag/Au/PEDOT:PSS导电图形，再转回LCD打印进行封装。直接LCD打印的可靠开放通道宽度约190μm（hydrogel）、200μm（rigid）、400μm（elastomeric）；AJP牺牲模板可形成约15μm级嵌入通道。材料拉伸模量约0.78MPa（hydrogel）、1.82MPa（elastomeric）、2.01GPa（rigid）；弯曲传感器100次循环后重复响应；12个独立汗液传感器的Na+校准平均灵敏度56.3±1.8mV/dec、R²为0.973–0.999。软体手指内置PEDOT:PSS电容接触传感器，接触皮肤时电容约38pF升至41pF，释放后回到基线；温度传感器演示至85°C。机械试样每种材料n=3，AJP丝宽测试n=5，片电阻n=4；汗液传感器n=12；单名参与者进行25min额头出汗佩戴演示。软体手指使用独立注射泵液压驱动。"
     },
     {
       "record_no": 77,
@@ -670,9 +671,9 @@
     "grade_changes": 0,
     "ab_grade_records_pending": 57,
     "c_grade_fulltext_reviews_completed": 8,
-    "c_grade_fulltext_reviews_partial_or_blocked": 13,
-    "c_grade_fulltext_reviews_pending": 3,
+    "c_grade_fulltext_reviews_partial_or_blocked": 14,
+    "c_grade_fulltext_reviews_pending": 2,
     "c_grade_full_context_reviews_completed": 5
   },
-  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。全文/完整上下文审查进度不变：8条全文、5条VOC完整上下文、13条摘要/页面级部分核验、3条仍待解决（记录36来源身份；记录75和76全文/补充材料）。未调整等级。"
+  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。全文/完整上下文审查进度：8条全文审读（含记录76的arXiv v1全文审读，正式出版版本仍未取得）、5条VOC完整上下文、14条摘要/页面级或版本受限的部分核验、2条待解决（记录36来源身份；记录75全文）。未调整等级。A/B级57条尚未开始统一复审。"
 }
