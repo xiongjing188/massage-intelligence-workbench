@@ -295,13 +295,13 @@
       "existing_verification": "已核验PubMed题录、DOI、作者及摘要；出版方全文页未在本轮直接打开，实验细节待全文核验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
       "audit_status": "PubMed完整摘要及作者实验室发表清单已核对；IEEE全文未取得",
-      "audit_conclusion": "补充确认研究包含按键行程判断、距离差异辨别和VR文本输入三类任务，比较动觉力反馈、触觉反馈与无反馈；摘要称力反馈改善深度感知和打字准确度。作者实验室将该文列为期刊论文in press；IEEE全文无法读取。",
+      "audit_conclusion": "补充确认研究包含按键行程判断、距离差异辨别和VR文本输入三类任务，比较动觉力反馈、触觉反馈与无反馈；摘要称力反馈改善深度感知和打字准确度。注意：作者实验室公开发表清单将同名文章列为Journal of Neurophysiology（in press），与PubMed/DOI记录所列IEEE Transactions on Haptics不一致；此冲突尚未解释，不将实验室清单作为期刊归属确认依据。IEEE全文无法读取。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197800/",
       "grade_action": "保留C；VR按键任务不是按摩接触实验。",
       "fulltext_review_status": "摘要和作者团队发表清单补充核验；全文未审读",
       "method_and_evidence": "摘要只披露任务类别、反馈条件和方向性结论，未披露样本量、刺激参数、效应量和置信区间；完整统计无法复核。",
       "consumer_transfer": "可借鉴心理物理方法，比较按摩头实际位移/力与用户主观力度或深度辨别；必须在按摩接触任务重新实验。",
-      "remaining_limits": "VR键盘任务非按摩；缺少样本量、刺激参数和效应量；不能据此决定按摩器应采用何种反馈方案。"
+      "remaining_limits": "VR键盘任务非按摩；缺少样本量、刺激参数和效应量；作者实验室页面与PubMed/DOI的期刊归属存在冲突，需待出版方记录进一步确认。"
     },
     {
       "record_no": 71,
