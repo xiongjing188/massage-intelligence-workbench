@@ -11,7 +11,7 @@
       "source": "Therabody官方新闻中心",
       "published_at": "2026-10-20",
       "evidence_grade": "A",
-      "verification_status": "已核验企业官方新闻稿；功能为企业披露，未独立验证性能与安全参数",
+      "verification_status": "品牌官方新闻稿已复核；Therabody官方新闻稿确认2026-10-20发布ThermNeck & Upper Back，标价US$379.99；披露揉捏、远红外、热、近红外LED及内置Theragun，拉环用于调节贴合与压力。官方未披露接触压力数值、温控曲线或内部结构，属于企业自述而非独立性能测试。",
       "source_url": "https://www.therabody.com/blogs/news/therabody-launches-thermneck-upper-back-and-thermface-massage-bringing-targeted-relief-to-the-neck-back-jaw-and-face",
       "evidence_type": "企业官方新品发布",
       "key_data": "官方披露：可穿戴颈背设备；揉捏、远红外、热、近红外LED及双Theragun组合；拉环调节贴合和压力。",
@@ -24,7 +24,8 @@
       "image_credit": "图片取自该条资料原始发布页面：https://www.therabody.com/blogs/news/therabody-launches-thermneck-upper-back-and-thermface-massage-bringing-targeted-relief-to-the-neck-back-jaw-and-face",
       "image_source_url": "https://www.therabody.com/blogs/news/therabody-launches-thermneck-upper-back-and-thermface-massage-bringing-targeted-relief-to-the-neck-back-jaw-and-face",
       "image_verification": "source_page_html_extracted",
-      "image_check_status": "existing_image_preserved"
+      "image_check_status": "existing_image_preserved",
+      "audit_limitations": "保留A；功能陈述标注为官方披露，不能写成经第三方验证的疗效/性能。"
     },
     {
       "category": "全球竞品研究｜公开新品与行业动态",
@@ -33,12 +34,12 @@
       "source": "OSIM新加坡官网产品页及FAQ",
       "published_at": "",
       "evidence_grade": "A",
-      "verification_status": "已核验OSIM新加坡官方产品页/FAQ：rPPG由兼容手机或平板摄像头采集面部颜色变化，生成生活健康指标并用于按摩体验个性化；非医疗诊断，也非按摩头接触力反馈。",
+      "verification_status": "品牌官方产品页及FAQ已复核；OSIM新加坡官网FAQ确认rPPG通过兼容手机/平板摄像头分析面部颜色变化，无需身体接触；页面披露心率、呼吸率、血压、SpO₂和Stress Score等生活健康指标，并明确不用于医疗诊断。该功能是体验个性化入口，不是按摩头接触力传感或闭环压力反馈。",
       "source_url": "https://sg.osim.com/en/product/category/Massage-Chairs-Sofas/uDream-AI-Well-Being-Chair",
       "evidence_type": "企业官方产品页/FAQ",
       "key_data": "rPPG由兼容设备摄像头采集面部颜色变化；官方列出Stress Score、心率、呼吸率、血压及SpO₂等生活健康指标。",
       "rd_relevance": "可研究用户状态指标如何参与按摩体验个性化；需将生理状态评估与机械接触/压力闭环分开设计和验证。",
-      "limitations": "官方明确为生活健康用途，不用于医疗诊断；页面未证明设备端直接采集按摩头压力或自动闭环调节接触力。",
+      "limitations": "rPPG通过兼容手机/平板摄像头采集面部信号，属于生活健康指标，不是医疗诊断，也不是按摩头接触力/按压力传感。",
       "updated_at": "2026-12-14",
       "dedupe_key": "osim_udream_ai_official_rppg_product_page",
       "image_url": "https://us.osim.com/cdn/shop/files/uDream_AI_Grey_Home_900x900_6b8ec562-7891-4fe3-b310-20a857b94a7e.png?v=1786510620",
@@ -46,7 +47,8 @@
       "image_credit": "图片来源：OSIM美国官网同一产品页的官方产品图片",
       "image_source_url": "https://us.osim.com/products/udream-ai-well-being-massage-chair",
       "image_verification": "manually_verified_original_product_page",
-      "image_check_status": "已核验：取自该条OSIM官方产品页，展示产品主体，不使用促销首图"
+      "image_check_status": "已核验：取自该条OSIM官方产品页，展示产品主体，不使用促销首图",
+      "audit_limitations": "保留A；纠正任何可能把rPPG描述成按摩力感知的表述。"
     },
     {
       "category": "全球竞品研究｜公开新品与行业动态",
@@ -55,12 +57,12 @@
       "source": "Ogawa World USA官方博客",
       "published_at": "2026-10-09",
       "evidence_grade": "A",
-      "verification_status": "已核验企业官方文章、发布日期及产品功能描述；身体扫描算法与实际定位精度未披露",
+      "verification_status": "品牌官方博客及产品页交叉核验；Ogawa官方博客确认2026-10-09介绍Refresh 3D，披露3D Vario Motion、Li-Flex Track、自动身体扫描、气压按摩、足部按摩和热疗；官方产品页补充38个气囊及深度/力度/速度调节等规格。扫描定位精度、算法、压力数值和独立人体效果未披露。",
       "source_url": "https://www.ogawaworldusa.com/blogs/health-wellness/introducing-the-new-ogawa-3d-massage-chair-premium-recovery-at-an-accessible-price",
       "evidence_type": "企业官方产品介绍",
       "key_data": "官方披露：自动身体扫描；滚轮深度、力度、速度可调；Li-Flex Track、气压、足部按摩和腰部热敷。",
       "rd_relevance": "可作为中端按摩椅的身体定位、参数可调、轨道柔性和多执行机构组合的竞品样本。",
-      "limitations": "未披露身体扫描传感器类型、定位误差、接触力反馈方式和成本结构。",
+      "limitations": "自动身体扫描的定位精度、算法、误差范围和按摩压力数值未披露；官方产品规格与宣传不等于独立人体验证。",
       "updated_at": "2026-12-14",
       "dedupe_key": "ogawa_refresh3d_official_20261009",
       "image_url": "https://www.ogawaworldusa.com/cdn/shop/articles/1-ogawa-new-3d-massage-chair-hero.png?v=1791505997",
@@ -68,7 +70,8 @@
       "image_credit": "图片取自该条资料原始发布页面：https://www.ogawaworldusa.com/blogs/health-wellness/introducing-the-new-ogawa-3d-massage-chair-premium-recovery-at-an-accessible-price",
       "image_source_url": "https://www.ogawaworldusa.com/blogs/health-wellness/introducing-the-new-ogawa-3d-massage-chair-premium-recovery-at-an-accessible-price",
       "image_verification": "source_page_html_extracted",
-      "image_check_status": "existing_image_preserved"
+      "image_check_status": "existing_image_preserved",
+      "audit_limitations": "保留A；区分官方功能描述与未披露的定位精度/实际效果。"
     },
     {
       "category": "全球竞品研究｜公开新品与行业动态",
@@ -77,12 +80,12 @@
       "source": "Stryv官方新闻中心",
       "published_at": "2026-09-03",
       "evidence_grade": "A",
-      "verification_status": "已核验品牌官方新闻稿及发布日期；价格币种未披露，功能未独立验证",
+      "verification_status": "品牌官方新闻稿已复核；Stryv官方新闻稿确认Oasis为Stryv品牌首款按摩椅，2026-09-03发布；公告标价$3,499，未明确币种，不能自行写为SGD或USD；公告列出新加坡三处体验展厅。功能参数仍属品牌披露，未独立验证。",
       "source_url": "https://stryv.com/blogs/newsroom/stryv-hits-home-wellness-milestone-with-launch-of-stryv-oasis-massage-chair",
       "evidence_type": "企业官方新品发布",
       "key_data": "官方披露：AI身体扫描、3D+4D双轨、仿生按摩、气囊与热疗；标价$3,499（币种未明确）。",
       "rd_relevance": "可跟踪新加坡本地按摩椅新品、身体扫描和仿生按摩组合，以及品牌产品线整合。",
-      "limitations": "新闻稿未披露扫描原理、按摩执行器结构、力控方法；币种及不同市场售价需进一步确认。",
+      "limitations": "新闻稿标价$3,499未注明币种；不得推断为SGD或USD。功能描述未独立验证。",
       "updated_at": "2026-12-14",
       "dedupe_key": "stryv_oasis_official_20260903",
       "image_url": "https://stryv.com/cdn/shop/articles/Stryv_Oasis_01.png?v=1788852969",
@@ -90,7 +93,8 @@
       "image_credit": "图片取自该条资料原始发布页面：https://stryv.com/blogs/newsroom/stryv-hits-home-wellness-milestone-with-launch-of-stryv-oasis-massage-chair",
       "image_source_url": "https://stryv.com/blogs/newsroom/stryv-hits-home-wellness-milestone-with-launch-of-stryv-oasis-massage-chair",
       "image_verification": "source_page_html_extracted",
-      "image_check_status": "existing_image_preserved"
+      "image_check_status": "existing_image_preserved",
+      "audit_limitations": "保留A；价格币种保持未注明，功能不写成第三方实测。"
     },
     {
       "category": "前沿科研与论文｜日本触觉工程",
@@ -133,16 +137,17 @@
       "source": "《合肥工业大学学报（自然科学版）》/合肥工业大学",
       "published_at": "2024-03",
       "evidence_grade": "B",
-      "verification_status": "已核验期刊页面、作者机构、摘要、卷期页码与DOI",
+      "verification_status": "期刊出版方原始页面及当期目录已复核；合肥工业大学学报官网确认题名、作者、2024年3月第47卷第3期289–295页及DOI 10.3969/j.issn.1003-5060.2024.03.001。摘要确认Yeoh模型/有限元分析、柔性气动执行器、Myoware表面肌电、Arduino UNO特征提取和SVM运动意图识别；摘要仅称分类准确率高，未给出可核验具体准确率。官网提供PDF入口，本轮未完成全文审读。",
       "source_url": "https://xbzzs.hfut.edu.cn/xbzk/default/manuscript.html?id=482",
       "evidence_type": "中文同行评审期刊出版方页面",
       "key_data": "页面摘要未给出可引用的分类准确率，本条不补写",
       "rd_relevance": "肌电意图识别和气动柔性执行器的跨行业方法参考",
-      "limitations": "康复手套场景；肌电不等于疼痛/疲劳识别或按摩需求；完整性能需全文核验",
+      "limitations": "官网摘要未给出SVM分类准确率具体数值、受试者规模和完整压力/控制参数；PDF入口可见但本轮未审读全文。",
       "updated_at": "2026-12-09",
       "dedupe_key": "hfut_2024_03_001",
       "image_verification": "rejected_non_core_or_brand_asset",
-      "image_check_status": "已核验自动提取图为校徽/期刊封面等非资料核心图片，不展示"
+      "image_check_status": "已核验自动提取图为校徽/期刊封面等非资料核心图片，不展示",
+      "audit_limitations": "保留B；摘要级内容核验，不补写未披露的分类准确率、受试者数量或气压参数。"
     },
     {
       "category": "前沿科研与论文｜中国多模态触觉",
@@ -151,16 +156,17 @@
       "source": "《西安交通大学学报》/西安交通大学",
       "published_at": "2024-01",
       "evidence_grade": "B",
-      "verification_status": "已核验中文出版方页面摘要、题录与DOI；完整实验条件需全文核对",
+      "verification_status": "期刊出版方原始页面及摘要已复核；西安交通大学学报官网确认2024年第58卷第1期178–186页、网络首发2024-01-10及DOI 10.7652/xjtuxb202401017。摘要确认四气室气动压觉模块与电极阵列滑觉/粗糙度电刺激模块，整机40×30mm、14.8g；摘要报告单腔最大反馈力12N、粗糙度识别准确率100%、滑觉粗糙识别率超过80%。这些是指尖触觉反馈装置结果，不是按摩器按压力、安全电流或皮肤舒适度指标。",
       "source_url": "https://zkxb.xjtu.edu.cn/zh/article/doi/10.7652/xjtuxb202401017/",
       "evidence_type": "中文同行评审期刊出版方页面",
       "key_data": "装置约40×30mm、14.8g；单腔力反馈最大12N；粗糙度识别准确率100%（摘要数据）",
       "rd_relevance": "用于区分压力、滑移与表面触感的多模态设计研究",
-      "limitations": "指尖康复装置而非按摩器；电刺激人体安全及适用部位不能直接外推",
+      "limitations": "12N是指尖装置单气室反馈力，不是按摩器推荐按压力；电刺激滑觉/粗糙度模块不等同机械按摩触觉。",
       "updated_at": "2026-12-09",
       "dedupe_key": "xjtuxb_2024_01017",
       "image_verification": "rejected_non_core_or_brand_asset",
-      "image_check_status": "已核验自动提取图为校徽/期刊封面等非资料核心图片，不展示"
+      "image_check_status": "已核验自动提取图为校徽/期刊封面等非资料核心图片，不展示",
+      "audit_limitations": "保留B；明确区分气动压觉与电刺激滑觉/粗糙度，不能把12N作为按摩器目标压力。"
     },
     {
       "category": "全球技术研究｜中国按摩执行器",
@@ -169,15 +175,16 @@
       "source": "《机械工程学报》/东莞理工大学、华南理工大学、燕山大学",
       "published_at": "2025-08-05",
       "evidence_grade": "B",
-      "verification_status": "已核验出版方页面、作者机构、摘要和出版日期；具体数值需全文核验",
+      "verification_status": "期刊出版方页面及原文PDF片段已核验；《机械工程学报》官网确认2025年第61卷第15期247–260页、DOI 10.3901/JME.2025.15.247及2025-08-05出版日期；官方PDF可访问。摘要披露背部多手法按摩执行器、接触力阈值安全保护、指揉/指振凸轮机构分析、皮肤相对滑移优化及推杆参数优化；样机实验报告按摩力误差波动在±1N范围。该值仅适用于论文样机和测试条件，不是通用按摩精度标准。",
       "source_url": "https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2025.15.247",
       "evidence_type": "中文同行评审期刊出版方页面",
       "key_data": "摘要未披露可直接引用的具体优化数值，本条不填推测值",
       "rd_relevance": "可参考手法动作—机构模块—末端力的机械设计分析路径",
-      "limitations": "摘要级记录；全文实验数据和优化对照尚待提取",
+      "limitations": "±1N误差波动仅对应论文样机及其测试平台，不能外推为家用按摩器通用精度；需全文核对测量链与工况。",
       "updated_at": "2026-12-09",
       "dedupe_key": "cmes_jme_2025_15_247",
-      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "audit_limitations": "保留B；标注为实验样机结果，后续可结合全文方法核对传感器、负载和测量不确定度。"
     },
     {
       "category": "前沿科研与论文｜中国理疗机器人",
@@ -186,16 +193,17 @@
       "source": "《机器人》/沈阳工业大学、清华深圳国际研究生院",
       "published_at": "2026-03",
       "evidence_grade": "B",
-      "verification_status": "已核验《机器人》出版方原始页面及2026年第48卷第2期目录；正式刊期为2026年3月，具体上线日未确认。",
+      "verification_status": "期刊出版方原始HTML页面及摘要已复核；《机器人》官网确认作者、机构、题名及论文摘要。系统集成视觉、触觉、力、位置、语言交互和气动末端执行器，采用力/位混合控制；背部动态穴位识别模型报告平均误差约5.52mm、平均召回率约91.43%、检测效率31.5fps。上述指标对应穴位识别模型，不代表按摩头接触定位误差、压力控制精度或人体疗效。",
       "source_url": "https://robot.sia.cn/article/doi/10.13973/j.cnki.robot.250064",
       "evidence_type": "中文同行评审期刊出版方页面",
       "key_data": "平均误差5.52mm；平均召回率约91.43%；检测效率31.5fps（按摘要）",
       "rd_relevance": "用于拆分人体定位、接触感知与执行控制架构；不是家用按摩器性能验证",
-      "limitations": "未核实完整实验对象、传感器型号和长期可靠性；不可将机器人指标外推至消费产品",
+      "limitations": "5.52mm、91.43%、31.5fps是背部穴位识别模型指标，不是按摩头接触定位精度、压力闭环精度或临床疗效；论文摘要未披露完整人体验证规模。",
       "updated_at": "2026-12-09",
       "dedupe_key": "robot_sia_cn_250064",
       "published_at_precision": "month",
-      "image_check_status": "no_image_found_in_accessible_source_html"
+      "image_check_status": "no_image_found_in_accessible_source_html",
+      "audit_limitations": "保留B；纠正指标归属，区分视觉穴位识别与末端接触/按摩力闭环性能。"
     },
     {
       "category": "前沿科研与论文｜康复机器人",
@@ -204,15 +212,16 @@
       "source": "Advanced Robotics / Aoyama Gakuin University、Toyohashi University of Technology",
       "published_at": "2025-02-27",
       "evidence_grade": "A",
-      "verification_status": "已核验论文方法、工具、实验指标与限制",
+      "verification_status": "出版方开放全文页面及关键方法结果已复核；Taylor & Francis页面确认Advanced Robotics 2025年第39卷第5期223–242页、2025-02-27在线发表，DOI正确且全文开放。论文以两名持证治疗师的按摩动作建立基础手法，两名治疗师各为10名受试者提供按摩；拇指按压力约60–90N，回撤速度约为推进速度2.4倍。机器人结合RGB-D/OpenPose定位和指压力量控制，论文报告可根据受试者姿态变化与肌肉刚度调整位置和力。样本与场景有限，不可直接作为家用按摩器参数。",
       "source_url": "https://doi.org/10.1080/01691864.2025.2469695",
       "evidence_type": "同行评审论文/出版方记录",
       "key_data": "见摘要所列原始研究数据；未在来源中披露的指标不作补充推算。",
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
-      "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
+      "limitations": "治疗师动作样本为两名持证治疗师、每人服务10名受试者；不代表大样本治疗师群体。约60–90N为治疗师指压观测，不可直接转为家用按摩器压力规格。",
       "updated_at": "2026-12-09",
       "dedupe_key": "doi_org_10_1080_01691864_2025_2469695",
-      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "audit_limitations": "保留A；纠正“只有两名参与者”的简化说法：两名治疗师各对10名受试者施术；区分治疗师力值与机器人实测力值。"
     },
     {
       "category": "前沿科研与论文｜软体材料与触觉",
@@ -221,15 +230,16 @@
       "source": "Advanced Intelligent Systems / CNR-ICMATE、Politecnico di Milano",
       "published_at": "2025-03-22",
       "evidence_grade": "A",
-      "verification_status": "已核验材料、工具、志愿者测试、温升与循环限制",
+      "verification_status": "Wiley出版方开放全文页面及实验方法/结果已复核；Wiley确认论文2025-03-22首发、Advanced Intelligent Systems第7卷第8期、开放获取。全文方法披露10名健康志愿者；NiTiCu6 SMA平面弹簧嵌入PDMS，3A、0.45s ON/10s OFF条件下空气中行程约3.5mm、穿薄衣超过2mm，整机约60×20×8mm、6.6g，单次驱动能耗5.14±0.13J。连续30次驱动时5s冷却间隔出现温升累积和行程下降；10s/20s冷却更稳定。此为方向性皮肤触觉刺激原型，不是按摩器持续按压执行器。",
       "source_url": "https://doi.org/10.1002/aisy.202400899",
       "evidence_type": "同行评审论文/出版方记录",
       "key_data": "见摘要所列原始研究数据；未在来源中披露的指标不作补充推算。",
       "rd_relevance": "作为跨行业技术迁移线索；具体结构、控制和性能须在消费级按摩产品上重新验证。",
-      "limitations": "受原研究对象、样本、实验条件及来源披露范围限制；不得直接外推为家用按摩产品性能、安全阈值或临床效果。",
+      "limitations": "10名健康志愿者的皮肤触觉刺激原型；5s冷却导致温升累积和行程下降。SMA的电热驱动/热管理不等同按摩器持续力控能力。",
       "updated_at": "2026-12-09",
       "dedupe_key": "doi_org_10_1002_aisy_202400899",
-      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError"
+      "image_check_status": "source_page_fetch_or_parse_failed:HTTPError",
+      "audit_limitations": "保留A；保留温升/冷却限制；不得把3.5mm行程等同皮肤剪切量或按摩头压入量。"
     },
     {
       "category": "前沿科研与论文｜康复控制",
