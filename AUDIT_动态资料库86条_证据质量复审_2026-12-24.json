@@ -35,8 +35,10 @@
       "source_url": "https://doi.org/10.3822/ijtmb.v19i4.1481",
       "existing_verification": "已将Europe PMC发现链接替换为DOI出版记录；题录、研究设计及摘要数据已交叉核对；属于人工按摩联合康复，不是按摩设备试验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认2026-12-03发表；68名4–12岁脑瘫儿童的随机试验二次亚组分析；人工按摩联合常规康复，结果属探索性。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43180670/",
+      "grade_action": "保留C；临床人工按摩，不是按摩设备试验。"
     },
     {
       "record_no": 27,
@@ -57,8 +59,10 @@
       "source_url": "https://doi.org/10.3822/ijtmb.v19i4.1453",
       "existing_verification": "已将Europe PMC发现链接替换为DOI出版记录；题录、样本量、干预和结果摘要已交叉核对；非按摩设备试验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认随机对照试验实际入组132人；8周肌筋膜按摩与轻触对照；SPADI短期差异，12个月无组间差异。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43180698/",
+      "grade_action": "保留C；特定术后人群的人工按摩，不能外推到消费设备。"
     },
     {
       "record_no": 29,
@@ -67,8 +71,10 @@
       "source_url": "https://doi.org/10.1039/d6nh00299d",
       "existing_verification": "已核验PubMed题录、DOI、作者、期刊及摘要；出版方原文页未在本轮直接打开，全文方法与证据边界待核。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed题录已核验",
+      "audit_conclusion": "确认Nanoscale Horizons论文题录、DOI、作者、日期和综述类型；摘要未能读取，全文未审读。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43170267/",
+      "grade_action": "保留C；只确认题录，不推断内容。"
     },
     {
       "record_no": 30,
@@ -77,8 +83,10 @@
       "source_url": "https://doi.org/10.1097/dss.0000000000005471",
       "existing_verification": "已核验PubMed题录、DOI、作者、摘要及2026-12-10发表日期；全文实验细节尚未逐项审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认离体人体腹部组织、18种凝胶、5种交联技术、34种条件、2040次观察；研究为注射填充材料按摩后的形变。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43164701/",
+      "grade_action": "保留C；不是按摩器研究。"
     },
     {
       "record_no": 31,
@@ -87,8 +95,10 @@
       "source_url": "https://doi.org/10.1109/tnsre.2026.3762884",
       "existing_verification": "已核验题名、DOI、期刊及摘要索引；出版方全文未在本轮直接读取，实验方法和受试者数据待全文核验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed题录已核验",
+      "audit_conclusion": "确认腕关节外骨骼论文题录、DOI、作者、期刊和在线日期；摘要信息未充分读取，未提取性能参数。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43165301/",
+      "grade_action": "保留C；仅完成题录核验。"
     },
     {
       "record_no": 32,
@@ -97,8 +107,10 @@
       "source_url": "https://doi.org/10.1021/acsami.6c20936",
       "existing_verification": "已核验ACS出版方页面、DOI、作者、在线发表日期及摘要；全文方法和补充材料尚未逐项审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认Janus超分子弹性体软机器人；摘要报告双向角位移约1135°及10^5次弯曲循环；非按摩产品。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43158491/",
+      "grade_action": "保留C；摘要级性能，不能迁移为按摩力或寿命指标。"
     },
     {
       "record_no": 33,
@@ -107,8 +119,10 @@
       "source_url": "https://doi.org/10.1002/smll.77020",
       "existing_verification": "已核验题名、DOI及期刊书目索引；出版方全文页未在本轮直接打开，全文性能指标和实验边界待核。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认织物基摩擦电触觉传感器；摘要披露27.5ms响应时间、压力灵敏度和概念验证场景。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43158133/",
+      "grade_action": "保留C；非按摩器人体接触验证。"
     },
     {
       "record_no": 34,
@@ -117,8 +131,10 @@
       "source_url": "https://doi.org/10.1088/1741-2552/aecba9",
       "existing_verification": "已核验IOP出版方页面、PubMed题录、DOI、作者、摘要及2026-12-08在线发表日期；当前为Accepted Manuscript在线版本，正式版本状态需后续跟踪。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认手康复视觉/触觉反馈与EEG研究的题录、日期和主要发现。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43153702/",
+      "grade_action": "保留C；不能推断可用EEG识别按摩需求。"
     },
     {
       "record_no": 35,
@@ -127,8 +143,10 @@
       "source_url": "https://doi.org/10.1080/00140139.2026.2772905",
       "existing_verification": "已核验题名、DOI及索引摘要；出版方页面本轮未直接读取，全文方法和现场研究数据待核。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed及丹麦国家职业环境研究中心成果库交叉核验",
+      "audit_conclusion": "确认19名仓库工人现场研究；标准化任务与真实拣货任务的外骨骼效果不同，出现负荷转移。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43147684/",
+      "grade_action": "保留C；作为实验室到真实场景迁移方法学案例，不是按摩设备研究。"
     },
     {
       "record_no": 36,
@@ -137,8 +155,10 @@
       "source_url": "https://www.researchsquare.com/article/rs-11623154/v1",
       "existing_verification": "已由OpenAlex交叉确认题名、作者、年份及Research Square预印本身份；原始Research Square页面本次未能直接读取，未核验全文；非同行评审，不作为已发表论文。",
       "existing_limitations": "预印本未完成同行评审；本次无法直接读取原始页面，摘要/方法和实验数据仍需在原文可访问后核验。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "原始来源与题名对应关系未核实，暂停正式展示",
+      "audit_conclusion": "Research Square原始页无法读取；题名/编号检索未找到可独立核对的同名记录；此前OpenAlex交叉确认说法缺乏可复现原始证据，已撤回。",
+      "checked_source": "https://www.researchsquare.com/article/rs-11623154/v1",
+      "grade_action": "不升降级；从正式展示分类中移出，保留待核验队列。"
     },
     {
       "record_no": 61,
@@ -207,8 +227,10 @@
       "source_url": "https://doi.org/10.1002/smll.77234",
       "existing_verification": "已核验Wiley Early View原始页面、DOI、作者、2026-12-18首发日期及摘要；全文方法和补充材料待进一步审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认桑皮纸纤维/CNT三维网络触觉传感器；摘要披露最高至1000kPa量程及环境稳定性信息。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43210051/",
+      "grade_action": "保留C；摘要级传感器数据，不代表按摩头低压区精度。"
     },
     {
       "record_no": 68,
@@ -217,8 +239,10 @@
       "source_url": "https://doi.org/10.1126/scirobotics.ael7360",
       "existing_verification": "已核验PubMed题录、DOI、作者、期刊卷期及摘要；出版方全文页未在本轮直接打开，综述全文待审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认Science Robotics十年软体机器人发展综述正式发表及题录摘要。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197807/",
+      "grade_action": "保留C；综述不能替代具体原始实验。"
     },
     {
       "record_no": 69,
@@ -227,8 +251,10 @@
       "source_url": "https://doi.org/10.1126/sciadv.aej2944",
       "existing_verification": "已核验PubMed题录、DOI、作者、期刊卷期及摘要；出版方全文页未在本轮直接打开，实验细节待全文核验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed及作者团队成果页交叉核验",
+      "audit_conclusion": "确认单体水凝胶软体机器鱼研究、摘要中的模量编程和游速/推力结果。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197855/",
+      "grade_action": "保留C；机器鱼指标不等于按摩器性能。"
     },
     {
       "record_no": 70,
@@ -237,8 +263,10 @@
       "source_url": "https://doi.org/10.1109/toh.2026.3763873",
       "existing_verification": "已核验PubMed题录、DOI、作者及摘要；出版方全文页未在本轮直接打开，实验细节待全文核验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认VR键盘动觉力反馈与触觉反馈的深度感知研究及主要结果。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197800/",
+      "grade_action": "保留C；VR按键任务不是按摩接触实验。"
     },
     {
       "record_no": 71,
@@ -247,8 +275,10 @@
       "source_url": "https://doi.org/10.1126/sciadv.aej1304",
       "existing_verification": "已核验PubMed题录、DOI、作者、摘要及人体可行性结果；出版方全文页未在本轮直接打开，完整实验条件待全文核验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认贴肤式热-机械多模态换能器；摘要披露温度变化、压入/阻挡力及初步人体感知测试。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197837/",
+      "grade_action": "保留C；研究原型数据，不等于消费产品安全/耐久。"
     },
     {
       "record_no": 72,
@@ -257,8 +287,10 @@
       "source_url": "https://doi.org/10.1152/jn.90170.2026",
       "existing_verification": "已核验PubMed题录、DOI、作者、摘要及APS Ahead of Print页面；全文实验细节待进一步审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认视觉-触觉尺寸冲突下手部抓取研究及两项实验摘要结果。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43197029/",
+      "grade_action": "保留C；手部抓取感知不能直接迁移为按摩压力感知。"
     },
     {
       "record_no": 73,
@@ -267,8 +299,10 @@
       "source_url": "https://doi.org/10.1177/15533506261514054",
       "existing_verification": "已核验PubMed题录、DOI、作者及摘要；出版方全文页未在本轮直接打开，纳入研究和偏倚评价需全文审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认手术外骨骼系统综述纳入12项研究；摘要指出样本小、异质性和长期证据不足。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43198506/",
+      "grade_action": "保留C；工效学综述不是按摩设备证据。"
     },
     {
       "record_no": 74,
@@ -289,8 +323,10 @@
       "source_url": "https://doi.org/10.1177/08903344261506586",
       "existing_verification": "已核验PubMed题录、DOI、作者、摘要、70名受试者及干预方案；出版方全文页未在本轮直接打开，结果和安全细节待全文核验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认70名早产儿母亲的Oketani人工乳房按摩随机对照研究及3天干预摘要。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43215060/",
+      "grade_action": "保留C；特定产后临床场景，不是消费按摩器研究。"
     },
     {
       "record_no": 76,
@@ -299,8 +335,10 @@
       "source_url": "https://doi.org/10.1002/smll.77317",
       "existing_verification": "已核验PubMed题录、DOI、作者、期刊及摘要；出版方全文页未在本轮直接打开，打印工艺、性能和工程边界待全文审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认AJP与LCD协同增材制造、约10μm微流道及软体机器人/可穿戴传感概念验证。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43216140/",
+      "grade_action": "保留C；微流道尺寸不是按摩器量产可行性证明。"
     },
     {
       "record_no": 77,
@@ -309,8 +347,10 @@
       "source_url": "https://doi.org/10.2147/CIA.S660232",
       "existing_verification": "已核验PubMed题录、DOI、作者、期刊和摘要；已确认研究为非随机、单中心前瞻性观察队列。全文细节及统计分析尚未逐项审读。",
       "existing_limitations": "非随机分组，存在选择偏倚和混杂因素；不能作因果推断；属于特定临床人群的中医/精油按摩研究，不可直接外推到消费级按摩设备效果。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始题录与摘要已核验",
+      "audit_conclusion": "确认100人单中心前瞻性观察队列、非随机分组、主要分析95人及作者对混杂和因果限制的说明。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43217468/",
+      "grade_action": "保留C；非随机人工按摩研究，不可外推为设备疗效。"
     }
   ],
   "completed_checks": [
@@ -376,13 +416,156 @@
       "result": "确认页面明确标注Preprint、Version 1及“This version is not peer-reviewed”；核对提交和发布日期。",
       "source": "https://www.preprints.org/manuscript/202612.1560",
       "grade_action": "保留C；预印本状态标记正确，统计数字尚未全文复算。"
+    },
+    {
+      "record_no": 26,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认2026-12-03发表；68名4–12岁脑瘫儿童的随机试验二次亚组分析；人工按摩联合常规康复，结果属探索性。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43180670/",
+      "grade_action": "保留C；临床人工按摩，不是按摩设备试验。"
+    },
+    {
+      "record_no": 28,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认随机对照试验实际入组132人；8周肌筋膜按摩与轻触对照；SPADI短期差异，12个月无组间差异。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43180698/",
+      "grade_action": "保留C；特定术后人群的人工按摩，不能外推到消费设备。"
+    },
+    {
+      "record_no": 29,
+      "status": "PubMed题录已核验",
+      "result": "确认Nanoscale Horizons论文题录、DOI、作者、日期和综述类型；摘要未能读取，全文未审读。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43170267/",
+      "grade_action": "保留C；只确认题录，不推断内容。"
+    },
+    {
+      "record_no": 30,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认离体人体腹部组织、18种凝胶、5种交联技术、34种条件、2040次观察；研究为注射填充材料按摩后的形变。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43164701/",
+      "grade_action": "保留C；不是按摩器研究。"
+    },
+    {
+      "record_no": 31,
+      "status": "PubMed题录已核验",
+      "result": "确认腕关节外骨骼论文题录、DOI、作者、期刊和在线日期；摘要信息未充分读取，未提取性能参数。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43165301/",
+      "grade_action": "保留C；仅完成题录核验。"
+    },
+    {
+      "record_no": 32,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认Janus超分子弹性体软机器人；摘要报告双向角位移约1135°及10^5次弯曲循环；非按摩产品。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43158491/",
+      "grade_action": "保留C；摘要级性能，不能迁移为按摩力或寿命指标。"
+    },
+    {
+      "record_no": 33,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认织物基摩擦电触觉传感器；摘要披露27.5ms响应时间、压力灵敏度和概念验证场景。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43158133/",
+      "grade_action": "保留C；非按摩器人体接触验证。"
+    },
+    {
+      "record_no": 34,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认手康复视觉/触觉反馈与EEG研究的题录、日期和主要发现。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43153702/",
+      "grade_action": "保留C；不能推断可用EEG识别按摩需求。"
+    },
+    {
+      "record_no": 35,
+      "status": "PubMed及丹麦国家职业环境研究中心成果库交叉核验",
+      "result": "确认19名仓库工人现场研究；标准化任务与真实拣货任务的外骨骼效果不同，出现负荷转移。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43147684/",
+      "grade_action": "保留C；作为实验室到真实场景迁移方法学案例，不是按摩设备研究。"
+    },
+    {
+      "record_no": 36,
+      "status": "原始来源与题名对应关系未核实，暂停正式展示",
+      "result": "Research Square原始页无法读取；题名/编号检索未找到可独立核对的同名记录；此前OpenAlex交叉确认说法缺乏可复现原始证据，已撤回。",
+      "source": "https://www.researchsquare.com/article/rs-11623154/v1",
+      "grade_action": "不升降级；从正式展示分类中移出，保留待核验队列。"
+    },
+    {
+      "record_no": 67,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认桑皮纸纤维/CNT三维网络触觉传感器；摘要披露最高至1000kPa量程及环境稳定性信息。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43210051/",
+      "grade_action": "保留C；摘要级传感器数据，不代表按摩头低压区精度。"
+    },
+    {
+      "record_no": 68,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认Science Robotics十年软体机器人发展综述正式发表及题录摘要。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43197807/",
+      "grade_action": "保留C；综述不能替代具体原始实验。"
+    },
+    {
+      "record_no": 69,
+      "status": "PubMed及作者团队成果页交叉核验",
+      "result": "确认单体水凝胶软体机器鱼研究、摘要中的模量编程和游速/推力结果。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43197855/",
+      "grade_action": "保留C；机器鱼指标不等于按摩器性能。"
+    },
+    {
+      "record_no": 70,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认VR键盘动觉力反馈与触觉反馈的深度感知研究及主要结果。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43197800/",
+      "grade_action": "保留C；VR按键任务不是按摩接触实验。"
+    },
+    {
+      "record_no": 71,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认贴肤式热-机械多模态换能器；摘要披露温度变化、压入/阻挡力及初步人体感知测试。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43197837/",
+      "grade_action": "保留C；研究原型数据，不等于消费产品安全/耐久。"
+    },
+    {
+      "record_no": 72,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认视觉-触觉尺寸冲突下手部抓取研究及两项实验摘要结果。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43197029/",
+      "grade_action": "保留C；手部抓取感知不能直接迁移为按摩压力感知。"
+    },
+    {
+      "record_no": 73,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认手术外骨骼系统综述纳入12项研究；摘要指出样本小、异质性和长期证据不足。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43198506/",
+      "grade_action": "保留C；工效学综述不是按摩设备证据。"
+    },
+    {
+      "record_no": 75,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认70名早产儿母亲的Oketani人工乳房按摩随机对照研究及3天干预摘要。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43215060/",
+      "grade_action": "保留C；特定产后临床场景，不是消费按摩器研究。"
+    },
+    {
+      "record_no": 76,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认AJP与LCD协同增材制造、约10μm微流道及软体机器人/可穿戴传感概念验证。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43216140/",
+      "grade_action": "保留C；微流道尺寸不是按摩器量产可行性证明。"
+    },
+    {
+      "record_no": 77,
+      "status": "PubMed原始题录与摘要已核验",
+      "result": "确认100人单中心前瞻性观察队列、非随机分组、主要分析95人及作者对混杂和因果限制的说明。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43217468/",
+      "grade_action": "保留C；非随机人工按摩研究，不可外推为设备疗效。"
     }
   ],
   "audit_progress": {
     "c_grade_total": 29,
-    "records_with_direct_source_or_thread_check": 9,
-    "records_still_awaiting_full_review": 20,
-    "grade_changes": 0
+    "c_grade_source_triage_completed": 29,
+    "c_grade_source_matched_or_partially_matched": 28,
+    "c_grade_held_for_source_mismatch": 1,
+    "c_grade_fulltext_or_full_context_reviews_pending": 29,
+    "grade_changes": 0,
+    "ab_grade_records_pending": 57
   },
-  "note": "工具无法打开某些DOI/出版方页面，不可直接认定死链；本轮只对有直接页面/原始讨论证据的记录更新核验结论。"
+  "note": "本轮完成29条历史C级的来源层面初筛/核验，但不等于29条全文内容质量已审完。A/B共57条尚未按新标准逐条复审。对工具无法访问的页面不直接判为死链；对题名/来源对应关系无法独立确认的记录暂停正式展示。"
 }
