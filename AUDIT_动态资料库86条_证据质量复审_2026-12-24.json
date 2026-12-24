@@ -11,8 +11,10 @@
       "source_url": "https://doi.org/10.7210/jrsj.42.853",
       "existing_verification": "已核验J-STAGE原始期刊目录中的题名、作者、卷期、页码、公开日期及DOI；全文内容待核。",
       "existing_limitations": "目录级证据，不可将题名或摘要目录当作全文实验结论",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "原始页面已打开",
+      "audit_conclusion": "J-STAGE原始页面显示该文属于「解説」，确认作者、42卷9期、页码853–857、2024-11-20公开日期及DOI；页面提供PDF下载。本轮未读PDF正文。",
+      "grade_action": "保留C；不能再描述为仅有目录记录，正文内容仍待审读。",
+      "checked_source": "https://doi.org/10.7210/jrsj.42.853"
     },
     {
       "record_no": 6,
@@ -21,8 +23,10 @@
       "source_url": "https://doi.org/10.7210/jrsj.42.858",
       "existing_verification": "已核验J-STAGE原始期刊目录中的题名、作者、卷期、页码、公开日期及DOI；全文内容待核。",
       "existing_limitations": "目录级证据，不可将题名或摘要目录当作全文实验结论",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "原始页面已打开",
+      "audit_conclusion": "J-STAGE原始页面显示该文属于「解説」，确认作者、42卷9期、页码858–862、2024-11-20公开日期及DOI；页面提供PDF下载。本轮未读PDF正文。",
+      "grade_action": "保留C；不能再描述为仅有目录记录，正文内容仍待审读。",
+      "checked_source": "https://doi.org/10.7210/jrsj.42.858"
     },
     {
       "record_no": 26,
@@ -41,8 +45,10 @@
       "source_url": "https://doi.org/10.3822/ijtmb.v19i4.1341",
       "existing_verification": "已补充出版方DOI入口并核对题录；全文实验细节待核验，维持C级候选，不作为量化结论依据。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "PubMed原始记录及完整摘要已核验",
+      "audit_conclusion": "确认2026-12-03发表、n=40、交叉研究、50N/100N压力下疼痛感知及压痛阈结果；摘要提示单次干预即时且可能短暂的局部效应，未观察到激痛点形态变化。PMC全文入口存在但正文访问受验证拦截，全文未读。",
+      "grade_action": "保留C；已将摘要级数据写入资料卡并明确全文未审读。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43180609/"
     },
     {
       "record_no": 28,
@@ -141,8 +147,10 @@
       "source_url": "https://www.reddit.com/r/MassageGuns/comments/1uudjio/xiaomi_massage_gun_mini_2_real_user_reviews/",
       "existing_verification": "已定位公开讨论及具体评论日期；购买验证状态未知，非平台已购评价，仅作用户体验线索。",
       "existing_limitations": "单条匿名评论；行程参数未独立核验；用户体型、使用部位、档位和按压力未知。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "Reddit原帖及评论已打开",
+      "audit_conclusion": "确认原帖标题和评论者自述约6mm行程、偏振动体验、约30美元二手购买及股四头肌效果有限；6mm为用户自述，不能当作官方规格。",
+      "grade_action": "保留C；购买凭证和参数未独立核验。",
+      "checked_source": "https://www.reddit.com/r/MassageGuns/comments/1uudjio/xiaomi_massage_gun_mini_2_real_user_reviews/"
     },
     {
       "record_no": 62,
@@ -151,8 +159,10 @@
       "source_url": "https://www.reddit.com/r/physicaltherapy/comments/1wseao5/chirp_contour_squeaking/",
       "existing_verification": "已定位原始讨论、用户后续排查描述及图片回复；购买验证未知，根因未由制造商确认。",
       "existing_limitations": "单一社区个案；用户自行拆装后的结果不等于正式维修方案，无法确认批次普遍性。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "Reddit原帖已打开",
+      "audit_conclusion": "确认用户报告Chirp Contour使用时吱响、已提交且获批保修申请；不能将用户后续自行拆装描述为官方维修或已确认根因。",
+      "grade_action": "保留C；单一用户个案。",
+      "checked_source": "https://www.reddit.com/r/physicaltherapy/comments/1wseao5/chirp_contour_squeaking/"
     },
     {
       "record_no": 63,
@@ -161,8 +171,10 @@
       "source_url": "https://www.reddit.com/r/ChronicPain/comments/1xi6xir/has_anyone_tried_the_therapexa_for_chronic_neck/",
       "existing_verification": "已定位公开讨论及具体用户回复；购买验证状态未知，未验证产品型号和使用方式，仅作强度体验线索。",
       "existing_limitations": "单个匿名用户反馈；未测量实际接触力、使用时间和部位，不构成医疗安全结论。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "通过Reddit搜索结果定位原帖和评论",
+      "audit_conclusion": "一名回复者称连续使用约两天，深层揉捏强烈且有疼痛感，同时给出明显正面评价。原帖是询问广告宣传是否可信，不应写成普遍用户不满。",
+      "grade_action": "保留C；已修正标题与摘要，强调正负体验并存、购买验证未知。",
+      "checked_source": "https://www.reddit.com/r/ChronicPain/comments/1xi6xir/has_anyone_tried_the_therapexa_for_chronic_neck/"
     },
     {
       "record_no": 64,
@@ -171,8 +183,10 @@
       "source_url": "https://www.reddit.com/r/cfs/comments/1ygc44z/shiatsu_neck_massager_bad_idea/",
       "existing_verification": "已定位公开讨论及多条用户回复；具体品牌/型号和购买验证状态未知，按品类级用户体验线索记录。",
       "existing_limitations": "品牌和型号不明；评论者健康背景与耐受度不同，不能推导通用安全时长或医疗建议。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "Reddit原帖及评论已打开",
+      "audit_conclusion": "确认一名用户称只能使用约1–2分钟，随后刺激变得疼痛；其他回复者称可通过手握绑带调节深度。产品型号不明，评论者耐受度不同。",
+      "grade_action": "保留C；不推导通用安全时长。",
+      "checked_source": "https://www.reddit.com/r/cfs/comments/1ygc44z/shiatsu_neck_massager_bad_idea/"
     },
     {
       "record_no": 65,
@@ -181,8 +195,10 @@
       "source_url": "https://www.reddit.com/r/MassageTherapists/comments/1pum4ah/looking_for_honest_feedback_on_massage_guns_for/",
       "existing_verification": "已定位公开讨论及多名用户回复；型号、使用频次和购买验证未独立核实；多个评论观点合并为一条主题记录。",
       "existing_limitations": "社区自述存在品牌、代际和使用工况差异；10年寿命及低价产品故障均为个案，不能作为统计结论。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "Reddit原帖及关键评论已打开",
+      "audit_conclusion": "确认一名用户称Theragun最低档仍过强、低价机更柔和但较易损；另一用户报告Hypervolt重度使用约10年。不同机型与工况不统一。",
+      "grade_action": "保留C；已补充个案性质与不可计算故障率的限制。",
+      "checked_source": "https://www.reddit.com/r/MassageTherapists/comments/1pum4ah/looking_for_honest_feedback_on_massage_guns_for/"
     },
     {
       "record_no": 67,
@@ -261,8 +277,10 @@
       "source_url": "https://www.preprints.org/manuscript/202612.1560",
       "existing_verification": "已核验Preprints.org原始预印本页面、题名、作者、摘要和2026-12-15发布日期；明确标注为预印本，未经过同行评审。",
       "existing_limitations": "预印本不是同行评审期刊论文；摘要报告的200篇/192项研究等统计尚未独立复算，全文方法、纳入排除标准及质量评价需进一步审读。",
-      "audit_status": "已纳入逐条复审队列",
-      "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
+      "audit_status": "Preprints.org原始页面已打开",
+      "audit_conclusion": "确认页面明确标注Preprint、Version 1及“This version is not peer-reviewed”；核对提交和发布日期。",
+      "grade_action": "保留C；预印本状态标记正确，统计数字尚未全文复算。",
+      "checked_source": "https://www.preprints.org/manuscript/202612.1560"
     },
     {
       "record_no": 75,
@@ -294,5 +312,77 @@
       "audit_status": "已纳入逐条复审队列",
       "audit_conclusion": "本轮尚未完成全文/评论上下文/实验细节的完整复审；保留原始等级，不自动升降级。"
     }
-  ]
+  ],
+  "completed_checks": [
+    {
+      "record_no": 5,
+      "status": "原始页面已打开",
+      "result": "J-STAGE原始页面显示该文属于「解説」，确认作者、42卷9期、页码853–857、2024-11-20公开日期及DOI；页面提供PDF下载。本轮未读PDF正文。",
+      "source": "https://doi.org/10.7210/jrsj.42.853",
+      "grade_action": "保留C；不能再描述为仅有目录记录，正文内容仍待审读。"
+    },
+    {
+      "record_no": 6,
+      "status": "原始页面已打开",
+      "result": "J-STAGE原始页面显示该文属于「解説」，确认作者、42卷9期、页码858–862、2024-11-20公开日期及DOI；页面提供PDF下载。本轮未读PDF正文。",
+      "source": "https://doi.org/10.7210/jrsj.42.858",
+      "grade_action": "保留C；不能再描述为仅有目录记录，正文内容仍待审读。"
+    },
+    {
+      "record_no": 27,
+      "status": "PubMed原始记录及完整摘要已核验",
+      "result": "确认2026-12-03发表、n=40、交叉研究、50N/100N压力下疼痛感知及压痛阈结果；摘要提示单次干预即时且可能短暂的局部效应，未观察到激痛点形态变化。PMC全文入口存在但正文访问受验证拦截，全文未读。",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43180609/",
+      "grade_action": "保留C；已将摘要级数据写入资料卡并明确全文未审读。"
+    },
+    {
+      "record_no": 61,
+      "status": "Reddit原帖及评论已打开",
+      "result": "确认原帖标题和评论者自述约6mm行程、偏振动体验、约30美元二手购买及股四头肌效果有限；6mm为用户自述，不能当作官方规格。",
+      "source": "https://www.reddit.com/r/MassageGuns/comments/1uudjio/xiaomi_massage_gun_mini_2_real_user_reviews/",
+      "grade_action": "保留C；购买凭证和参数未独立核验。"
+    },
+    {
+      "record_no": 62,
+      "status": "Reddit原帖已打开",
+      "result": "确认用户报告Chirp Contour使用时吱响、已提交且获批保修申请；不能将用户后续自行拆装描述为官方维修或已确认根因。",
+      "source": "https://www.reddit.com/r/physicaltherapy/comments/1wseao5/chirp_contour_squeaking/",
+      "grade_action": "保留C；单一用户个案。"
+    },
+    {
+      "record_no": 63,
+      "status": "通过Reddit搜索结果定位原帖和评论",
+      "result": "一名回复者称连续使用约两天，深层揉捏强烈且有疼痛感，同时给出明显正面评价。原帖是询问广告宣传是否可信，不应写成普遍用户不满。",
+      "source": "https://www.reddit.com/r/ChronicPain/comments/1xi6xir/has_anyone_tried_the_therapexa_for_chronic_neck/",
+      "grade_action": "保留C；已修正标题与摘要，强调正负体验并存、购买验证未知。"
+    },
+    {
+      "record_no": 64,
+      "status": "Reddit原帖及评论已打开",
+      "result": "确认一名用户称只能使用约1–2分钟，随后刺激变得疼痛；其他回复者称可通过手握绑带调节深度。产品型号不明，评论者耐受度不同。",
+      "source": "https://www.reddit.com/r/cfs/comments/1ygc44z/shiatsu_neck_massager_bad_idea/",
+      "grade_action": "保留C；不推导通用安全时长。"
+    },
+    {
+      "record_no": 65,
+      "status": "Reddit原帖及关键评论已打开",
+      "result": "确认一名用户称Theragun最低档仍过强、低价机更柔和但较易损；另一用户报告Hypervolt重度使用约10年。不同机型与工况不统一。",
+      "source": "https://www.reddit.com/r/MassageTherapists/comments/1pum4ah/looking_for_honest_feedback_on_massage_guns_for/",
+      "grade_action": "保留C；已补充个案性质与不可计算故障率的限制。"
+    },
+    {
+      "record_no": 74,
+      "status": "Preprints.org原始页面已打开",
+      "result": "确认页面明确标注Preprint、Version 1及“This version is not peer-reviewed”；核对提交和发布日期。",
+      "source": "https://www.preprints.org/manuscript/202612.1560",
+      "grade_action": "保留C；预印本状态标记正确，统计数字尚未全文复算。"
+    }
+  ],
+  "audit_progress": {
+    "c_grade_total": 29,
+    "records_with_direct_source_or_thread_check": 9,
+    "records_still_awaiting_full_review": 20,
+    "grade_changes": 0
+  },
+  "note": "工具无法打开某些DOI/出版方页面，不可直接认定死链；本轮只对有直接页面/原始讨论证据的记录更新核验结论。"
 }
