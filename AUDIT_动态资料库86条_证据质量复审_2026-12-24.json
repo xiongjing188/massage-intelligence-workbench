@@ -45,10 +45,14 @@
       "source_url": "https://doi.org/10.3822/ijtmb.v19i4.1481",
       "existing_verification": "已将Europe PMC发现链接替换为DOI出版记录；题录、研究设计及摘要数据已交叉核对；属于人工按摩联合康复，不是按摩设备试验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认2026-12-03发表；68名4–12岁脑瘫儿童的随机试验二次亚组分析；人工按摩联合常规康复，结果属探索性。",
+      "audit_status": "已审读PMC开放全文（14页）",
+      "audit_conclusion": "二次亚组分析，最初68名4–12岁痉挛型双瘫脑瘫儿童，最终63人进入分析（CPT 31、CPT+传统按摩32）。两组均接受12周、每周5天CPT；按摩组额外在每次CPT前接受30分钟轻柔传统巴基斯坦按摩（芥末油/橄榄油，浅表纵向揉擦，避免深压/拍打/环形动作）。下肢MAS组间改善差0.29（p=0.021），四肢综合MAS差异不显著；GMFM-88无组间差异；照护者报告PTM生活质量域改善。生活质量亚组未做正式交互检验。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43180670/",
-      "grade_action": "保留C；临床人工按摩，不是按摩设备试验。"
+      "grade_action": "保留C；临床人工按摩，不是按摩设备试验。",
+      "fulltext_review_status": "全文已审读：研究设计、样本流失、按摩SOP、统计、结果表、亚组和局限均已核对",
+      "method_and_evidence": "PMC全文14页；单中心RCT数据二次亚组分析；N=68最初入组、N=63分析；12周、30min按摩×5次/周；下肢MAS差0.29，GMFM无额外收益。",
+      "consumer_transfer": "借鉴按摩动作SOP化、接触方向/力度/时长、操作者训练和依从性管理；主观/照护者评价、肌张力和真实运动功能分开测量。",
+      "remaining_limits": "人工按摩+康复，非按摩设备；单中心二次分析，MAS绝对变化小且无明确MCID；QoL亚组无正式交互检验，多重检验风险；仅12周，长期保持未知。"
     },
     {
       "record_no": 27,
@@ -69,10 +73,14 @@
       "source_url": "https://doi.org/10.3822/ijtmb.v19i4.1453",
       "existing_verification": "已将Europe PMC发现链接替换为DOI出版记录；题录、样本量、干预和结果摘要已交叉核对；非按摩设备试验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认随机对照试验实际入组132人；8周肌筋膜按摩与轻触对照；SPADI短期差异，12个月无组间差异。",
+      "audit_status": "已审读PMC开放全文及结果表",
+      "audit_conclusion": "随机132人（肌筋膜按摩65、轻触67），每周2次×30min×8周。按摩分四步：反馈询问、软组织评估、轻柔effleurage/petrissage、逐步增加深层摩擦/持续压迫/筋膜牵伸。8周SPADI总分额外改善8.9（95%CI 1.8–15.9）；肩ROM/握力/生活质量大多无组间差异，组织痛敏/柔韧性无显著改变；12个月SPADI组间差异消失；未报告干预相关不良事件。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43180698/",
-      "grade_action": "保留C；特定术后人群的人工按摩，不能外推到消费设备。"
+      "grade_action": "保留C；特定术后人群的人工按摩，不能外推到消费设备。",
+      "fulltext_review_status": "全文及表格已审读：随机化、纳排、按摩SOP、依从性、统计、8周/12月结果、不良事件和局限均已核对",
+      "method_and_evidence": "PMC开放全文；132人随机，58/65按摩组和52/67轻触组完成16次；样本未达目标202，因资助结束停止；8周差异小，12月无组间差异。",
+      "consumer_transfer": "可借鉴先询问反馈、评估接触区域、逐级增加强度及记录不适/瘀青/疲劳的闭环SOP；短期主观改善不等于长期效果或组织力学改变。",
+      "remaining_limits": "术后临床人群人工按摩，不是按摩器试验；未达目标样本、未盲且无无接触对照；12月差异消失，不能直接转换为设备压力规格。"
     },
     {
       "record_no": 29,
@@ -201,10 +209,13 @@
       "source_url": "https://www.reddit.com/r/MassageGuns/comments/1uudjio/xiaomi_massage_gun_mini_2_real_user_reviews/",
       "existing_verification": "已定位公开讨论及具体评论日期；购买验证状态未知，非平台已购评价，仅作用户体验线索。",
       "existing_limitations": "单条匿名评论；行程参数未独立核验；用户体型、使用部位、档位和按压力未知。",
-      "audit_status": "Reddit原帖及评论已打开",
-      "audit_conclusion": "确认原帖标题和评论者自述约6mm行程、偏振动体验、约30美元二手购买及股四头肌效果有限；6mm为用户自述，不能当作官方规格。",
+      "audit_status": "Reddit完整可见上下文+官方规格交叉核验完成",
+      "audit_conclusion": "一名Reddit评论者称Mini 2振幅6mm、感觉偏振动且股四头肌效果有限；小米新加坡官方产品页确认最高振幅6mm，因此6mm是官方规格，不应再标成未经核实用户自述。",
       "grade_action": "保留C；购买凭证和参数未独立核验。",
-      "checked_source": "https://www.reddit.com/r/MassageGuns/comments/1uudjio/xiaomi_massage_gun_mini_2_real_user_reviews/"
+      "checked_source": "https://www.reddit.com/r/MassageGuns/comments/1uudjio/xiaomi_massage_gun_mini_2_real_user_reviews/",
+      "full_context_review_status": "原帖及评论已完整复核；官方规格页已交叉核验",
+      "consumer_transfer": "研究振幅与频率、负载下行程、接触力及不同肌群主观感受之间的关系。",
+      "remaining_limits": "只有一名匿名评论者，体型/档位/按压力未知，不能推断普遍用户偏好。"
     },
     {
       "record_no": 62,
@@ -213,10 +224,13 @@
       "source_url": "https://www.reddit.com/r/physicaltherapy/comments/1wseao5/chirp_contour_squeaking/",
       "existing_verification": "已定位原始讨论、用户后续排查描述及图片回复；购买验证未知，根因未由制造商确认。",
       "existing_limitations": "单一社区个案；用户自行拆装后的结果不等于正式维修方案，无法确认批次普遍性。",
-      "audit_status": "Reddit原帖已打开",
-      "audit_conclusion": "确认用户报告Chirp Contour使用时吱响、已提交且获批保修申请；不能将用户后续自行拆装描述为官方维修或已确认根因。",
+      "audit_status": "Reddit完整讨论+Best Buy已验证购买评论交叉核验完成",
+      "audit_conclusion": "原帖用户报告吱响影响体验且保修获批；回复中多人自行排查，分别怀疑弹簧摩擦、螺钉下销钉松动或布套干涉，另有Best Buy Verified Purchaser（使用9个月）报告内部摩擦/吱响。用户自行处理后的暂时改善不代表官方根因。",
       "grade_action": "保留C；单一用户个案。",
-      "checked_source": "https://www.reddit.com/r/physicaltherapy/comments/1wseao5/chirp_contour_squeaking/"
+      "checked_source": "https://www.reddit.com/r/physicaltherapy/comments/1wseao5/chirp_contour_squeaking/",
+      "full_context_review_status": "Reddit原帖及多条回复、Best Buy已验证购买者评论均已核对",
+      "consumer_transfer": "按负载/空载、滚轮行程、体位、温升和循环寿命分层进行异响定位；检查弹簧、销钉、螺钉、壳体和布套接触。",
+      "remaining_limits": "社区推测根因互不一致；Best Buy为单条评论，无法计算故障率或批次普遍性。"
     },
     {
       "record_no": 63,
@@ -225,10 +239,13 @@
       "source_url": "https://www.reddit.com/r/ChronicPain/comments/1xi6xir/has_anyone_tried_the_therapexa_for_chronic_neck/",
       "existing_verification": "已定位公开讨论及具体用户回复；购买验证状态未知，未验证产品型号和使用方式，仅作强度体验线索。",
       "existing_limitations": "单个匿名用户反馈；未测量实际接触力、使用时间和部位，不构成医疗安全结论。",
-      "audit_status": "通过Reddit搜索结果定位原帖和评论",
-      "audit_conclusion": "一名回复者称连续使用约两天，深层揉捏强烈且有疼痛感，同时给出明显正面评价。原帖是询问广告宣传是否可信，不应写成普遍用户不满。",
+      "audit_status": "Reddit原帖与完整可见评论上下文复核完成",
+      "audit_conclusion": "原帖询问广告宣传是否可信；一名回复者称使用约两天，深层揉捏强烈且疼痛，同时高度认可其深压体验。正负感受并存，购买验证和准确型号未知。",
       "grade_action": "保留C；已修正标题与摘要，强调正负体验并存、购买验证未知。",
-      "checked_source": "https://www.reddit.com/r/ChronicPain/comments/1xi6xir/has_anyone_tried_the_therapexa_for_chronic_neck/"
+      "checked_source": "https://www.reddit.com/r/ChronicPain/comments/1xi6xir/has_anyone_tried_the_therapexa_for_chronic_neck/",
+      "full_context_review_status": "原帖与评论上下文已核对",
+      "consumer_transfer": "强度体验应同时记录疼痛、不适、深层感和持续使用意愿，避免把“深压强”直接等同用户满意。",
+      "remaining_limits": "单一匿名评论，未测量接触力/时长/部位，不构成医疗安全结论。"
     },
     {
       "record_no": 64,
@@ -237,10 +254,13 @@
       "source_url": "https://www.reddit.com/r/cfs/comments/1ygc44z/shiatsu_neck_massager_bad_idea/",
       "existing_verification": "已定位公开讨论及多条用户回复；具体品牌/型号和购买验证状态未知，按品类级用户体验线索记录。",
       "existing_limitations": "品牌和型号不明；评论者健康背景与耐受度不同，不能推导通用安全时长或医疗建议。",
-      "audit_status": "Reddit原帖及评论已打开",
-      "audit_conclusion": "确认一名用户称只能使用约1–2分钟，随后刺激变得疼痛；其他回复者称可通过手握绑带调节深度。产品型号不明，评论者耐受度不同。",
+      "audit_status": "Reddit原帖与完整可见评论上下文复核完成",
+      "audit_conclusion": "一名用户称每次只能使用约1–2分钟，随后刺激转为疼痛；另一用户称可通过手握绑带控制深度；另有用户更偏好电热垫+颈下支撑。",
       "grade_action": "保留C；不推导通用安全时长。",
-      "checked_source": "https://www.reddit.com/r/cfs/comments/1ygc44z/shiatsu_neck_massager_bad_idea/"
+      "checked_source": "https://www.reddit.com/r/cfs/comments/1ygc44z/shiatsu_neck_massager_bad_idea/",
+      "full_context_review_status": "原帖及全部可见评论已核对",
+      "consumer_transfer": "关注可控性、按压深度、刺激持续时间和替代模式偏好；需要测量真实接触力和使用姿势。",
+      "remaining_limits": "品牌型号不明、个体耐受差异大，不能推导通用安全时长。"
     },
     {
       "record_no": 65,
@@ -249,10 +269,13 @@
       "source_url": "https://www.reddit.com/r/MassageTherapists/comments/1pum4ah/looking_for_honest_feedback_on_massage_guns_for/",
       "existing_verification": "已定位公开讨论及多名用户回复；型号、使用频次和购买验证未独立核实；多个评论观点合并为一条主题记录。",
       "existing_limitations": "社区自述存在品牌、代际和使用工况差异；10年寿命及低价产品故障均为个案，不能作为统计结论。",
-      "audit_status": "Reddit原帖及关键评论已打开",
-      "audit_conclusion": "确认一名用户称Theragun最低档仍过强、低价机更柔和但较易损；另一用户报告Hypervolt重度使用约10年。不同机型与工况不统一。",
+      "audit_status": "Reddit原帖与多条关键评论上下文复核完成",
+      "audit_conclusion": "一名用户称Theragun最低档仍过强，更偏好低价机的柔和振动但称其易坏；另一按摩师称Hypervolt高频个人/客户使用约10年后损坏。其他评论对按摩枪作用定位分化。",
       "grade_action": "保留C；已补充个案性质与不可计算故障率的限制。",
-      "checked_source": "https://www.reddit.com/r/MassageTherapists/comments/1pum4ah/looking_for_honest_feedback_on_massage_guns_for/"
+      "checked_source": "https://www.reddit.com/r/MassageTherapists/comments/1pum4ah/looking_for_honest_feedback_on_massage_guns_for/",
+      "full_context_review_status": "原帖与关键评论已核对",
+      "consumer_transfer": "应把最小档输出强度、低强度可用性、振动/冲击感、噪声和耐久作为分开的验证维度。",
+      "remaining_limits": "品牌、代际、使用频率、维护和工况不统一，均为个案/从业者自述，不能计算故障率。"
     },
     {
       "record_no": 67,
@@ -391,10 +414,14 @@
       "source_url": "https://doi.org/10.1177/08903344261506586",
       "existing_verification": "已核验PubMed题录、DOI、作者、摘要、70名受试者及干预方案；出版方全文页未在本轮直接打开，结果和安全细节待全文核验。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认70名早产儿母亲的Oketani人工乳房按摩随机对照研究及3天干预摘要。",
+      "audit_status": "PubMed完整摘要已复核；出版方全文未取得",
+      "audit_conclusion": "70名32–36周早产儿母亲随机分组；按摩组产后连续3天每日2次、每次20分钟；平均挤出乳量49.77±24.12ml，对照31.52±28.37ml（p<0.001），喂养行为评分在第3天/出院时有组间差异。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43215060/",
-      "grade_action": "保留C；特定产后临床场景，不是消费按摩器研究。"
+      "grade_action": "保留C；特定产后临床场景，不是消费按摩器研究。",
+      "fulltext_review_status": "摘要级核验；全文方法、随机实施、完整结果表和不良事件尚未审读",
+      "method_and_evidence": "PubMed完整摘要披露样本、便利抽样、随机分组、干预频次、时长、乳量和PIBBS结果。",
+      "consumer_transfer": "非设备研究，不提取设备参数；可作为人工按摩动作/疗程报告规范的临床文献线索。",
+      "remaining_limits": "特定NICU产后场景，便利抽样，只有3天干预；全文和不良事件信息缺失，不能外推消费按摩器。"
     },
     {
       "record_no": 76,
@@ -403,10 +430,14 @@
       "source_url": "https://doi.org/10.1002/smll.77317",
       "existing_verification": "已核验PubMed题录、DOI、作者、期刊及摘要；出版方全文页未在本轮直接打开，打印工艺、性能和工程边界待全文审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认AJP与LCD协同增材制造、约10μm微流道及软体机器人/可穿戴传感概念验证。",
+      "audit_status": "PubMed正式发表摘要与arXiv v1摘要交叉核验；全文未审读",
+      "audit_conclusion": "正式发表摘要报告AJP+LCD融合制造、约10μm微流道；arXiv v1摘要报告15μm，出现版本数值差异。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43216140/",
-      "grade_action": "保留C；微流道尺寸不是按摩器量产可行性证明。"
+      "grade_action": "保留C；微流道尺寸不是按摩器量产可行性证明。",
+      "fulltext_review_status": "摘要/版本元数据级核验；正式论文全文及补充材料未审读",
+      "method_and_evidence": "PubMed正式题录摘要与arXiv v1摘要均可查；两版本的微流道最小尺寸分别为约10μm和15μm。",
+      "consumer_transfer": "可作为柔性结构嵌入流道、导电线路与传感功能的制造路线线索。",
+      "remaining_limits": "版本差异尚未通过全文核实；微米级演示不等于按摩器量产成本、耐久和可清洁性可行。"
     },
     {
       "record_no": 77,
@@ -415,10 +446,14 @@
       "source_url": "https://doi.org/10.2147/CIA.S660232",
       "existing_verification": "已核验PubMed题录、DOI、作者、期刊和摘要；已确认研究为非随机、单中心前瞻性观察队列。全文细节及统计分析尚未逐项审读。",
       "existing_limitations": "非随机分组，存在选择偏倚和混杂因素；不能作因果推断；属于特定临床人群的中医/精油按摩研究，不可直接外推到消费级按摩设备效果。",
-      "audit_status": "PubMed原始题录与摘要已核验",
-      "audit_conclusion": "确认100人单中心前瞻性观察队列、非随机分组、主要分析95人及作者对混杂和因果限制的说明。",
+      "audit_status": "已审读PMC开放全文及关键结果/安全表（15页）",
+      "audit_conclusion": "单中心前瞻性观察队列，100名患者按入组前既有临床选择分组（50/50），非随机；主要分析95人。按摩组每次26min、每周3次、12周共36次；复方精油为马郁兰/佛手柑/薰衣草/薄荷/椰子油1:1:1:1:5，主观疼痛≤3。调整后24h平均SBP差−5.71mmHg（95%CI −8.98至−2.45）；GAD-7/PHQ-9差异较小；至少一项不良事件20% vs 10%，未见严重不良事件。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43217468/",
-      "grade_action": "保留C；非随机人工按摩研究，不可外推为设备疗效。"
+      "grade_action": "保留C；非随机人工按摩研究，不可外推为设备疗效。",
+      "fulltext_review_status": "全文及方法、操作SOP、统计、缺失数据、安全事件和局限已审读",
+      "method_and_evidence": "PMC开放全文15页；非随机、单中心前瞻性队列；100人（50/50），主要分析95人（48/47）；36次按摩，26min/次；不良事件20% vs 10%。",
+      "consumer_transfer": "可借鉴固定操作者培训、强度上限、皮肤耐受测试、刺激时长/频次和不良事件记录；可转化为设备强度控制验证的报告框架。",
+      "remaining_limits": "观察性非随机设计，治疗自选；组合暴露无法拆分；样本100、单中心、12周；残余混杂和期待效应不可排除，不能作因果或设备疗效结论。"
     }
   ],
   "completed_checks": [
@@ -631,12 +666,13 @@
     "c_grade_source_triage_completed": 29,
     "c_grade_source_matched_or_partially_matched": 28,
     "c_grade_held_for_source_mismatch": 1,
-    "c_grade_fulltext_or_full_context_reviews_pending": 24,
+    "c_grade_fulltext_or_full_context_reviews_pending": 16,
     "grade_changes": 0,
     "ab_grade_records_pending": 57,
-    "c_grade_fulltext_reviews_completed": 5,
+    "c_grade_fulltext_reviews_completed": 8,
     "c_grade_fulltext_reviews_partial_or_blocked": 13,
-    "c_grade_fulltext_reviews_pending": 11
+    "c_grade_fulltext_reviews_pending": 3,
+    "c_grade_full_context_reviews_completed": 5
   },
-  "note": "截至2026-12-24：29条C级完成来源初筛；其中5条已完成全文审读（记录5、6、69、71、74）；13条完成摘要/出版方页面补充核验但全文未完整审读（记录27、29、30、31、32、33、34、35、67、68、70、72、73）；另11条仍待全文/完整上下文审查（记录26、28、36、61–65、75–77）。记录36仍暂停正式展示。所有历史等级未调整。"
+  "note": "截至2026-12-24：29条C级完成来源初筛；8条完成全文审读（记录5、6、26、28、69、71、74、77）；5条完成完整社区上下文审查（记录61–65）；13条完成摘要/出版方页面补充核验但全文未完整审读（记录27、29、30、31、32、33、34、35、67、68、70、72、73）；另3条仍待全文/完整上下文审查（记录36、75、76）。记录36暂停正式展示。所有历史等级未调整。"
 }
