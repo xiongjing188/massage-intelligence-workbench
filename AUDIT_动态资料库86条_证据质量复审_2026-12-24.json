@@ -195,12 +195,12 @@
       "title": "Central Pattern Generator-Based Adaptive Control for Slip Detection and Balance Recovery in a Knee Exoskeleton",
       "existing_type": "预印本/非同行评审；原始页面访问受限",
       "source_url": "https://www.researchsquare.com/article/rs-11623154/v1",
-      "existing_verification": "已由OpenAlex交叉确认题名、作者、年份及Research Square预印本身份；原始Research Square页面本次未能直接读取，未核验全文；非同行评审，不作为已发表论文。",
-      "existing_limitations": "预印本未完成同行评审；本次无法直接读取原始页面，摘要/方法和实验数据仍需在原文可访问后核验。",
-      "audit_status": "原始来源与题名对应关系未核实，暂停正式展示",
-      "audit_conclusion": "Research Square原始页无法读取；题名/编号检索未找到可独立核对的同名记录；此前OpenAlex交叉确认说法缺乏可复现原始证据，已撤回。",
+      "existing_verification": "Research Square原始页面本轮仍无法读取；本轮再次按题名和编号检索，未找到可独立核对的同名记录。此前“OpenAlex交叉确认题名、作者、年份及预印本身份”的说法缺乏可复现证据，已撤回。",
+      "existing_limitations": "来源身份本身未确认；Research Square页面无法读取，题名与编号的对应关系、作者、摘要和实验内容均未核实。不得作为已确认预印本或正式研究引用。",
+      "audit_status": "再次检索仍未能确认来源身份；继续暂停正式展示",
+      "audit_conclusion": "原始Research Square URL不可访问；题名与编号检索未找到可靠的独立匹配记录。当前证据不足以确认该编号对应此题名。保留为待核验线索，不作学术结论或研发依据。",
       "checked_source": "https://www.researchsquare.com/article/rs-11623154/v1",
-      "grade_action": "不升降级；从正式展示分类中移出，保留待核验队列。"
+      "grade_action": "不升降级；继续从正式展示分类中移出，保留待核验队列。"
     },
     {
       "record_no": 61,
@@ -412,32 +412,32 @@
       "title": "The Effect of Oketani Breast Massage on Expressed Breast Milk Volume and Premature Breastfeeding Behavior.",
       "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
       "source_url": "https://doi.org/10.1177/08903344261506586",
-      "existing_verification": "已核验PubMed题录、DOI、作者、摘要、70名受试者及干预方案；出版方全文页未在本轮直接打开，结果和安全细节待全文核验。",
+      "existing_verification": "已核验PubMed原始题录、DOI、作者、2026-12-19日期及完整摘要；SAGE出版方全文页面本轮无法读取，全文方法与安全细节未审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed完整摘要已复核；出版方全文未取得",
-      "audit_conclusion": "70名32–36周早产儿母亲随机分组；按摩组产后连续3天每日2次、每次20分钟；平均挤出乳量49.77±24.12ml，对照31.52±28.37ml（p<0.001），喂养行为评分在第3天/出院时有组间差异。",
+      "audit_status": "PubMed完整摘要已复核；出版方全文访问受阻，未取得全文",
+      "audit_conclusion": "70名32–36周早产儿母亲经便利抽样入组并随机分组；按摩组产后连续3天每日2次、每次20分钟（间隔6小时）。摘要报告挤出乳量49.77±24.12ml，对照31.52±28.37ml（p<0.001），PIBBS在第3天和出院时有组间差异。出版方全文未取得。",
       "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43215060/",
       "grade_action": "保留C；特定产后临床场景，不是消费按摩器研究。",
-      "fulltext_review_status": "摘要级核验；全文方法、随机实施、完整结果表和不良事件尚未审读",
-      "method_and_evidence": "PubMed完整摘要披露样本、便利抽样、随机分组、干预频次、时长、乳量和PIBBS结果。",
+      "fulltext_review_status": "摘要级核验；SAGE出版方全文页面本轮无法读取，全文方法、随机实施、完整结果表和不良事件尚未审读",
+      "method_and_evidence": "PubMed完整摘要披露便利抽样、随机分组、N=70、32–36周早产儿母亲、每日2次×20min×3天、乳量及PIBBS结果；未获得全文核对随机序列/分配隐藏、基线表、完整统计和不良事件。",
       "consumer_transfer": "非设备研究，不提取设备参数；可作为人工按摩动作/疗程报告规范的临床文献线索。",
-      "remaining_limits": "特定NICU产后场景，便利抽样，只有3天干预；全文和不良事件信息缺失，不能外推消费按摩器。"
+      "remaining_limits": "特定NICU产后场景，便利抽样且仅3天干预；全文和不良事件信息缺失，不能外推消费按摩器。"
     },
     {
       "record_no": 76,
       "title": "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics.",
       "existing_type": "同行评审期刊论文/题录与摘要索引（全文核验状态见下）",
       "source_url": "https://doi.org/10.1002/smll.77317",
-      "existing_verification": "已核验PubMed题录、DOI、作者、期刊及摘要；出版方全文页未在本轮直接打开，打印工艺、性能和工程边界待全文审读。",
+      "existing_verification": "已核验PubMed正式发表题录/摘要、DOI、作者、2026-12-19日期，以及arXiv v1原始页面和提交日期；Wiley出版方全文页面本轮无法读取，正式论文全文及补充材料未审读。",
       "existing_limitations": "自动发现候选，不等于完成来源全文审查；摘要可能不足以判断实验质量、样本量、性能和安全边界。",
-      "audit_status": "PubMed正式发表摘要与arXiv v1摘要交叉核验；全文未审读",
-      "audit_conclusion": "正式发表摘要报告AJP+LCD融合制造、约10μm微流道；arXiv v1摘要报告15μm，出现版本数值差异。",
-      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43216140/",
+      "audit_status": "PubMed正式发表摘要与arXiv v1原始摘要再次交叉核对；全文及补充材料未取得",
+      "audit_conclusion": "正式发表题录确认Small期刊论文，DOI 10.1002/smll.77317，2026-12-19在线发表。PubMed正式摘要报告AJP+LCD融合制造及约10μm微流道；arXiv v1（2026-10-18提交）摘要报告15μm。确认两版本摘要数值不同，但没有全文/补充材料证据解释差异原因。",
+      "checked_source": "https://pubmed.ncbi.nlm.nih.gov/43216140/；https://arxiv.org/abs/2612.08031",
       "grade_action": "保留C；微流道尺寸不是按摩器量产可行性证明。",
-      "fulltext_review_status": "摘要/版本元数据级核验；正式论文全文及补充材料未审读",
-      "method_and_evidence": "PubMed正式题录摘要与arXiv v1摘要均可查；两版本的微流道最小尺寸分别为约10μm和15μm。",
-      "consumer_transfer": "可作为柔性结构嵌入流道、导电线路与传感功能的制造路线线索。",
-      "remaining_limits": "版本差异尚未通过全文核实；微米级演示不等于按摩器量产成本、耐久和可清洁性可行。"
+      "fulltext_review_status": "正式发表摘要/版本元数据级核验；Wiley正式论文全文及补充材料未取得，arXiv PDF下载本轮失败",
+      "method_and_evidence": "PubMed正式发表摘要和arXiv v1原始摘要均可读取；两版本分别报告约10μm和15μm。正式摘要说明LCD构建刚性、弹性体和水凝胶三维基体，AJP沉积牺牲/导电特征；演示应用包括可穿戴汗液传感和集成传感软体机器人。未核验具体样件测量方法、样本/重复次数、通道尺寸分布和良率。",
+      "consumer_transfer": "可作为柔性结构内嵌流道、导电线路和传感功能的制造路线线索；对按摩器可先评估密封式柔性气路/传感线路集成，但不应直接采用微米级工艺作为产品设计要求。",
+      "remaining_limits": "摘要级/版本元数据级核验；约10μm与15μm为不同版本摘要披露值，差异成因未知；微流道演示不证明按摩器量产成本、耐久、可清洁性或皮肤接触适用性。"
     },
     {
       "record_no": 77,
@@ -674,5 +674,5 @@
     "c_grade_fulltext_reviews_pending": 3,
     "c_grade_full_context_reviews_completed": 5
   },
-  "note": "截至2026-12-24：29条C级完成来源初筛；8条完成全文审读（记录5、6、26、28、69、71、74、77）；5条完成完整社区上下文审查（记录61–65）；13条完成摘要/出版方页面补充核验但全文未完整审读（记录27、29、30、31、32、33、34、35、67、68、70、72、73）；另3条仍待全文/完整上下文审查（记录36、75、76）。记录36暂停正式展示。所有历史等级未调整。"
+  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。全文/完整上下文审查进度不变：8条全文、5条VOC完整上下文、13条摘要/页面级部分核验、3条仍待解决（记录36来源身份；记录75和76全文/补充材料）。未调整等级。"
 }
