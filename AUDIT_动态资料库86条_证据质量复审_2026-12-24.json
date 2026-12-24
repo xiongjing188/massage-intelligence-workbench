@@ -667,13 +667,13 @@
     "c_grade_source_triage_completed": 29,
     "c_grade_source_matched_or_partially_matched": 28,
     "c_grade_held_for_source_mismatch": 1,
-    "c_grade_fulltext_or_full_context_reviews_pending": 16,
+    "c_grade_fulltext_or_full_context_reviews_pending": 1,
     "grade_changes": 0,
     "ab_grade_records_pending": 57,
     "c_grade_fulltext_reviews_completed": 8,
-    "c_grade_fulltext_reviews_partial_or_blocked": 14,
-    "c_grade_fulltext_reviews_pending": 2,
+    "c_grade_fulltext_reviews_partial_or_blocked": 15,
+    "c_grade_fulltext_reviews_pending": 1,
     "c_grade_full_context_reviews_completed": 5
   },
-  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。记录75已由PubMed题录/摘要与SAGE官方OnlineFirst目录交叉确认，页面标注Restricted access，全文未取得。记录76已审读arXiv v1全文正文与Methods，但正式出版版全文及补充材料未取得。复审分类：8条正式来源全文、5条VOC完整上下文、14条摘要/页面/版本受限的部分核验、2条待解决（记录36来源身份；记录75出版方全文）。等级均未调整；A/B级57条尚未开始统一复审。 记录36的动态库条目已清除未经核验摘要及OpenAlex归因，改为中性待核验说明并保持暂停展示。"
+  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。记录75已由PubMed题录/摘要与SAGE官方OnlineFirst目录交叉确认，页面标注Restricted access，全文未取得。记录76已审读arXiv v1全文正文与Methods，但正式出版版全文及补充材料未取得。复审分类：8条正式来源全文、5条VOC完整上下文、14条摘要/页面/版本受限的部分核验、2条待解决（记录36来源身份；记录75出版方全文）。等级均未调整；A/B级57条尚未开始统一复审。 记录36的动态库条目已清除未经核验摘要及OpenAlex归因，改为中性待核验说明并保持暂停展示。 记录75已明确归类为出版方Restricted access导致的摘要级/受限核验，不再列为未处理待审；记录36是唯一未解决的来源身份隔离项。"
 }
