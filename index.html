@@ -414,7 +414,7 @@ function renderEvidenceLinkMap(){
   const records=[];
   domains.forEach((panel,domainIndex)=>{
     const heading=panel.querySelector('h3')?.textContent.trim()||('情报领域'+(domainIndex+1));
-    panel.querySelectorAll(':scope > article.item').forEach(card=>{
+    panel.querySelectorAll('article.item').forEach(card=>{
       if(!card.id)card.id='intel-evidence-'+(++recordIndex);
       const title=card.querySelector('.item-head b')?.textContent.trim()||card.querySelector('b')?.textContent.trim()||'未命名资料';
       const body=(card.innerText||card.textContent||'').toLowerCase();
