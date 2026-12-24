@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "audit_date": "2026-12-24",
-  "scope": "weekly-intel.json 动态资料库86条；本轮先复审历史C级29条，分清链接访问、原始来源核验、研究证据与消费级迁移性。",
+  "scope": "weekly-intel.json 动态资料库86条；C级29条来源与证据边界复审，以及A/B级57条统一复审。本轮完成A/B来源复核第12条并完成其全文审读。",
   "important_rule": "浏览器/检索工具无法打开URL不等于原始链接失效；必须用DOI解析、出版方/机构原始页面或可验证的社区原帖确认。无法访问的条目标记为工具未能读取/待复核，不直接判死链。",
   "reviewed_c_records": [
     {
@@ -669,15 +669,16 @@
     "c_grade_held_for_source_mismatch": 1,
     "c_grade_fulltext_or_full_context_reviews_pending": 1,
     "grade_changes": 0,
-    "ab_grade_records_pending": 46,
+    "ab_grade_records_pending": 45,
     "c_grade_fulltext_reviews_completed": 8,
     "c_grade_fulltext_reviews_partial_or_blocked": 15,
     "c_grade_fulltext_reviews_pending": 1,
     "c_grade_full_context_reviews_completed": 5,
-    "ab_grade_records_source_audit_completed": 11,
-    "ab_grade_records_content_review_pending": 57
+    "ab_grade_records_source_audit_completed": 12,
+    "ab_grade_records_content_review_pending": 56,
+    "ab_grade_records_content_review_completed": 1
   },
-  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。记录75已由PubMed题录/摘要与SAGE官方OnlineFirst目录交叉确认，页面标注Restricted access，全文未取得。记录76已审读arXiv v1全文正文与Methods，但正式出版版全文及补充材料未取得。复审分类：8条正式来源全文、5条VOC完整上下文、14条摘要/页面/版本受限的部分核验、2条待解决（记录36来源身份；记录75出版方全文）。等级均未调整；A/B级57条尚未开始统一复审。 记录36的动态库条目已清除未经核验摘要及OpenAlex归因，改为中性待核验说明并保持暂停展示。 记录75已明确归类为出版方Restricted access导致的摘要级/受限核验，不再列为未处理待审；记录36是唯一未解决的来源身份隔离项。 A/B级统一复审已启动：首批10/57条完成原始来源与关键摘要/方法核验；其余47条尚未完成来源复核，57条均尚未完成统一内容/证据边界复审。 A/B级首批已核验记录数修正为11/57（动态库前11条），尚有46条未完成原始来源复核；57条均仍待统一深度证据复审。",
+  "note": "截至2026-12-24续审：C级来源初筛29条已完成，28条来源可匹配或部分匹配，记录36仍待确认并暂停正式展示。记录75已由PubMed题录/摘要与SAGE官方OnlineFirst目录交叉确认，页面标注Restricted access，全文未取得。记录76已审读arXiv v1全文正文与Methods，但正式出版版全文及补充材料未取得。复审分类：8条正式来源全文、5条VOC完整上下文、14条摘要/页面/版本受限的部分核验、2条待解决（记录36来源身份；记录75出版方全文）。等级均未调整；A/B级57条尚未开始统一复审。 记录36的动态库条目已清除未经核验摘要及OpenAlex归因，改为中性待核验说明并保持暂停展示。 记录75已明确归类为出版方Restricted access导致的摘要级/受限核验，不再列为未处理待审；记录36是唯一未解决的来源身份隔离项。 A/B级统一复审已启动：首批10/57条完成原始来源与关键摘要/方法核验；其余47条尚未完成来源复核，57条均尚未完成统一内容/证据边界复审。 A/B级首批已核验记录数修正为11/57（动态库前11条），尚有46条未完成原始来源复核；57条均仍待统一深度证据复审。 A/B级第12条（PNEUMA软气动织物双向执行器）已完成Wiley开放全文审读：来源复核12/57，待来源复核45条；本轮完成1条统一全文/证据迁移性审查，按该统一审查口径尚余56条。",
   "reviewed_ab_records": [
     {
       "record_no": 1,
@@ -777,6 +778,15 @@
       "result": "确认Actuators 2025,14(3),108，2025-02-21发表，55页开放获取，DOI 10.3390/act14030108。方法部分称检索PubMed、IEEE Xplore、Scopus、Web of Science，覆盖2014–2024，双人筛选并采用改良Newcastle–Ottawa量表；纳入康复外骨骼新控制方法及仿真/人体原型测试，排除soft robotics。全文未检索到PRISMA字样；方法部分对研究问题的描述偏上肢神经网络，而正文覆盖多类外骨骼控制，存在范围表述不够一致的问题。适合作为控制方法分类入口，不应作为按摩设备的直接性能证据。",
       "source": "https://www.mdpi.com/2076-0825/14/3/108",
       "grade_action": "保留A；标注为系统综述的控制方法索引，引用具体算法结论前应回到其原始研究逐篇核验。"
+    },
+    {
+      "record_no": 12,
+      "title": "Introducing PNEUMA: A Hybrid Soft Pneumatic Fabric Bidirectional Actuation Module for Wearable Robotics",
+      "grade": "A",
+      "status": "Wiley出版方开放获取全文已读取；原始题录、实验设计、台架数据、疲劳测试、人体演示及控制架构已复核",
+      "result": "Wiley确认2026-07-05首发，Advanced Robotics Research 2(5), e70130，DOI 10.1002/adrr.70130；作者Odysseas Simatos、Nikolaos Charalampous、Panagiotis Polygerinos。全文描述PNEUMA双腔对抗式气动织物模块：TPU覆膜尼龙织物气室+PLA+ 3D打印刚性构件；每腔约100mL，正文称总充气体积约200mL，质量120g，运动范围约150°，0.3MPa下峰值扭矩最高50Nm。摘要将体积写约100mL，和正文两腔总量口径不同，保留差异。静态/动态台架由3个原型重复测试；0.1、0.2、0.3MPa下至少10,000循环，0.4MPa约15,000循环后失效，极限破坏压力约0.45MPa。控制采用压力传感器+ESP32，10ms低层压力闭环；人体应用为膝外骨骼，只有3名健康参与者。论文指出高压下固定/锚定不足会滑移，限制扭矩传递。",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adrr.70130",
+      "grade_action": "保留A；全文审读完成。不得将50Nm关节扭矩或0.3MPa气室压力转写为按摩器接触力/压力规格；需保留摘要约100mL与正文总量约200mL的体积口径差异。"
     }
   ]
 }
