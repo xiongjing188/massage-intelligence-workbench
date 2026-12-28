@@ -1,22 +1,22 @@
 {
   "status": "partial",
-  "last_run_at": "2026-12-22T11:43:17+08:00",
+  "last_run_at": "2026-12-28T09:55:55+08:00",
   "last_success_at": null,
-  "week_of": "2026-12-21",
+  "week_of": "2026-12-28",
   "sources": {
     "europe_pmc": {
       "status": "success",
       "queries_attempted": 6,
       "queries_succeeded": 6,
-      "last_run_new_records": 0,
-      "weekly_new_records": 11
+      "last_run_new_records": 7,
+      "weekly_new_records": 7
     },
     "google_news_rss": {
-      "status": "success",
+      "status": "partial",
       "feeds_attempted": 22,
-      "feeds_succeeded": 22,
-      "last_run_new_records": 0,
-      "weekly_new_records": 0,
+      "feeds_succeeded": 21,
+      "last_run_new_records": 37,
+      "weekly_new_records": 37,
       "storage": "candidate-news-discovery.csv only",
       "coverage_note": "非官方聚合RSS，仅用于发现；不进入weekly-intel.json，不作为网站正式情报展示。每条必须回查企业/出版商官方原文。"
     },
@@ -40,8 +40,8 @@
       "source": "voc-import.csv"
     }
   },
-  "paper_new_candidate_records": 11,
-  "news_new_candidate_records": 0,
+  "paper_new_candidate_records": 7,
+  "news_new_candidate_records": 37,
   "patent_new_candidate_records": 0,
   "voc_new_candidate_records": 0,
   "patent_status": {
@@ -59,11 +59,12 @@
     },
     "errors": []
   },
-  "new_candidate_records": 11,
-  "last_run_new_candidate_records": 0,
-  "total_records": 86,
-  "errors": [],
+  "new_candidate_records": 44,
+  "last_run_new_candidate_records": 44,
+  "total_records": 93,
+  "errors": [
+    "company-watch-cn-zh-CN-3: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "note": "正式展示接收经核验的权威政府/国际组织/媒体/科研出版/专业协会/企业等机构资料；Google News RSS仅作候选发现。专利需核对专利局记录，VOC需有可追溯用户原始评价；图片只取对应原始页面可确认的核心图，无图不展示。专利自动化凭证未配置时保持待接入；WIPO PATENTSCOPE不使用服务器机器人采集。",
-  "canonical_source_records": 86,
-  "coverage_note": "正式周更86条。已完成标题/DOI/来源URL重复检查、8条空白静态研究占位卡清理、市场口径重标、按摩椅单品类估值分离和8条新技术/研究来源记录。全量86条逐项原始页面/全文核验未完成；专利API凭证未配置、授权VOC数据源未接入，状态保持partial。"
+  "canonical_source_records": 93
 }
